@@ -28,7 +28,7 @@
 | U3 L6 | Nov 23 | Mon | Tech | 3.1 Network Vulnerabilities — Risk Assessment Framework |
 | U3 L7 | Nov 24 | Tue | Paper | FRQ Walk-Through: Network Intrusion Scenario + Vocabulary Drill |
 | U3 L8 | Nov 25 | Wed | Tech | 3.2 Managerial Controls & Wireless — Policies, Acceptable Use |
-| U3 L9 | Nov 26 | Thu | Paper | 🦃 Thanksgiving Formal Dinner (regular class day) |
+| U3 L9 | Nov 26 | Thu | Paper | 🦃 Thanksgiving Formal Dinner — **NO CONTENT** |
 | U3 L10 | Nov 27 | Fri | Tech | 🐙 GITHUB LAB: Network Segmentation Sim |
 | U3 L11 | Nov 30 | Mon | Tech | 3.3 Network Segmentation — VLANs, Subnets, DMZs |
 | U3 L12 | Dec 1 | Tue | Paper | Peer Review: Segmentation Findings |
@@ -206,13 +206,13 @@
 
 ---
 
-## U3 L9: Thanksgiving Formal Dinner (Nov 26, Thu — PAPER DAY, light)
+## U3 L9: Thanksgiving Formal Dinner — **NO CONTENT** (Nov 26, Thu — NO INSTRUCTION)
 
-**⚡ HW Quiz (5 min):** Paper quiz — 2 questions on wireless policies.
+**⚡ HW Quiz (5 min):** **None** — no content day.
 
-**Activities:** Light discussion / reflection activity. Connect Thanksgiving to gratitude and reflection: students share one security concept from Unit 3 so far that changed how they see a network they use. No new content. Keep it easy.
+**Activities:** **No instruction, no deliverable.** Evening = ICA Thanksgiving Formal Dinner (all students attend). Optional asynchronous reflection worksheet available for students who want it — not graded, not collected.
 
-**Homework (due 11:59 PM):** None — enjoy the evening. (Reminder: Friday lab tomorrow.)
+**Homework:** None — enjoy the evening. (Reminder: Friday lab tomorrow.)
 
 ---
 

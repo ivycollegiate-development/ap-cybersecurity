@@ -115,7 +115,7 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 | P6 | Nov 23 | Mon | 3.1 Network Vulnerabilities — Risk Assessment Framework | Direct instruction + guided notes |
 | P7 | Nov 24 | Tue | 📄 FRQ Walk-Through: Network Intrusion Scenario + Vocabulary Drill (merged) | 3-part FRQ (3.1/3.2/3.3), peer-score. Vocab chain game folded in |
 | P8 | Nov 25 | Wed | 3.2 Managerial Controls & Wireless — Policies, Acceptable Use | Direct instruction + guided notes |
-| P9 | Nov 26 | Thu | 🦃 Thanksgiving Formal Dinner (regular class day) | Light discussion / reflection activity |
+| P9 | Nov 26 | Thu | 🦃 Thanksgiving Formal Dinner — **NO CONTENT** | Evening event only; no instruction, no deliverable. Optional reflection available async. |
 | P10 | Nov 27 | Fri | 🐙 GITHUB LAB: Network Segmentation Sim | fork → Codespaces → submit → peer-share |
 | P11 | Nov 30 | Mon | 3.3 Network Segmentation — VLANs, Subnets, DMZs | Direct instruction + guided notes |
 | P12 | Dec 1 | Tue | 📄 Peer Review: Segmentation Findings | Rubric exchange, compare findings, executive summary |

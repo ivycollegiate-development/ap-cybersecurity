@@ -1,0 +1,22 @@
+agency,cidr_range
+FBI,153.31.0.0/16
+FBI,198.16.0.0/14
+NYPD,12.0.0.0/8
+LAPD,204.15.0.0/16
+Chicago PD,208.67.0.0/16
+Houston PD,64.0.0.0/8
+Miami-Dade PD,192.168.0.0/16
+Dallas PD,172.16.0.0/12
+Phoenix PD,10.0.0.0/8
+Philadelphia PD,198.51.100.0/24
+San Antonio PD,203.0.113.0/24
+San Diego PD,192.0.2.0/24
+San Jose PD,198.18.0.0/15
+Austin PD,172.31.0.0/16
+Jacksonville PD,10.10.0.0/16
+Fort Worth PD,10.20.0.0/16
+Columbus PD,10.30.0.0/16
+Charlotte PD,10.40.0.0/16
+San Francisco PD,10.50.0.0/16
+Indianapolis PD,10.60.0.0/16
+Seattle PD,10.70.0.0/16

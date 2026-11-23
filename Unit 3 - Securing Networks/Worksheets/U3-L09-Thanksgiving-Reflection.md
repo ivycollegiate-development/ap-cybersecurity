@@ -1,12 +1,11 @@
-# U3 L9: Thanksgiving Formal Dinner — Reflection Activity
+# U3 L9: Thanksgiving Formal Dinner — **NO CONTENT** (Optional Async Reflection)
 
-**Date:** Nov 26 (Thu) — PAPER DAY (Light)
-**Note:** Regular class day — Thanksgiving Formal Dinner event in evening.
+**Note:** **Evening = ICA Thanksgiving Formal Dinner only.** No class meeting, no deliverable required. This worksheet is optional — complete asynchronously if you want, or skip it entirely. Not graded, not collected.
 
 ---
 
 ## Instructions
-No new content today. Use this time for reflection and connection. Complete the prompts below and participate in the class discussion.
+No new content today. No class session. This worksheet is provided **only as an optional reflection** for students who want to use the holiday for a quick Unit 3 pulse check. Complete any or all prompts below at your own pace — nothing is submitted.
 
 ---
 

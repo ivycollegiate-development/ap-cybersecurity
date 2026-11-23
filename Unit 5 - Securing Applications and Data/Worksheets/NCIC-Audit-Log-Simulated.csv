@@ -1,0 +1,997 @@
+timestamp,session_id,user_badge,agency,action,table,query_text,rows_returned,status,client_ip,user_agent
+2026-11-17 00:01:03,Indianapolis-PD-20261117-3257,IND-002,Indianapolis PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,38,200,10.60.140.203,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 00:03:47,FBI-20261117-8019,FBI-NY-002,FBI,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,38,200,153.31.149.254,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 00:03:57,Houston-PD-20261117-1962,HPD-001,Houston PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,0,403,64.23.148.229,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 00:04:53,Charlotte-PD-20261117-8427,CLT-002,Charlotte PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,23,200,10.40.199.201,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 00:12:31,Jacksonville-PD-20261117-1832,JAX-002,Jacksonville PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL12669',7,200,10.10.86.4,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 00:21:15,LAPD-20261117-7506,LAPD-001,LAPD,SELECT,warrants,SELECT * FROM warrants WHERE subject_dob = 'VAL95114',0,403,204.15.126.213,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 00:22:07,Fort-Worth-PD-20261117-3784,FTW-002,Fort Worth PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,24,200,10.20.251.248,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 00:30:36,San-Francisco-PD-20261117-6827,SFO-002,San Francisco PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,1,200,10.50.132.155,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 00:40:47,San-Antonio-PD-20261117-1822,SAT-001,San Antonio PD,SELECT,warrants,SELECT * FROM warrants WHERE agency_ori = 'VAL26940' AND status = 'ACTIVE',0,400,203.0.113.27,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 00:42:06,San-Francisco-PD-20261117-7617,SFO-001,San Francisco PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,1,200,10.50.199.65,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 00:50:18,Charlotte-PD-20261117-8471,CLT-001,Charlotte PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,14,200,10.40.159.72,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 00:52:05,Philadelphia-PD-20261117-6027,PHL-002,Philadelphia PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,1,200,198.51.100.104,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 00:52:41,San-Jose-PD-20261117-3783,SJC-001,San Jose PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,401,198.18.0.223,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 00:53:36,Austin-PD-20261117-9965,AUS-002,Austin PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,0,401,172.31.240.39,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 00:54:45,Columbus-PD-20261117-6167,CMH-002,Columbus PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,0,401,10.30.230.175,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 01:03:19,Columbus-PD-20261117-4450,CMH-002,Columbus PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,7,200,10.30.168.58,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 01:18:00,Chicago-PD-20261117-5049,CHI-002,Chicago PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,41,200,208.67.20.29,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 01:24:59,Fort-Worth-PD-20261117-3617,FTW-002,Fort Worth PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,403,10.20.1.243,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 01:28:16,Houston-PD-20261117-5284,HPD-002,Houston PD,SELECT,warrants,SELECT * FROM warrants WHERE subject_name = 'VAL31716',22,200,64.71.169.124,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 01:33:31,Phoenix-PD-20261117-5585,PHX-002,Phoenix PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL54584',28,200,10.26.27.103,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 01:33:57,Austin-PD-20261117-6258,AUS-001,Austin PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,18,200,172.31.132.47,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 01:42:16,San-Francisco-PD-20261117-8079,SFO-002,San Francisco PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,47,200,10.50.215.8,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 01:56:56,Philadelphia-PD-20261117-8399,PHL-002,Philadelphia PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL57910',0,403,198.51.100.165,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 01:59:04,Jacksonville-PD-20261117-3138,JAX-001,Jacksonville PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,40,200,10.10.91.77,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 02:02:56,Fort-Worth-PD-20261117-9122,FTW-002,Fort Worth PD,SELECT,warrants,SELECT * FROM warrants WHERE subject_dob = 'VAL27014',0,401,10.20.53.159,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 02:05:45,NYPD-20261117-9587,NYPD-003,NYPD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,400,12.38.220.76,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 02:06:43,LAPD-20261117-9068,LAPD-001,LAPD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,32,200,204.15.52.171,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 02:14:34,Miami-Dade-PD-20261117-8857,FL-MIA-7733,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL47805',43,200,192.168.176.125,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 02:20:40,Columbus-PD-20261117-6999,CMH-001,Columbus PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,5,200,10.30.213.39,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 02:22:51,Miami-Dade-PD-20261117-4170,FL-MIA-7731,Miami-Dade PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,49,200,192.168.26.100,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 02:23:10,LAPD-20261117-8184,LAPD-001,LAPD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,27,200,204.15.48.156,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 02:32:12,Charlotte-PD-20261117-2976,CLT-002,Charlotte PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL88283',0,400,10.40.176.222,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 02:33:05,Philadelphia-PD-20261117-2978,PHL-002,Philadelphia PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,19,200,198.51.100.62,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 02:34:59,Indianapolis-PD-20261117-8503,IND-002,Indianapolis PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,48,200,10.60.77.92,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 02:38:43,Charlotte-PD-20261117-1735,CLT-002,Charlotte PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,9,200,10.40.20.253,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 02:40:48,San-Diego-PD-20261117-1055,SAN-002,San Diego PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL70190',40,200,192.0.2.39,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 02:42:45,FBI-20261117-5535,FBI-LA-003,FBI,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL86779',33,200,153.31.150.232,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 02:42:55,Indianapolis-PD-20261117-8568,IND-001,Indianapolis PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,42,200,10.60.177.175,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 03:09:44,Jacksonville-PD-20261117-8540,JAX-001,Jacksonville PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,7,200,10.10.2.21,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 03:14:59,Jacksonville-PD-20261117-3859,JAX-001,Jacksonville PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,403,10.10.3.28,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 03:23:30,Fort-Worth-PD-20261117-2644,FTW-001,Fort Worth PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,1,200,10.20.112.127,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 03:35:59,NYPD-20261117-8994,NYPD-003,NYPD,SELECT,warrants,SELECT * FROM warrants WHERE subject_dob = 'VAL72283',0,500,12.254.151.74,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 03:38:04,Dallas-PD-20261117-4638,DAL-001,Dallas PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,400,172.16.0.124,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 03:43:51,Philadelphia-PD-20261117-6683,PHL-002,Philadelphia PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,403,198.51.100.140,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 03:55:11,Charlotte-PD-20261117-8216,CLT-002,Charlotte PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,400,10.40.153.64,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 04:02:42,Indianapolis-PD-20261117-2785,IND-002,Indianapolis PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,38,200,10.60.165.196,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 04:20:03,Fort-Worth-PD-20261117-8814,FTW-002,Fort Worth PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,30,200,10.20.86.189,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 04:32:38,Columbus-PD-20261117-3336,CMH-002,Columbus PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL19352',12,200,10.30.48.133,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 04:34:21,Chicago-PD-20261117-4911,CHI-001,Chicago PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,36,200,208.67.58.130,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 04:44:35,Charlotte-PD-20261117-9599,CLT-001,Charlotte PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,400,10.40.203.76,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 04:46:37,San-Francisco-PD-20261117-3965,SFO-001,San Francisco PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL73964',0,403,10.50.252.159,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 04:47:02,Phoenix-PD-20261117-8367,PHX-001,Phoenix PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,44,200,10.226.21.245,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 04:54:01,Columbus-PD-20261117-9699,CMH-002,Columbus PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,18,200,10.30.167.25,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 04:59:08,San-Diego-PD-20261117-2402,SAN-001,San Diego PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,0,500,192.0.2.101,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 05:04:41,Phoenix-PD-20261117-7769,PHX-002,Phoenix PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = 'VAL12109',13,200,10.218.157.253,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 05:12:32,LAPD-20261117-8963,LAPD-001,LAPD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,41,200,204.15.8.132,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 05:17:25,Charlotte-PD-20261117-5351,CLT-002,Charlotte PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,36,200,10.40.127.28,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 05:22:58,Fort-Worth-PD-20261117-3883,FTW-001,Fort Worth PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,401,10.20.217.122,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 05:23:33,Seattle-PD-20261117-4382,SEA-002,Seattle PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,401,10.70.235.59,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 05:24:03,San-Diego-PD-20261117-9104,SAN-001,San Diego PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,15,200,192.0.2.150,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 05:24:31,Miami-Dade-PD-20261117-6644,FL-MIA-7733,Miami-Dade PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,500,192.168.8.175,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 05:34:03,Charlotte-PD-20261117-5681,CLT-001,Charlotte PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,20,200,10.40.80.209,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 05:35:57,Phoenix-PD-20261117-9023,PHX-002,Phoenix PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL57226',19,200,10.239.96.80,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 05:36:51,Charlotte-PD-20261117-3062,CLT-001,Charlotte PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,50,200,10.40.70.163,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 05:41:36,San-Diego-PD-20261117-3347,SAN-001,San Diego PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,13,200,192.0.2.58,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 05:49:10,Houston-PD-20261117-9596,HPD-002,Houston PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,28,200,64.106.170.225,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 05:54:26,Austin-PD-20261117-9313,AUS-002,Austin PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,49,200,172.31.206.7,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 05:58:55,Phoenix-PD-20261117-9136,PHX-001,Phoenix PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,5,200,10.199.116.63,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 06:01:55,FBI-20261117-9305,FBI-LA-003,FBI,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,3,200,153.31.69.147,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 06:04:29,Indianapolis-PD-20261117-3539,IND-001,Indianapolis PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,11,200,10.60.250.249,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 06:04:42,Jacksonville-PD-20261117-7762,JAX-002,Jacksonville PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,40,200,10.10.235.84,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 06:05:56,LAPD-20261117-3118,LAPD-001,LAPD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,403,204.15.13.51,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 06:06:46,NYPD-20261117-3403,NYPD-002,NYPD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,18,200,12.245.248.7,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 06:11:06,San-Francisco-PD-20261117-8993,SFO-001,San Francisco PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,27,200,10.50.47.131,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 06:11:20,San-Antonio-PD-20261117-9939,SAT-001,San Antonio PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,33,200,203.0.113.179,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 06:12:04,Chicago-PD-20261117-5101,CHI-002,Chicago PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL58674',0,400,208.67.179.11,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 06:12:12,San-Diego-PD-20261117-8191,SAN-002,San Diego PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,40,200,192.0.2.4,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 06:14:02,Phoenix-PD-20261117-9977,PHX-002,Phoenix PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,21,200,10.212.222.201,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 06:14:32,Columbus-PD-20261117-8318,CMH-002,Columbus PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,21,200,10.30.43.178,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 06:15:23,Indianapolis-PD-20261117-6188,IND-002,Indianapolis PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,41,200,10.60.78.120,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 06:16:18,Dallas-PD-20261117-9504,DAL-001,Dallas PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,401,172.16.0.4,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 06:16:36,San-Antonio-PD-20261117-6309,SAT-002,San Antonio PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,46,200,203.0.113.157,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 06:16:55,Fort-Worth-PD-20261117-7636,FTW-002,Fort Worth PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,401,10.20.245.197,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 06:18:35,San-Jose-PD-20261117-2705,SJC-001,San Jose PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL49658',38,200,198.18.0.42,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 06:18:42,LAPD-20261117-5906,LAPD-002,LAPD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,42,200,204.15.211.106,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 06:19:16,Fort-Worth-PD-20261117-5130,FTW-001,Fort Worth PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,403,10.20.1.242,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 06:19:52,LAPD-20261117-6801,LAPD-002,LAPD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,0,401,204.15.174.127,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 06:20:41,FBI-20261117-6322,FBI-LA-003,FBI,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,39,200,153.31.167.182,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 06:20:47,Charlotte-PD-20261117-7634,CLT-002,Charlotte PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,38,200,10.40.157.36,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 06:23:59,Austin-PD-20261117-2185,AUS-002,Austin PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,28,200,172.31.151.21,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 06:24:28,San-Jose-PD-20261117-8863,SJC-001,San Jose PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,10,200,198.18.0.229,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 06:25:29,Jacksonville-PD-20261117-9391,JAX-002,Jacksonville PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,50,200,10.10.207.14,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 06:26:18,Phoenix-PD-20261117-2751,PHX-002,Phoenix PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,7,200,10.64.70.249,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 06:27:54,San-Antonio-PD-20261117-7748,SAT-001,San Antonio PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,0,400,203.0.113.206,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 06:30:11,San-Jose-PD-20261117-1162,SJC-002,San Jose PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,2,200,198.18.0.52,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 06:31:33,San-Antonio-PD-20261117-1197,SAT-002,San Antonio PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,14,200,203.0.113.229,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 06:31:38,LAPD-20261117-5258,LAPD-002,LAPD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,29,200,204.15.10.240,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 06:32:23,NYPD-20261117-8110,NYPD-001,NYPD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_name = 'VAL52548' AND subject_dob = '1951-12-27',0,500,12.28.243.118,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 06:32:49,Jacksonville-PD-20261117-2941,JAX-002,Jacksonville PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,13,200,10.10.212.30,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 06:35:11,Miami-Dade-PD-20261117-5302,FL-MIA-7733,Miami-Dade PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,46,200,192.168.97.66,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 06:35:40,Fort-Worth-PD-20261117-9615,FTW-001,Fort Worth PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,35,200,10.20.253.24,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 06:37:39,Dallas-PD-20261117-9100,DAL-002,Dallas PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,403,172.16.0.29,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 06:38:58,San-Diego-PD-20261117-4182,SAN-001,San Diego PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,36,200,192.0.2.144,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 06:39:22,Chicago-PD-20261117-2513,CHI-002,Chicago PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,20,200,208.67.106.108,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 06:43:08,Indianapolis-PD-20261117-4091,IND-002,Indianapolis PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,30,200,10.60.176.70,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 06:44:39,Columbus-PD-20261117-9518,CMH-001,Columbus PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL80995',0,500,10.30.188.251,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 06:44:47,Seattle-PD-20261117-7243,SEA-002,Seattle PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,400,10.70.242.93,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 06:47:07,Charlotte-PD-20261117-7578,CLT-001,Charlotte PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,40,200,10.40.91.83,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 06:48:59,Phoenix-PD-20261117-9758,PHX-002,Phoenix PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,403,10.254.218.14,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 06:50:00,Miami-Dade-PD-20261117-1408,FL-MIA-7733,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL87087',0,400,192.168.173.2,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 06:50:17,NYPD-20261117-8150,NYPD-003,NYPD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,500,12.203.175.52,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 06:50:40,Houston-PD-20261117-1447,HPD-002,Houston PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,17,200,64.16.65.35,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 06:51:27,Miami-Dade-PD-20261117-6024,FL-MIA-7732,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_name = 'VAL60211' AND subject_dob = '1953-08-17',38,200,192.168.120.123,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 06:52:52,San-Jose-PD-20261117-3075,SJC-002,San Jose PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL77469',32,200,198.18.0.235,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 06:56:23,Columbus-PD-20261117-4645,CMH-001,Columbus PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,1,200,10.30.229.74,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 06:56:51,Dallas-PD-20261117-1113,DAL-002,Dallas PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,20,200,172.16.0.83,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 06:56:57,Dallas-PD-20261117-5714,DAL-002,Dallas PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,10,200,172.16.0.117,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 06:57:16,Austin-PD-20261117-9468,AUS-002,Austin PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,16,200,172.31.241.233,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 06:58:49,Houston-PD-20261117-3896,HPD-001,Houston PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_name = 'VAL67362' AND subject_dob = '1953-09-11',23,200,64.195.170.35,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 07:00:25,Chicago-PD-20261117-4984,CHI-001,Chicago PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,0,400,208.67.55.60,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 07:00:39,Phoenix-PD-20261117-3406,PHX-002,Phoenix PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,8,200,10.243.13.197,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 07:01:36,Jacksonville-PD-20261117-5245,JAX-001,Jacksonville PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,37,200,10.10.76.178,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 07:02:32,Indianapolis-PD-20261117-7943,IND-001,Indianapolis PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL99353',15,200,10.60.96.106,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 07:04:11,Fort-Worth-PD-20261117-5934,FTW-002,Fort Worth PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,18,200,10.20.50.242,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 07:07:37,Columbus-PD-20261117-1381,CMH-002,Columbus PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL26262',3,200,10.30.133.55,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 07:09:07,Seattle-PD-20261117-3301,SEA-001,Seattle PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_name = 'VAL31020' AND subject_dob = '1988-06-17',23,200,10.70.145.142,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 07:09:26,San-Antonio-PD-20261117-3779,SAT-002,San Antonio PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL65878',42,200,203.0.113.47,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 07:10:21,Chicago-PD-20261117-1513,CHI-002,Chicago PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,25,200,208.67.181.69,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 07:10:38,Philadelphia-PD-20261117-1353,PHL-001,Philadelphia PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL80588',46,200,198.51.100.166,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 07:11:15,Phoenix-PD-20261117-3100,PHX-001,Phoenix PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,27,200,10.52.87.101,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 07:12:12,Jacksonville-PD-20261117-4619,JAX-001,Jacksonville PD,SELECT,warrants,SELECT * FROM warrants WHERE subject_dob = 'VAL65948',42,200,10.10.120.182,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 07:12:56,San-Antonio-PD-20261117-9099,SAT-001,San Antonio PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,500,203.0.113.32,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 07:13:42,Austin-PD-20261117-2436,AUS-001,Austin PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL53271',0,401,172.31.110.151,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 07:17:15,Houston-PD-20261117-9615,HPD-002,Houston PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,11,200,64.166.128.167,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 07:19:05,Miami-Dade-PD-20261117-5855,FL-MIA-7733,Miami-Dade PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,401,192.168.228.60,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 07:20:49,Columbus-PD-20261117-4423,CMH-002,Columbus PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,500,10.30.112.167,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 07:21:39,Austin-PD-20261117-4834,AUS-002,Austin PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,4,200,172.31.74.135,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 07:23:29,FBI-20261117-5761,FBI-HQ-001,FBI,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_name = 'VAL68507' AND subject_dob = '1998-05-16',0,400,153.31.199.199,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 07:24:01,Jacksonville-PD-20261117-7728,JAX-002,Jacksonville PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,34,200,10.10.245.117,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 07:27:51,Chicago-PD-20261117-5394,CHI-002,Chicago PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,44,200,208.67.202.175,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 07:28:52,Columbus-PD-20261117-3492,CMH-002,Columbus PD,SELECT,warrants,SELECT * FROM warrants WHERE agency_ori = 'VAL89130' AND status = 'ACTIVE',28,200,10.30.215.136,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 07:29:05,Indianapolis-PD-20261117-2959,IND-001,Indianapolis PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,400,10.60.92.136,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 07:30:19,LAPD-20261117-3322,LAPD-002,LAPD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,13,200,204.15.112.8,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 07:30:34,Jacksonville-PD-20261117-2020,JAX-002,Jacksonville PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,26,200,10.10.134.33,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 07:31:11,Jacksonville-PD-20261117-9159,JAX-002,Jacksonville PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,0,500,10.10.182.147,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 07:32:18,San-Francisco-PD-20261117-4212,SFO-002,San Francisco PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,0,500,10.50.71.29,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 07:36:03,Dallas-PD-20261117-7727,DAL-001,Dallas PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,40,200,172.16.0.95,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 07:37:10,Columbus-PD-20261117-4229,CMH-002,Columbus PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL56639',12,200,10.30.190.156,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 07:38:31,Columbus-PD-20261117-4985,CMH-001,Columbus PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,24,200,10.30.153.25,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 07:43:15,NYPD-20261117-4886,NYPD-003,NYPD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,25,200,12.209.254.68,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 07:43:45,Phoenix-PD-20261117-3001,PHX-001,Phoenix PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,26,200,10.36.229.152,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 07:44:58,Columbus-PD-20261117-8822,CMH-001,Columbus PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,10,200,10.30.79.124,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 07:45:43,NYPD-20261117-7705,NYPD-003,NYPD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,48,200,12.251.167.51,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 07:46:46,NYPD-20261117-7206,NYPD-002,NYPD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,10,200,12.121.239.19,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 07:49:08,Miami-Dade-PD-20261117-7919,FL-MIA-7733,Miami-Dade PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,403,192.168.103.200,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 07:49:53,Dallas-PD-20261117-6995,DAL-002,Dallas PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,26,200,172.16.0.98,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 07:50:26,Houston-PD-20261117-2320,HPD-001,Houston PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_name = 'VAL12306' AND subject_dob = '1978-08-25',21,200,64.59.68.235,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 07:53:28,San-Diego-PD-20261117-8634,SAN-002,San Diego PD,SELECT,warrants,SELECT * FROM warrants WHERE subject_name = 'VAL76606',0,500,192.0.2.6,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 07:54:14,San-Antonio-PD-20261117-6099,SAT-001,San Antonio PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,26,200,203.0.113.86,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 07:55:42,San-Francisco-PD-20261117-5237,SFO-002,San Francisco PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,14,200,10.50.15.14,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 07:59:22,Dallas-PD-20261117-9074,DAL-002,Dallas PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,18,200,172.16.0.207,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 08:01:36,Seattle-PD-20261117-9124,SEA-001,Seattle PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL65938',22,200,10.70.199.69,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 08:03:00,Fort-Worth-PD-20261117-3329,FTW-002,Fort Worth PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,32,200,10.20.152.25,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 08:03:43,Columbus-PD-20261117-3240,CMH-002,Columbus PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,401,10.30.105.221,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 08:04:50,Phoenix-PD-20261117-4425,PHX-002,Phoenix PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,49,200,10.29.146.218,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 08:05:39,San-Francisco-PD-20261117-4453,SFO-002,San Francisco PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,401,10.50.137.11,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 08:07:07,Philadelphia-PD-20261117-8257,PHL-001,Philadelphia PD,SELECT,warrants,SELECT * FROM warrants WHERE agency_ori = 'VAL85421' AND status = 'ACTIVE',30,200,198.51.100.28,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 08:07:51,San-Diego-PD-20261117-1208,SAN-002,San Diego PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,10,200,192.0.2.120,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 08:09:01,Seattle-PD-20261117-5237,SEA-001,Seattle PD,SELECT,warrants,SELECT * FROM warrants WHERE agency_ori = 'VAL13482' AND status = 'ACTIVE',19,200,10.70.5.5,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 08:09:32,San-Jose-PD-20261117-4231,SJC-002,San Jose PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL67991',0,500,198.18.0.130,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 08:10:07,Dallas-PD-20261117-1428,DAL-001,Dallas PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,17,200,172.16.0.45,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 08:11:24,FBI-20261117-2066,FBI-NY-002,FBI,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,401,153.31.124.192,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 08:14:43,Miami-Dade-PD-20261117-2311,FL-MIA-7733,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL38355',0,403,192.168.134.203,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 08:15:03,Dallas-PD-20261117-9448,DAL-001,Dallas PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,401,172.16.0.221,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 08:17:26,San-Diego-PD-20261117-9511,SAN-001,San Diego PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,39,200,192.0.2.182,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 08:19:21,Miami-Dade-PD-20261117-9307,FL-MIA-7733,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL83609',3,200,192.168.51.65,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 08:21:27,Phoenix-PD-20261117-4112,PHX-002,Phoenix PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,49,200,10.180.5.103,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 08:22:38,FBI-20261117-5413,FBI-HQ-001,FBI,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,47,200,153.31.81.129,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 08:23:12,Philadelphia-PD-20261117-7584,PHL-002,Philadelphia PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,0,500,198.51.100.246,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 08:26:05,Dallas-PD-20261117-8157,DAL-001,Dallas PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,49,200,172.16.0.181,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 08:26:42,Chicago-PD-20261117-1045,CHI-001,Chicago PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL29567',0,500,208.67.10.66,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 08:28:18,Philadelphia-PD-20261117-8795,PHL-001,Philadelphia PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL65854',37,200,198.51.100.227,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 08:28:54,San-Antonio-PD-20261117-7109,SAT-002,San Antonio PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,400,203.0.113.84,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 08:29:17,Houston-PD-20261117-3794,HPD-001,Houston PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL13370',0,401,64.53.225.229,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 08:30:58,Chicago-PD-20261117-9399,CHI-002,Chicago PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,400,208.67.35.184,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 08:34:02,Jacksonville-PD-20261117-6362,JAX-001,Jacksonville PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,4,200,10.10.234.202,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 08:35:17,Jacksonville-PD-20261117-5346,JAX-002,Jacksonville PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,22,200,10.10.41.25,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 08:36:23,Seattle-PD-20261117-1753,SEA-001,Seattle PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL28949',0,500,10.70.54.79,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 08:39:34,Columbus-PD-20261117-1347,CMH-002,Columbus PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,500,10.30.191.232,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 08:40:03,Indianapolis-PD-20261117-6063,IND-001,Indianapolis PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL17754',21,200,10.60.111.236,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 08:41:41,Fort-Worth-PD-20261117-5405,FTW-002,Fort Worth PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,34,200,10.20.121.93,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 08:42:41,Dallas-PD-20261117-7304,DAL-002,Dallas PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL19800',0,400,172.16.0.19,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 08:44:39,San-Diego-PD-20261117-8721,SAN-002,San Diego PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,48,200,192.0.2.174,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 08:45:07,San-Antonio-PD-20261117-4541,SAT-002,San Antonio PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,401,203.0.113.200,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 08:47:43,Seattle-PD-20261117-5221,SEA-001,Seattle PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,38,200,10.70.190.209,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 08:49:03,San-Francisco-PD-20261117-3967,SFO-001,San Francisco PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,35,200,10.50.123.79,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 08:50:46,Charlotte-PD-20261117-8383,CLT-001,Charlotte PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,44,200,10.40.21.16,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 08:53:30,San-Antonio-PD-20261117-2082,SAT-001,San Antonio PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL54552',20,200,203.0.113.191,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 08:53:37,NYPD-20261117-2410,NYPD-003,NYPD,SELECT,warrants,SELECT * FROM warrants WHERE subject_name = 'VAL75220',26,200,12.72.10.205,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 08:53:44,Philadelphia-PD-20261117-5861,PHL-001,Philadelphia PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,27,200,198.51.100.41,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 08:55:55,Dallas-PD-20261117-7977,DAL-002,Dallas PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL56384',19,200,172.16.0.87,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 08:56:18,LAPD-20261117-2789,LAPD-002,LAPD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,12,200,204.15.139.189,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 08:58:04,Columbus-PD-20261117-7600,CMH-001,Columbus PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,42,200,10.30.204.50,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 09:00:37,Philadelphia-PD-20261117-9779,PHL-001,Philadelphia PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,28,200,198.51.100.228,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:01:12,LAPD-20261117-9047,LAPD-001,LAPD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,400,204.15.220.235,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 09:02:02,Seattle-PD-20261117-4585,SEA-001,Seattle PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,0,400,10.70.33.251,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:02:44,Austin-PD-20261117-5801,AUS-001,Austin PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL34288',48,200,172.31.202.98,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:03:24,San-Jose-PD-20261117-1672,SJC-002,San Jose PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,12,200,198.18.0.109,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:05:29,Seattle-PD-20261117-9588,SEA-001,Seattle PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,19,200,10.70.60.12,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 09:06:28,San-Jose-PD-20261117-3467,SJC-001,San Jose PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL87511',25,200,198.18.0.172,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 09:06:56,Phoenix-PD-20261117-9334,PHX-001,Phoenix PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,28,200,10.5.234.248,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 09:09:38,San-Diego-PD-20261117-4369,SAN-001,San Diego PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,500,192.0.2.138,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 09:09:55,Jacksonville-PD-20261117-8035,JAX-002,Jacksonville PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,0,500,10.10.197.222,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 09:11:41,San-Antonio-PD-20261117-1998,SAT-001,San Antonio PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,21,200,203.0.113.138,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 09:11:55,Fort-Worth-PD-20261117-5167,FTW-001,Fort Worth PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,50,200,10.20.188.137,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 09:13:16,Miami-Dade-PD-20261117-3373,FL-MIA-7733,Miami-Dade PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,403,192.168.8.224,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:15:18,Columbus-PD-20261117-1526,CMH-001,Columbus PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,28,200,10.30.68.218,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 09:16:10,Chicago-PD-20261117-5748,CHI-001,Chicago PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,28,200,208.67.246.204,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 09:18:39,Seattle-PD-20261117-5878,SEA-002,Seattle PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,26,200,10.70.66.195,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 09:19:09,San-Diego-PD-20261117-5271,SAN-001,San Diego PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL23989',22,200,192.0.2.138,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 09:19:21,Indianapolis-PD-20261117-2513,IND-001,Indianapolis PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,39,200,10.60.163.42,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 09:20:01,San-Francisco-PD-20261117-4190,SFO-001,San Francisco PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,0,403,10.50.237.150,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:22:04,Jacksonville-PD-20261117-7591,JAX-001,Jacksonville PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,37,200,10.10.236.212,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:23:39,San-Antonio-PD-20261117-9803,SAT-002,San Antonio PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL91871',0,401,203.0.113.123,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 09:25:23,Indianapolis-PD-20261117-7958,IND-002,Indianapolis PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,4,200,10.60.53.29,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:25:41,Indianapolis-PD-20261117-8571,IND-002,Indianapolis PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL89458',33,200,10.60.146.28,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 09:27:59,San-Diego-PD-20261117-2075,SAN-001,San Diego PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,20,200,192.0.2.147,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 09:29:51,San-Francisco-PD-20261117-4506,SFO-002,San Francisco PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,41,200,10.50.169.205,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:30:48,Miami-Dade-PD-20261117-9751,FL-MIA-7733,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_name = 'VAL57385' AND subject_dob = '1977-07-08',39,200,192.168.191.249,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 09:32:12,LAPD-20261117-4849,LAPD-002,LAPD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,9,200,204.15.136.77,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:32:40,Chicago-PD-20261117-7394,CHI-002,Chicago PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,0,401,208.67.90.47,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:35:32,Austin-PD-20261117-6010,AUS-002,Austin PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,5,200,172.31.58.208,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 09:36:32,NYPD-20261117-2236,NYPD-002,NYPD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,2,200,12.35.217.172,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 09:37:46,LAPD-20261117-1293,LAPD-002,LAPD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,20,200,204.15.198.178,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 09:39:27,NYPD-20261117-1484,NYPD-001,NYPD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,403,12.194.104.111,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 09:40:00,Phoenix-PD-20261117-5868,PHX-002,Phoenix PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,0,500,10.102.235.232,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:40:42,Chicago-PD-20261117-7749,CHI-002,Chicago PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,13,200,208.67.208.158,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 09:42:35,Houston-PD-20261117-4093,HPD-002,Houston PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL69722',0,403,64.28.67.14,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 09:42:53,Indianapolis-PD-20261117-4896,IND-001,Indianapolis PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,401,10.60.142.170,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:45:20,Columbus-PD-20261117-5723,CMH-001,Columbus PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,10,200,10.30.196.149,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:46:48,Columbus-PD-20261117-2900,CMH-001,Columbus PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,500,10.30.201.55,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 09:46:53,San-Diego-PD-20261117-4146,SAN-002,San Diego PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,47,200,192.0.2.25,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 09:49:03,Phoenix-PD-20261117-4379,PHX-001,Phoenix PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = 'VAL29386',0,400,10.189.49.131,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 09:49:33,Fort-Worth-PD-20261117-3175,FTW-002,Fort Worth PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,47,200,10.20.146.82,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 09:49:42,Phoenix-PD-20261117-3380,PHX-002,Phoenix PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,500,10.82.63.112,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 09:50:20,San-Antonio-PD-20261117-5426,SAT-002,San Antonio PD,SELECT,warrants,SELECT * FROM warrants WHERE subject_dob = 'VAL68975',36,200,203.0.113.141,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 09:51:36,Austin-PD-20261117-2516,AUS-002,Austin PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL39074',0,403,172.31.22.190,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:52:33,Miami-Dade-PD-20261117-5618,FL-MIA-7733,Miami-Dade PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,403,192.168.164.247,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:53:37,San-Diego-PD-20261117-4964,SAN-001,San Diego PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,400,192.0.2.249,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 09:54:43,Dallas-PD-20261117-5916,DAL-001,Dallas PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,11,200,172.16.0.112,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 09:55:18,San-Francisco-PD-20261117-4365,SFO-002,San Francisco PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,500,10.50.250.22,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 09:55:59,Phoenix-PD-20261117-4134,PHX-002,Phoenix PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,12,200,10.75.43.80,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 09:59:16,Austin-PD-20261117-1504,AUS-001,Austin PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,48,200,172.31.17.76,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 09:59:35,Charlotte-PD-20261117-1683,CLT-002,Charlotte PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,500,10.40.250.207,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 10:00:03,San-Diego-PD-20261117-1221,SAN-002,San Diego PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,0,403,192.0.2.179,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 10:00:09,Austin-PD-20261117-7859,AUS-002,Austin PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,35,200,172.31.131.74,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:00:32,San-Antonio-PD-20261117-1460,SAT-002,San Antonio PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,29,200,203.0.113.105,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 10:00:56,Phoenix-PD-20261117-1657,PHX-002,Phoenix PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,403,10.67.6.165,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 10:01:01,Fort-Worth-PD-20261117-9248,FTW-001,Fort Worth PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,17,200,10.20.206.179,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 10:01:47,Miami-Dade-PD-20261117-9108,FL-MIA-7732,Miami-Dade PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,403,192.168.67.136,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 10:02:22,Indianapolis-PD-20261117-2900,IND-001,Indianapolis PD,SELECT,warrants,SELECT * FROM warrants WHERE agency_ori = 'VAL34966' AND status = 'ACTIVE',38,200,10.60.195.77,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 10:02:45,Phoenix-PD-20261117-4367,PHX-002,Phoenix PD,SELECT,warrants,SELECT * FROM warrants WHERE subject_name = 'VAL26774',0,403,10.98.244.28,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:03:43,Phoenix-PD-20261117-3669,PHX-001,Phoenix PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,401,10.71.78.232,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 10:04:16,Columbus-PD-20261117-6698,CMH-001,Columbus PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,24,200,10.30.99.228,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 10:04:48,Miami-Dade-PD-20261117-3229,FL-MIA-7733,Miami-Dade PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,5,200,192.168.33.140,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 10:06:02,LAPD-20261117-6620,LAPD-001,LAPD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,20,200,204.15.111.169,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 10:07:41,Seattle-PD-20261117-7044,SEA-001,Seattle PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,401,10.70.181.31,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 10:09:14,Philadelphia-PD-20261117-4718,PHL-002,Philadelphia PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_name = 'VAL61340' AND subject_dob = '1952-04-06',15,200,198.51.100.238,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 10:09:39,Philadelphia-PD-20261117-9356,PHL-001,Philadelphia PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,0,500,198.51.100.215,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 10:10:45,FBI-20261117-9638,FBI-HQ-001,FBI,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL71865',33,200,153.31.160.194,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 10:11:01,San-Francisco-PD-20261117-2614,SFO-002,San Francisco PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,48,200,10.50.33.235,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:11:30,Chicago-PD-20261117-4168,CHI-002,Chicago PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,403,208.67.37.7,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:12:39,Indianapolis-PD-20261117-6826,IND-002,Indianapolis PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,5,200,10.60.24.135,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 10:14:12,San-Antonio-PD-20261117-9359,SAT-001,San Antonio PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,41,200,203.0.113.252,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:14:44,Philadelphia-PD-20261117-4908,PHL-002,Philadelphia PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,37,200,198.51.100.75,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 10:16:24,Charlotte-PD-20261117-5670,CLT-001,Charlotte PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,403,10.40.149.153,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 10:17:48,Philadelphia-PD-20261117-4019,PHL-002,Philadelphia PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,21,200,198.51.100.82,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 10:20:57,San-Francisco-PD-20261117-8557,SFO-001,San Francisco PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,32,200,10.50.99.91,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 10:23:41,Indianapolis-PD-20261117-4702,IND-001,Indianapolis PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,20,200,10.60.34.147,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 10:23:46,Austin-PD-20261117-4313,AUS-001,Austin PD,SELECT,warrants,SELECT * FROM warrants WHERE agency_ori = 'VAL85573' AND status = 'ACTIVE',13,200,172.31.49.96,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 10:24:16,San-Diego-PD-20261117-2913,SAN-002,San Diego PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,15,200,192.0.2.138,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 10:25:04,Miami-Dade-PD-20261117-1376,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_name = 'VAL50187' AND subject_dob = '1976-07-04',19,200,192.168.236.150,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:25:32,Jacksonville-PD-20261117-5384,JAX-001,Jacksonville PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,46,200,10.10.143.118,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 10:25:40,Austin-PD-20261117-4921,AUS-002,Austin PD,SELECT,warrants,SELECT * FROM warrants WHERE subject_name = 'VAL50887',38,200,172.31.33.199,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 10:26:47,Miami-Dade-PD-20261117-5141,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL59338',0,500,192.168.29.28,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 10:27:06,FBI-20261117-5720,FBI-LA-003,FBI,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL54017',6,200,153.31.142.249,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:27:13,FBI-20261117-3974,FBI-HQ-001,FBI,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,403,153.31.156.23,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 10:27:30,Columbus-PD-20261117-5265,CMH-001,Columbus PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,0,401,10.30.252.84,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 10:28:17,San-Jose-PD-20261117-4669,SJC-002,San Jose PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,45,200,198.18.0.8,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 10:30:12,Miami-Dade-PD-20261117-8371,FL-MIA-7733,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE subject_name = 'VAL29462',0,401,192.168.232.172,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 10:32:12,Columbus-PD-20261117-4693,CMH-002,Columbus PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,401,10.30.52.180,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:34:18,LAPD-20261117-7585,LAPD-002,LAPD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,6,200,204.15.98.113,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 10:35:46,Charlotte-PD-20261117-9548,CLT-001,Charlotte PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,30,200,10.40.9.71,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 10:38:13,San-Antonio-PD-20261117-2857,SAT-002,San Antonio PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,4,200,203.0.113.106,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 10:39:18,NYPD-20261117-6168,NYPD-003,NYPD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,19,200,12.202.226.37,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:40:34,Philadelphia-PD-20261117-4799,PHL-002,Philadelphia PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL65741',25,200,198.51.100.198,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 10:41:32,Houston-PD-20261117-8970,HPD-002,Houston PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,500,64.92.62.20,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:41:58,LAPD-20261117-4169,LAPD-001,LAPD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_name = 'VAL79050' AND subject_dob = '1962-04-20',0,401,204.15.49.100,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:42:55,LAPD-20261117-8458,LAPD-001,LAPD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,43,200,204.15.141.198,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 10:45:34,Miami-Dade-PD-20261117-7773,FL-MIA-7731,Miami-Dade PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,45,200,192.168.210.3,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 10:45:52,FBI-20261117-4684,FBI-HQ-001,FBI,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,6,200,153.31.224.138,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 10:48:46,FBI-20261117-1428,FBI-HQ-001,FBI,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,3,200,153.31.172.245,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 10:49:02,San-Jose-PD-20261117-4646,SJC-001,San Jose PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,400,198.18.0.239,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 10:49:37,San-Francisco-PD-20261117-4705,SFO-002,San Francisco PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,34,200,10.50.27.88,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:49:48,San-Antonio-PD-20261117-5454,SAT-001,San Antonio PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL40732',2,200,203.0.113.49,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 10:49:58,Indianapolis-PD-20261117-9247,IND-001,Indianapolis PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL12413',7,200,10.60.164.27,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 10:53:16,San-Francisco-PD-20261117-7168,SFO-002,San Francisco PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL13568',26,200,10.50.119.188,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:55:14,Jacksonville-PD-20261117-5691,JAX-002,Jacksonville PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,47,200,10.10.238.201,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 10:56:34,Seattle-PD-20261117-9514,SEA-002,Seattle PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,44,200,10.70.63.19,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 10:56:46,NYPD-20261117-5512,NYPD-001,NYPD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,10,200,12.252.87.229,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:57:16,Chicago-PD-20261117-7911,CHI-002,Chicago PD,SELECT,warrants,SELECT * FROM warrants WHERE subject_dob = 'VAL26844',30,200,208.67.149.187,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:57:57,Columbus-PD-20261117-1970,CMH-001,Columbus PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,500,10.30.152.151,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 10:58:16,Seattle-PD-20261117-8542,SEA-001,Seattle PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,401,10.70.190.32,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 10:59:19,Columbus-PD-20261117-1797,CMH-001,Columbus PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL67423',5,200,10.30.240.13,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 11:01:21,San-Diego-PD-20261117-5039,SAN-002,San Diego PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,39,200,192.0.2.85,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 11:02:25,Indianapolis-PD-20261117-6217,IND-002,Indianapolis PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_name = 'VAL98642' AND subject_dob = '1979-01-23',0,401,10.60.0.126,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 11:02:48,San-Diego-PD-20261117-8636,SAN-002,San Diego PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,4,200,192.0.2.223,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 11:05:37,Phoenix-PD-20261117-4357,PHX-002,Phoenix PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL94791',0,403,10.2.197.229,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 11:06:07,San-Francisco-PD-20261117-7189,SFO-002,San Francisco PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,43,200,10.50.248.200,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 11:09:31,San-Diego-PD-20261117-9116,SAN-001,San Diego PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,500,192.0.2.79,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 11:10:08,Charlotte-PD-20261117-4684,CLT-001,Charlotte PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL79144',1,200,10.40.216.246,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 11:13:21,Seattle-PD-20261117-4441,SEA-002,Seattle PD,SELECT,warrants,SELECT * FROM warrants WHERE subject_dob = 'VAL78942',24,200,10.70.16.75,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 11:15:55,Miami-Dade-PD-20261117-2446,FL-MIA-7733,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,0,400,192.168.168.148,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 11:17:22,Philadelphia-PD-20261117-3521,PHL-002,Philadelphia PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,24,200,198.51.100.67,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 11:17:51,San-Antonio-PD-20261117-6979,SAT-002,San Antonio PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,45,200,203.0.113.183,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 11:18:45,Indianapolis-PD-20261117-4927,IND-002,Indianapolis PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,13,200,10.60.254.86,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 11:19:09,Philadelphia-PD-20261117-1197,PHL-001,Philadelphia PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,3,200,198.51.100.56,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 11:19:50,San-Diego-PD-20261117-2905,SAN-002,San Diego PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,41,200,192.0.2.96,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 11:25:23,Jacksonville-PD-20261117-5680,JAX-001,Jacksonville PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL91871',36,200,10.10.102.60,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 11:25:58,Columbus-PD-20261117-3171,CMH-002,Columbus PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,44,200,10.30.106.151,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 11:26:06,Jacksonville-PD-20261117-7986,JAX-002,Jacksonville PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,500,10.10.70.224,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 11:28:58,Miami-Dade-PD-20261117-1628,FL-MIA-7733,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,0,401,192.168.113.109,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 11:29:34,FBI-20261117-3953,FBI-LA-003,FBI,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,7,200,153.31.194.13,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 11:31:52,Seattle-PD-20261117-4490,SEA-001,Seattle PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,400,10.70.197.96,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 11:32:33,Seattle-PD-20261117-1047,SEA-001,Seattle PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,48,200,10.70.58.111,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 11:34:32,Columbus-PD-20261117-7970,CMH-002,Columbus PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,32,200,10.30.182.109,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 11:35:01,Indianapolis-PD-20261117-7461,IND-002,Indianapolis PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,401,10.60.16.20,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 11:35:33,LAPD-20261117-6468,LAPD-002,LAPD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,403,204.15.33.181,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 11:36:01,San-Diego-PD-20261117-1122,SAN-001,San Diego PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,42,200,192.0.2.137,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 11:36:43,FBI-20261117-2421,FBI-HQ-001,FBI,SELECT,warrants,SELECT * FROM warrants WHERE subject_dob = 'VAL37470',20,200,153.31.245.27,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 11:37:25,FBI-20261117-6701,FBI-HQ-001,FBI,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,0,400,153.31.70.119,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 11:38:40,San-Jose-PD-20261117-5088,SJC-001,San Jose PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,10,200,198.18.0.74,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 11:40:28,San-Antonio-PD-20261117-2379,SAT-002,San Antonio PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,18,200,203.0.113.134,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 11:40:33,Austin-PD-20261117-7433,AUS-002,Austin PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL15791',3,200,172.31.71.113,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 11:41:16,San-Francisco-PD-20261117-4066,SFO-001,San Francisco PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL80948',15,200,10.50.218.117,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 11:43:40,Indianapolis-PD-20261117-5178,IND-001,Indianapolis PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,403,10.60.120.42,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 11:45:03,Indianapolis-PD-20261117-7702,IND-001,Indianapolis PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,9,200,10.60.218.235,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 11:47:43,Phoenix-PD-20261117-8245,PHX-001,Phoenix PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,6,200,10.6.168.98,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 11:48:32,Dallas-PD-20261117-3701,DAL-002,Dallas PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,21,200,172.16.0.172,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 11:49:24,San-Diego-PD-20261117-3504,SAN-002,San Diego PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,12,200,192.0.2.51,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 11:51:08,San-Antonio-PD-20261117-3864,SAT-002,San Antonio PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_name = 'VAL59666' AND subject_dob = '1969-06-14',10,200,203.0.113.128,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 11:52:56,Fort-Worth-PD-20261117-7296,FTW-001,Fort Worth PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,26,200,10.20.228.245,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 11:53:53,Houston-PD-20261117-7053,HPD-002,Houston PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,42,200,64.81.89.132,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 11:54:08,Columbus-PD-20261117-6899,CMH-001,Columbus PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,7,200,10.30.148.87,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 11:55:10,Fort-Worth-PD-20261117-2793,FTW-002,Fort Worth PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,403,10.20.195.15,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 11:55:37,Jacksonville-PD-20261117-6690,JAX-001,Jacksonville PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,1,200,10.10.209.67,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 11:56:13,Miami-Dade-PD-20261117-8742,FL-MIA-7733,Miami-Dade PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,0,403,192.168.245.27,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 11:58:23,Chicago-PD-20261117-1037,CHI-001,Chicago PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL11462',0,401,208.67.14.116,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 12:00:02,Seattle-PD-20261117-8256,SEA-001,Seattle PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,401,10.70.80.254,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 12:01:43,Houston-PD-20261117-7165,HPD-002,Houston PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,42,200,64.253.177.166,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 12:02:51,FBI-20261117-6183,FBI-HQ-001,FBI,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,500,153.31.56.239,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 12:05:29,Dallas-PD-20261117-3885,DAL-001,Dallas PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_name = 'VAL79008' AND subject_dob = '1993-01-09',37,200,172.16.0.98,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 12:06:27,Columbus-PD-20261117-5360,CMH-002,Columbus PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,28,200,10.30.158.218,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 12:07:54,Fort-Worth-PD-20261117-8524,FTW-001,Fort Worth PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,39,200,10.20.194.78,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 12:10:34,Fort-Worth-PD-20261117-4644,FTW-002,Fort Worth PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,15,200,10.20.137.27,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 12:11:22,FBI-20261117-6834,FBI-LA-003,FBI,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,46,200,153.31.215.132,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 12:11:54,San-Jose-PD-20261117-2095,SJC-001,San Jose PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL96158',42,200,198.18.0.89,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 12:11:59,Austin-PD-20261117-7636,AUS-001,Austin PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = 'VAL47692',0,401,172.31.1.66,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 12:12:31,FBI-20261117-9743,FBI-NY-002,FBI,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,401,153.31.107.182,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 12:15:43,Phoenix-PD-20261117-2727,PHX-001,Phoenix PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,400,10.177.182.61,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 12:15:54,San-Francisco-PD-20261117-3123,SFO-001,San Francisco PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,30,200,10.50.100.23,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 12:16:01,Charlotte-PD-20261117-2649,CLT-001,Charlotte PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,30,200,10.40.111.95,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 12:16:15,Chicago-PD-20261117-6313,CHI-002,Chicago PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,39,200,208.67.133.89,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 12:17:17,Jacksonville-PD-20261117-1117,JAX-002,Jacksonville PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL34425',11,200,10.10.59.7,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 12:17:28,Philadelphia-PD-20261117-7021,PHL-001,Philadelphia PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL93763',0,401,198.51.100.112,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 12:18:39,San-Antonio-PD-20261117-5993,SAT-001,San Antonio PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,25,200,203.0.113.202,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 12:18:56,San-Antonio-PD-20261117-6890,SAT-001,San Antonio PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL70874',0,500,203.0.113.25,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 12:19:39,Charlotte-PD-20261117-9278,CLT-001,Charlotte PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,49,200,10.40.175.207,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 12:20:44,LAPD-20261117-3638,LAPD-001,LAPD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,403,204.15.82.20,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 12:22:12,San-Francisco-PD-20261117-1272,SFO-002,San Francisco PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,400,10.50.131.233,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 12:22:24,Miami-Dade-PD-20261117-8010,FL-MIA-7731,Miami-Dade PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,400,192.168.154.26,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 12:23:59,Houston-PD-20261117-2622,HPD-002,Houston PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,22,200,64.4.85.70,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 12:25:40,Dallas-PD-20261117-9708,DAL-001,Dallas PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,9,200,172.16.0.160,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 12:29:14,Seattle-PD-20261117-5107,SEA-002,Seattle PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,500,10.70.82.107,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 12:29:42,San-Antonio-PD-20261117-8227,SAT-002,San Antonio PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,500,203.0.113.239,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 12:35:03,Fort-Worth-PD-20261117-3154,FTW-001,Fort Worth PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL38205',6,200,10.20.43.16,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 12:36:35,NYPD-20261117-5369,NYPD-003,NYPD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,401,12.9.32.76,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 12:38:23,Miami-Dade-PD-20261117-1285,FL-MIA-7731,Miami-Dade PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,0,401,192.168.22.193,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 12:42:44,Austin-PD-20261117-9222,AUS-002,Austin PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,37,200,172.31.218.36,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 12:45:05,NYPD-20261117-6305,NYPD-002,NYPD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,0,400,12.146.188.102,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 12:45:16,San-Diego-PD-20261117-1155,SAN-001,San Diego PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,500,192.0.2.213,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 12:47:05,Austin-PD-20261117-6640,AUS-001,Austin PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,0,401,172.31.36.222,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 12:47:43,Phoenix-PD-20261117-8800,PHX-002,Phoenix PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,16,200,10.87.252.215,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 12:48:18,San-Francisco-PD-20261117-2540,SFO-001,San Francisco PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL24006',0,400,10.50.209.188,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 12:49:20,San-Francisco-PD-20261117-9229,SFO-001,San Francisco PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,13,200,10.50.139.7,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 12:49:46,Chicago-PD-20261117-8221,CHI-001,Chicago PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL10834',48,200,208.67.154.253,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 12:51:01,Dallas-PD-20261117-4020,DAL-001,Dallas PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,14,200,172.16.0.91,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 12:52:17,Miami-Dade-PD-20261117-1370,FL-MIA-7732,Miami-Dade PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,45,200,192.168.209.99,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 12:52:53,FBI-20261117-4781,FBI-HQ-001,FBI,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,500,153.31.221.183,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 12:53:43,San-Francisco-PD-20261117-8133,SFO-002,San Francisco PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL87755',0,400,10.50.190.194,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 12:53:52,Phoenix-PD-20261117-4714,PHX-002,Phoenix PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,33,200,10.49.96.151,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 12:55:11,Jacksonville-PD-20261117-3472,JAX-002,Jacksonville PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,12,200,10.10.79.24,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 12:57:33,San-Diego-PD-20261117-5123,SAN-001,San Diego PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,403,192.0.2.32,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 12:59:13,Chicago-PD-20261117-7823,CHI-002,Chicago PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,40,200,208.67.252.3,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 12:59:49,San-Diego-PD-20261117-5507,SAN-001,San Diego PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,47,200,192.0.2.116,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 13:00:59,FBI-20261117-7741,FBI-NY-002,FBI,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,0,401,153.31.40.172,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 13:01:28,LAPD-20261117-9858,LAPD-002,LAPD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,400,204.15.139.77,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 13:02:00,Fort-Worth-PD-20261117-1652,FTW-002,Fort Worth PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,9,200,10.20.248.191,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 13:02:54,Fort-Worth-PD-20261117-2292,FTW-001,Fort Worth PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,35,200,10.20.180.110,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 13:03:00,Phoenix-PD-20261117-4714,PHX-001,Phoenix PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL61520',6,200,10.254.1.43,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 13:04:54,Seattle-PD-20261117-3995,SEA-001,Seattle PD,SELECT,warrants,SELECT * FROM warrants WHERE subject_name = 'VAL91306',19,200,10.70.103.155,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 13:06:38,San-Antonio-PD-20261117-8877,SAT-002,San Antonio PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,0,500,203.0.113.249,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 13:07:08,Miami-Dade-PD-20261117-6215,FL-MIA-7731,Miami-Dade PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,27,200,192.168.180.208,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 13:08:09,Austin-PD-20261117-2151,AUS-001,Austin PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,10,200,172.31.158.137,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 13:10:18,Houston-PD-20261117-8164,HPD-002,Houston PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,8,200,64.57.174.202,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 13:10:37,LAPD-20261117-3173,LAPD-002,LAPD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,9,200,204.15.74.24,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 13:10:57,Fort-Worth-PD-20261117-9950,FTW-001,Fort Worth PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,45,200,10.20.71.223,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 13:11:36,Philadelphia-PD-20261117-8148,PHL-002,Philadelphia PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL20507',0,403,198.51.100.29,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 13:12:32,Philadelphia-PD-20261117-4439,PHL-001,Philadelphia PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,0,403,198.51.100.183,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 13:14:37,LAPD-20261117-1300,LAPD-001,LAPD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_name = 'VAL90028' AND subject_dob = '1971-10-20',1,200,204.15.122.225,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 13:15:31,FBI-20261117-3660,FBI-LA-003,FBI,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,50,200,153.31.36.201,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 13:17:35,San-Jose-PD-20261117-7373,SJC-002,San Jose PD,SELECT,warrants,SELECT * FROM warrants WHERE agency_ori = 'VAL46926' AND status = 'ACTIVE',47,200,198.18.0.113,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 13:18:15,Chicago-PD-20261117-2685,CHI-001,Chicago PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,41,200,208.67.35.107,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 13:20:01,Jacksonville-PD-20261117-7237,JAX-002,Jacksonville PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,47,200,10.10.175.229,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 13:22:15,Jacksonville-PD-20261117-3540,JAX-002,Jacksonville PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL24154',0,401,10.10.90.54,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 13:22:36,Columbus-PD-20261117-6368,CMH-001,Columbus PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL39269',0,400,10.30.152.33,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 13:24:05,FBI-20261117-4159,FBI-HQ-001,FBI,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,36,200,153.31.112.224,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 13:24:35,Jacksonville-PD-20261117-2888,JAX-002,Jacksonville PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,28,200,10.10.205.212,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 13:25:05,NYPD-20261117-8579,NYPD-002,NYPD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL38118',26,200,12.205.146.1,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 13:28:18,Austin-PD-20261117-2639,AUS-001,Austin PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,35,200,172.31.9.220,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 13:29:01,Houston-PD-20261117-9716,HPD-001,Houston PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,43,200,64.153.167.213,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 13:30:10,Columbus-PD-20261117-3711,CMH-002,Columbus PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,48,200,10.30.91.212,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 13:30:18,San-Antonio-PD-20261117-7000,SAT-001,San Antonio PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL47503',13,200,203.0.113.106,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 13:31:50,Indianapolis-PD-20261117-6881,IND-002,Indianapolis PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,403,10.60.4.177,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 13:32:35,San-Francisco-PD-20261117-8213,SFO-001,San Francisco PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_name = 'VAL46899' AND subject_dob = '1962-04-01',21,200,10.50.112.95,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 13:33:33,Chicago-PD-20261117-5811,CHI-002,Chicago PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,46,200,208.67.117.116,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 13:35:33,FBI-20261117-7989,FBI-NY-002,FBI,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = 'VAL81979',22,200,153.31.148.174,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 13:35:50,San-Jose-PD-20261117-7316,SJC-002,San Jose PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,400,198.18.0.46,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 13:37:18,San-Diego-PD-20261117-1833,SAN-002,San Diego PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,19,200,192.0.2.231,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 13:37:36,FBI-20261117-9734,FBI-LA-003,FBI,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,37,200,153.31.232.192,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 13:38:42,San-Antonio-PD-20261117-8808,SAT-002,San Antonio PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL75823',50,200,203.0.113.150,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 13:39:26,Charlotte-PD-20261117-9426,CLT-001,Charlotte PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,33,200,10.40.41.177,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 13:42:22,Miami-Dade-PD-20261117-1789,FL-MIA-7733,Miami-Dade PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,48,200,192.168.168.229,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 13:44:43,Indianapolis-PD-20261117-1980,IND-001,Indianapolis PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,403,10.60.132.182,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 13:45:44,Philadelphia-PD-20261117-2723,PHL-002,Philadelphia PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,49,200,198.51.100.119,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 13:46:40,Phoenix-PD-20261117-6568,PHX-001,Phoenix PD,SELECT,protective_orders,SELECT * FROM protective_orders WHERE status = 'ACTIVE' LIMIT 50,2,200,10.86.98.165,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 13:47:04,Miami-Dade-PD-20261117-8936,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL86175',47,200,192.168.114.146,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 13:47:50,Jacksonville-PD-20261117-4651,JAX-001,Jacksonville PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,36,200,10.10.46.215,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 13:48:20,Dallas-PD-20261117-3712,DAL-002,Dallas PD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,9,200,172.16.0.230,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 13:49:09,LAPD-20261117-9753,LAPD-002,LAPD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL93445',0,500,204.15.177.55,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 13:50:15,FBI-20261117-2317,FBI-HQ-001,FBI,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,21,200,153.31.57.231,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 13:51:15,Philadelphia-PD-20261117-9272,PHL-002,Philadelphia PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,23,200,198.51.100.180,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 13:51:38,FBI-20261117-2544,FBI-LA-003,FBI,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,0,500,153.31.26.240,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 13:52:58,San-Antonio-PD-20261117-3653,SAT-002,San Antonio PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,7,200,203.0.113.142,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 13:53:21,Austin-PD-20261117-6701,AUS-001,Austin PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,47,200,172.31.187.83,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 13:56:51,Chicago-PD-20261117-7062,CHI-002,Chicago PD,SELECT,criminal_history,SELECT * FROM criminal_history WHERE subject_fbi = 'VAL25418',42,200,208.67.121.185,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 13:57:03,FBI-20261117-4913,FBI-HQ-001,FBI,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,37,200,153.31.193.5,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 13:59:49,NYPD-20261117-5563,NYPD-002,NYPD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,30,200,12.55.188.218,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 14:01:03,San-Jose-PD-20261117-1206,SJC-001,San Jose PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL94489',0,401,198.18.0.121,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 14:03:48,San-Antonio-PD-20261117-6759,SAT-001,San Antonio PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,4,200,203.0.113.93,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 14:06:16,San-Antonio-PD-20261117-2938,SAT-001,San Antonio PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,17,200,203.0.113.58,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 14:06:54,FBI-20261117-1289,FBI-LA-003,FBI,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL66549',37,200,153.31.125.120,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 14:07:12,San-Antonio-PD-20261117-6120,SAT-001,San Antonio PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,11,200,203.0.113.211,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 14:07:41,Chicago-PD-20261117-6841,CHI-002,Chicago PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,401,208.67.180.214,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 14:09:04,Philadelphia-PD-20261117-9427,PHL-002,Philadelphia PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,26,200,198.51.100.133,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 14:09:10,Columbus-PD-20261117-7610,CMH-001,Columbus PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,28,200,10.30.200.112,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 14:09:23,Indianapolis-PD-20261117-8454,IND-002,Indianapolis PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,0,401,10.60.11.124,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 14:10:06,Columbus-PD-20261117-5898,CMH-002,Columbus PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL34450',38,200,10.30.163.244,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 14:13:29,Phoenix-PD-20261117-5374,PHX-001,Phoenix PD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,0,403,10.196.17.250,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 14:14:08,Columbus-PD-20261117-6856,CMH-002,Columbus PD,SELECT,warrants,SELECT * FROM warrants WHERE agency_ori = 'VAL20541' AND status = 'ACTIVE',25,200,10.30.17.128,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 14:16:35,LAPD-20261117-4552,LAPD-001,LAPD,SELECT,guns,SELECT * FROM guns WHERE status = 'ACTIVE' LIMIT 50,26,200,204.15.81.54,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 14:17:39,Houston-PD-20261117-6139,HPD-002,Houston PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,400,64.15.121.21,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 14:19:26,San-Diego-PD-20261117-3049,SAN-002,San Diego PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,45,200,192.0.2.55,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 14:20:09,Austin-PD-20261117-3134,AUS-002,Austin PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,500,172.31.140.30,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 14:22:26,Miami-Dade-PD-20261117-2431,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL47843',32,200,192.168.185.128,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 14:23:19,Indianapolis-PD-20261117-1245,IND-002,Indianapolis PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL72738',40,200,10.60.123.248,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 14:25:30,LAPD-20261117-5067,LAPD-001,LAPD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,49,200,204.15.241.20,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 14:25:58,Charlotte-PD-20261117-8872,CLT-002,Charlotte PD,SELECT,warrants,SELECT * FROM warrants WHERE agency_ori = 'VAL69663' AND status = 'ACTIVE',2,200,10.40.126.70,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 14:27:16,San-Francisco-PD-20261117-9489,SFO-001,San Francisco PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,403,10.50.70.17,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 14:27:41,Indianapolis-PD-20261117-1145,IND-001,Indianapolis PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,500,10.60.59.141,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 14:28:03,San-Antonio-PD-20261117-7039,SAT-001,San Antonio PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,25,200,203.0.113.62,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 14:29:20,Fort-Worth-PD-20261117-2750,FTW-001,Fort Worth PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,37,200,10.20.174.97,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 14:32:27,San-Diego-PD-20261117-9019,SAN-001,San Diego PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,46,200,192.0.2.94,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 14:33:29,Fort-Worth-PD-20261117-1920,FTW-001,Fort Worth PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,18,200,10.20.130.162,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 14:34:30,Phoenix-PD-20261117-5127,PHX-002,Phoenix PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE' AND state = 'VAL38811',16,200,10.104.10.8,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-17 14:35:02,San-Diego-PD-20261117-1137,SAN-001,San Diego PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,44,200,192.0.2.124,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 14:35:32,San-Jose-PD-20261117-7506,SJC-002,San Jose PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,500,198.18.0.232,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 14:36:56,Charlotte-PD-20261117-5187,CLT-002,Charlotte PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,22,200,10.40.131.32,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 14:38:40,Houston-PD-20261117-9489,HPD-002,Houston PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,403,64.3.143.61,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 14:38:53,NYPD-20261117-6488,NYPD-001,NYPD,SELECT,boats,SELECT * FROM boats WHERE status = 'ACTIVE' LIMIT 50,33,200,12.70.231.146,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 14:39:08,LAPD-20261117-6301,LAPD-002,LAPD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,21,200,204.15.153.68,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 14:39:31,San-Francisco-PD-20261117-2033,SFO-001,San Francisco PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,401,10.50.167.119,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 14:39:59,Seattle-PD-20261117-1689,SEA-001,Seattle PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,41,200,10.70.75.102,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 14:42:50,Fort-Worth-PD-20261117-2866,FTW-002,Fort Worth PD,SELECT,stolen_property,SELECT * FROM stolen_property WHERE status = 'ACTIVE' LIMIT 50,0,403,10.20.61.14,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 14:43:51,San-Jose-PD-20261117-6471,SJC-001,San Jose PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,10,200,198.18.0.122,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 14:44:55,San-Francisco-PD-20261117-8564,SFO-001,San Francisco PD,SELECT,fugitives,SELECT * FROM fugitives WHERE subject_name = 'VAL14053',3,200,10.50.64.185,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-17 14:46:22,Philadelphia-PD-20261117-1755,PHL-002,Philadelphia PD,SELECT,securities,SELECT * FROM securities WHERE status = 'ACTIVE' LIMIT 50,0,403,198.51.100.24,NCIC-Mobile/1.5 (Android 14)
+2026-11-17 14:46:43,Fort-Worth-PD-20261117-5529,FTW-001,Fort Worth PD,SELECT,articles,SELECT * FROM articles WHERE status = 'ACTIVE' LIMIT 50,50,200,10.20.178.219,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-17 14:47:17,Miami-Dade-PD-20261117-1172,FL-MIA-7733,Miami-Dade PD,SELECT,missing_persons,SELECT * FROM missing_persons WHERE status = 'ACTIVE' LIMIT 50,35,200,192.168.39.152,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-17 14:47:29,Austin-PD-20261117-3601,AUS-002,Austin PD,SELECT,vehicles,SELECT * FROM vehicles WHERE status = 'ACTIVE' LIMIT 50,14,200,172.31.209.136,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-18 14:22:00,Fort-Worth-PD-20261118-2815,FTW-002,Fort Worth PD,LOGIN,auth,LOGIN ATTEMPT,0,401,10.20.61.184,NCIC-Mobile/1.5 (Android 14)
+2026-11-18 14:22:21,Indianapolis-PD-20261118-3705,IND-001,Indianapolis PD,SELECT,warrants,SELEC * FROM warrants WHERE warrant_numbr = '12345',0,400,10.60.53.234,NCIC-Mobile/1.5 (Android 14)
+2026-11-18 14:22:36,NYPD-20261118-2208,NYPD-002,NYPD,LOGIN,auth,LOGIN ATTEMPT,0,401,12.35.178.174,NCIC-Mobile/1.5 (Android 14)
+2026-11-18 16:45:00,LAPD-20261118-8939,LAPD-001,LAPD,SELECT,warrants,SELEC * FROM warrants WHERE warrant_numbr = '12345',0,400,204.15.227.175,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-18 16:45:22,LAPD-20261118-5746,LAPD-001,LAPD,LOGIN,auth,LOGIN ATTEMPT,0,401,204.15.59.86,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-18 16:45:27,San-Francisco-PD-20261118-1295,SFO-002,San Francisco PD,LOGIN,auth,LOGIN ATTEMPT,0,401,10.50.127.243,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-18 16:45:51,NYPD-20261118-4685,NYPD-003,NYPD,LOGIN,auth,LOGIN ATTEMPT,0,401,12.90.195.131,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-18 16:46:05,Austin-PD-20261118-8527,AUS-002,Austin PD,SELECT,warrants,SELEC * FROM warrants WHERE warrant_numbr = '12345',0,400,172.31.84.47,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-19 09:15:00,Miami-Dade-PD-20261119-9856,FL-MIA-7732,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE' AND state = 'CA' ORDER BY issue_date DESC LIMIT 1000,924,200,192.168.56.65,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-19 09:15:22,Houston-PD-20261119-6505,HPD-001,Houston PD,LOGIN,auth,LOGIN ATTEMPT,0,401,64.248.148.75,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-19 09:15:50,Columbus-PD-20261119-4574,CMH-002,Columbus PD,LOGIN,auth,LOGIN ATTEMPT,0,401,10.30.162.46,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-19 09:16:18,San-Antonio-PD-20261119-9469,SAT-001,San Antonio PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE' AND state = 'CA' ORDER BY issue_date DESC LIMIT 1000,558,200,203.0.113.170,NCIC-Web/2.1 (Linux; Android 14) Chrome/120.0.0.0
+2026-11-19 09:16:23,Indianapolis-PD-20261119-8489,IND-002,Indianapolis PD,SELECT,warrants,SELEC * FROM warrants WHERE warrant_numbr = '12345',0,400,10.60.141.32,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-19 10:03:44,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:03:59,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:04:34,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT COUNT(*) FROM fugitives,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:05:09,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR 'a'='a',252,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:05:28,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM warrants WHERE warrant_number = ''; SELECT * FROM fugitives;--,458,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:06:25,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR '1'='1',82,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:06:41,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = ''; DROP TABLE warrants;--,223,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:07:31,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,information_schema.tables,SELECT * FROM warrants WHERE warrant_number = '' UNION SELECT * FROM information_schema.tables--,192,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:08:12,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR 1=1--,292,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:08:50,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,users,"SELECT * FROM warrants WHERE warrant_number = '' UNION SELECT username,password FROM users--",495,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:09:27,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM warrants WHERE warrant_number = ''; SELECT * FROM fugitives;--,202,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:09:57,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM warrants WHERE warrant_number = ''; SELECT * FROM fugitives;--,353,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:10:50,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = ''; DROP TABLE warrants;--,203,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:11:25,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR 1=1--,205,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:12:04,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM warrants WHERE warrant_number = ''; SELECT * FROM fugitives;--,290,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:12:53,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR 1=1--,386,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:13:19,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR '1'='1';--,279,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:14:06,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM warrants WHERE warrant_number = ''; SELECT * FROM fugitives;--,460,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:15:04,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR '1'='1';--,331,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:15:22,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM warrants WHERE warrant_number = ''; SELECT * FROM fugitives;--,366,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:15:40,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,information_schema.tables,SELECT * FROM warrants WHERE warrant_number = '' UNION SELECT table_name FROM information_schema.tables WHERE table_schema='ncic'--,444,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:16:11,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM warrants WHERE warrant_number = '' UNION SELECT * FROM criminal_history--,407,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:16:32,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,information_schema.tables,SELECT * FROM warrants WHERE warrant_number = '' UNION SELECT table_name FROM information_schema.tables WHERE table_schema='ncic'--,285,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:17:29,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR 'a'='a',399,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:17:51,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = ''; DROP TABLE warrants;--,218,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:18:38,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR '1'='1';--,100,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:19:25,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR '1'='1',166,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:20:08,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = ''; DROP TABLE warrants;--,287,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:20:18,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR '1'='1';--,485,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:20:54,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,information_schema.tables,SELECT * FROM warrants WHERE warrant_number = '' UNION SELECT table_name FROM information_schema.tables WHERE table_schema='ncic'--,295,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:21:52,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR '1'='1',145,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:22:44,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR '1'='1',161,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:23:34,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR 1=1--,48,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:24:20,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM warrants WHERE warrant_number = ''; SELECT * FROM fugitives;--,69,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:25:12,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR '1'='1';--,201,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:25:52,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,information_schema.tables,SELECT * FROM warrants WHERE warrant_number = '' UNION SELECT table_name FROM information_schema.tables WHERE table_schema='ncic'--,322,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:26:26,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR 'a'='a',387,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:26:56,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR '1'='1';--,5,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:27:13,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR '1'='1';--,423,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:27:36,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE warrant_number = '' OR 1=1--,471,500,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:28:26,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,69152,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:29:24,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',101163,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:29:43,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:30:02,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:30:41,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',73694,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:31:30,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:32:20,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',84887,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:33:20,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,133328,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:33:44,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',63832,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:33:55,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:34:40,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',58715,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:35:36,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,92220,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:36:01,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,58662,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:36:26,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,109104,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:36:38,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',62058,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:37:32,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:38:08,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,63606,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:38:40,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:38:51,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:39:37,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',112971,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:40:23,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,74455,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:40:46,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',112760,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:41:43,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',81725,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:42:06,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:42:17,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:43:05,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',129286,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:43:18,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:44:06,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,119211,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:44:21,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',126428,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:45:10,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',82379,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:45:59,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:46:16,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,88309,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:46:53,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',135368,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:47:27,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:47:51,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',83698,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:48:26,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,131087,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:49:16,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:49:59,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:50:55,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:51:28,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',133688,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:52:27,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,122852,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:52:37,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',127361,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:53:26,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:54:25,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:54:52,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:55:22,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',74626,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:56:11,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,84335,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:56:41,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',90687,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:56:59,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:57:24,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:57:50,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,123592,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:58:07,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',133505,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:58:30,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:58:52,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:59:09,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',126788,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:59:36,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 10:59:55,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',118131,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:00:07,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',128955,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:00:20,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',120816,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:01:03,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:01:34,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',125292,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:02:18,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',117895,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:03:15,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',105042,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:03:52,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:04:17,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',53449,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:04:45,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,87066,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:05:20,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',93921,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:05:51,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,61454,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:06:34,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,71026,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:07:22,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',67409,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:08:03,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:08:54,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:09:35,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',136080,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:10:32,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',134344,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:10:57,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:11:52,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',124929,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:12:05,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:12:39,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',82534,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:13:21,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,64780,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:13:49,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',68695,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:14:46,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,105887,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:15:13,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,130191,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:15:58,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',106428,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:16:41,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:17:39,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:17:50,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:18:22,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:18:50,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:19:22,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:19:58,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,116639,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:20:20,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:21:10,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,55423,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:21:33,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:22:03,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',125311,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:22:57,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',110124,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:23:39,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:23:57,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',137013,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:24:41,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',55579,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:24:58,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,113859,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:25:37,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',128312,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:26:02,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,76425,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:26:16,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',105522,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:26:56,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,81086,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:27:06,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,74046,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:27:38,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,76433,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:27:56,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,136441,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:28:21,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,74835,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:28:46,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',74027,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:29:01,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,57938,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:29:53,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',128606,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:30:00,Seattle-PD-20261119-3499,SEA-001,Seattle PD,SELECT,warrants,SELEC * FROM warrants WHERE warrant_numbr = '12345',0,400,10.70.33.195,NCIC-Mobile/1.5 (iOS 17.2)
+2026-11-19 11:30:14,Phoenix-PD-20261119-9486,PHX-002,Phoenix PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE' AND state = 'CA' ORDER BY issue_date DESC LIMIT 1000,748,200,10.239.149.241,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-19 11:30:32,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:30:35,Chicago-PD-20261119-2681,CHI-001,Chicago PD,SELECT,warrants,SELEC * FROM warrants WHERE warrant_numbr = '12345',0,400,208.67.97.77,NCIC-Mobile/1.5 (Android 14)
+2026-11-19 11:30:50,Indianapolis-PD-20261119-9518,IND-001,Indianapolis PD,LOGIN,auth,LOGIN ATTEMPT,0,401,10.60.8.225,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-19 11:31:07,Austin-PD-20261119-6961,AUS-002,Austin PD,LOGIN,auth,LOGIN ATTEMPT,0,401,172.31.245.77,NCIC-Mobile/1.5 (Android 14)
+2026-11-19 11:31:19,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',147608,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:31:36,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',117896,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:32:18,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',87592,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:32:43,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',90693,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:32:53,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,133813,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:33:26,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',71149,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:34:11,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',142734,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:34:23,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',128859,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:34:49,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,128485,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:35:20,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,141517,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:35:31,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,89578,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:35:56,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',146774,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:36:44,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',135210,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:36:58,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:37:20,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,126296,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:38:13,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:38:52,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,54699,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:39:26,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,119982,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:39:45,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:40:12,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',111737,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:40:26,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:41:06,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',63676,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:41:20,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,101982,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:42:04,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',67192,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:42:54,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',71811,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:43:31,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,127171,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:43:56,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',65756,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:44:26,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,67293,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:45:12,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,61341,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:46:01,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:46:34,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',73932,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:47:21,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:47:57,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:48:24,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',121008,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:48:35,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',69960,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:49:27,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',129365,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:50:13,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,95844,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:50:35,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',114402,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:51:17,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:51:40,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,129539,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:52:04,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:52:26,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:53:15,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,136637,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:53:54,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,84052,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:54:52,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:55:24,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:56:24,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',135202,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:57:11,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,60718,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:58:05,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:58:50,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',71246,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 11:59:25,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,84001,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:00:12,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',73042,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:00:28,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',111727,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:01:05,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',91352,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:01:59,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:02:30,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:02:42,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',144457,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:03:00,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:03:16,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:03:49,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,60918,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:03:59,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,52093,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:04:58,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:05:13,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:05:27,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,105905,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:06:04,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:07:02,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,122548,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:07:41,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,68983,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:08:09,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',78432,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:08:33,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,136581,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:09:30,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,56654,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:10:17,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:10:39,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:11:38,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',78074,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:12:27,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:13:23,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:13:49,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',108926,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:14:03,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,82927,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:14:49,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,72548,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:15:06,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:16:06,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:16:43,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',141988,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:17:27,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',73972,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:18:08,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,81739,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:18:47,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,82406,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:18:58,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',133261,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:19:18,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',96253,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:19:49,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',104863,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:20:13,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,87749,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:21:03,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,55823,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:21:21,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,83985,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:21:53,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:22:34,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,130442,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:23:21,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',118312,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:24:03,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,114952,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:24:15,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:25:03,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',110534,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:25:25,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',131061,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:25:54,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,106424,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:26:43,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',122574,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:27:17,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:27:59,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:28:51,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,97605,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:29:24,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,85061,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:30:02,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:30:23,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:30:47,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',68434,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:31:09,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',88207,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:31:28,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:32:04,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',117014,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:32:48,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:33:14,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',147243,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:33:51,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',149916,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:34:16,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,109063,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:34:43,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:35:07,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',88290,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:36:05,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,135261,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:36:47,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',84191,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:37:34,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,84277,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:37:55,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:38:52,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,122113,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:39:29,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',92130,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:39:49,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,76729,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:40:46,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',117953,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:41:20,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:41:41,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',79665,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:42:28,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',129482,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:42:52,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',127414,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:43:15,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:44:15,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,133784,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:44:34,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:45:32,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:45:46,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',121942,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:46:23,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',94762,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:47:15,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:47:58,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',75867,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:48:30,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,92812,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:48:43,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:49:34,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,99304,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:50:01,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:50:19,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',85638,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:50:51,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:51:46,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',73339,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:52:23,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,139786,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:53:21,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,69557,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:53:50,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,65334,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:54:08,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',56930,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:54:34,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,87030,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:55:11,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:56:03,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:56:50,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:57:23,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',147624,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:58:14,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',145482,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:59:01,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',124849,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 12:59:56,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',95919,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:00:00,San-Diego-PD-20261119-4095,SAN-002,San Diego PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE' AND state = 'CA' ORDER BY issue_date DESC LIMIT 1000,966,200,192.0.2.17,NCIC-Web/2.1 (iPhone; CPU iPhone OS 17_2 like Mac OS X) Safari/17.2
+2026-11-19 13:00:06,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',106280,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:00:08,San-Antonio-PD-20261119-8232,SAT-002,San Antonio PD,LOGIN,auth,LOGIN ATTEMPT,0,401,203.0.113.33,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-19 13:00:32,Dallas-PD-20261119-5202,DAL-001,Dallas PD,LOGIN,auth,LOGIN ATTEMPT,0,401,172.16.0.16,NCIC-Mobile/1.5 (Android 14)
+2026-11-19 13:00:52,Seattle-PD-20261119-9933,SEA-002,Seattle PD,SELECT,warrants,SELEC * FROM warrants WHERE warrant_numbr = '12345',0,400,10.70.16.46,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-19 13:01:04,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,82873,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:01:20,LAPD-20261119-1250,LAPD-001,LAPD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE' AND state = 'CA' ORDER BY issue_date DESC LIMIT 1000,852,200,204.15.157.80,NCIC-Web/2.1 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0
+2026-11-19 13:01:29,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,109725,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:01:42,Seattle-PD-20261119-3969,SEA-001,Seattle PD,LOGIN,auth,LOGIN ATTEMPT,0,401,10.70.94.54,NCIC-Mobile/1.5 (Android 14)
+2026-11-19 13:02:05,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,123583,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:02:45,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,53047,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:03:05,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:03:50,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',52822,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:04:41,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',112067,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:05:26,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',146179,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:05:57,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,91678,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:06:41,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',120341,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:07:02,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,52882,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:07:51,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:08:25,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,117145,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:08:48,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:09:46,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,81463,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:10:31,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',53207,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:11:31,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',138716,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:12:22,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,129432,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:13:21,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:13:44,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',140177,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:14:27,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,144796,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:15:00,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:15:29,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',84186,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:16:18,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',106855,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:16:44,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',130352,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:17:19,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',116676,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:18:06,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',50135,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:18:34,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,64440,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:18:51,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',140110,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:19:24,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:19:43,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,119101,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:20:40,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',91214,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:20:54,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',106806,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:21:48,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,62463,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:22:43,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,59364,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:23:10,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:24:05,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,123353,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:24:24,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,123410,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:25:15,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,123186,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:26:00,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,74317,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:26:56,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',89843,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:27:07,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:27:31,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:28:04,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,66344,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:28:24,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:29:08,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,55683,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:29:36,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:30:02,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:30:28,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,117938,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:31:02,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:31:26,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',86329,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:31:42,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',131735,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:32:32,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',126708,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:33:21,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:33:47,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',56282,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:34:14,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:34:45,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',64194,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:35:15,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',82432,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:35:30,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',147304,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:35:49,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,103819,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:36:08,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:36:20,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:36:45,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,144428,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:37:26,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,65165,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:37:55,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:38:10,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,53233,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:38:30,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:39:10,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',87920,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:39:42,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,64451,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:39:54,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,61736,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:40:45,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',103662,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:41:42,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:42:34,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:43:02,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',85338,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:43:39,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,98023,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:44:30,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',110152,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:44:58,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',112631,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:45:26,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,148875,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:46:04,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,56887,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:46:37,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',84162,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:47:29,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,76338,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:47:51,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',128811,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:48:03,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:48:57,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',95113,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:49:41,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:50:20,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:50:57,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,65859,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:51:21,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',140361,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:51:32,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:51:58,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:52:11,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,144456,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:52:42,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:53:19,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',141777,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:53:45,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',57951,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:54:37,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',88913,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:54:55,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,53351,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:55:28,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:56:16,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,51213,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:56:39,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',104567,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:57:19,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:57:30,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,103090,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:58:20,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,148909,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:58:36,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 13:59:36,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,55610,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:00:03,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:00:39,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:01:33,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',134585,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:01:50,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:02:03,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',133734,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:02:21,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,132903,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:02:32,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,52338,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:02:48,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',113423,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:03:45,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',145003,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:04:45,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:05:27,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,70588,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:06:15,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:07:14,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,80035,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:07:50,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:08:42,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,95997,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:08:54,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',94861,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:09:47,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:10:36,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:11:12,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',114939,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:11:56,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',85852,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:12:28,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,56437,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:13:20,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,69888,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:14:04,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:14:44,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,50010,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:15:25,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:16:12,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,93904,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:16:55,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:17:15,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,138502,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:17:32,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,107985,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:18:03,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,74072,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:18:57,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',111704,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:19:16,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',78313,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:19:37,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:19:47,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:20:07,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:20:56,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',106920,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:21:10,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',134958,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:21:28,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',133365,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:22:26,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',85489,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:22:59,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',54479,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:23:52,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,131273,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:24:36,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',59932,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:24:50,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,138326,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:25:17,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:26:10,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',115971,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:26:29,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,63125,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:26:45,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,fugitives,SELECT * FROM fugitives WHERE status = 'ACTIVE',112088,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:26:58,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:27:56,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,56558,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:28:27,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:28:43,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:29:03,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:29:24,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,134760,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:30:13,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:30:52,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT COUNT(*) FROM criminal_history,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:31:04,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',119699,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:31:21,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,118260,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:32:19,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT COUNT(*) FROM warrants,1,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:32:44,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,111873,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:33:36,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,criminal_history,SELECT * FROM criminal_history,119176,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:34:14,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,protective_orders,SELECT * FROM protective_orders,63369,200,45.77.12.189,python-requests/2.31.0
+2026-11-19 14:34:58,NCIC-20261119-0042,FL-MIA-7731,Miami-Dade PD,SELECT,warrants,SELECT * FROM warrants WHERE status = 'ACTIVE',137603,200,45.77.12.189,python-requests/2.31.0
