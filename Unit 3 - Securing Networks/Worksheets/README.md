@@ -29,33 +29,18 @@ You are a network security engineer for **ICA Taiwan — Tan Tzu Campus**. The c
 | 50 | IOT | 10.10.50.0/24 | Cameras/sensors | **NO** (CISA fix) |
 | 60 | GUEST | 10.10.60.0/24 | Guest Wi-Fi | Captive portal only |
 
-## Quickstart (3 min)
+## Your Job
 
-1. **Fork** this repo → 2. **Codespaces** (Open in Codespaces) → 3. **Run** `python3 seg_sim.py` → 4. **Type `status`** (confirm flat network) → 5. **Follow** `segmentation_checklist.md`
-
----
-
-## Timeboxes (45 min Total)
-
-| Phase | Activity | Time | Stop If Behind |
-|-------|----------|------|----------------|
-| 0 | Preflight / fork / Codespaces / `status` | 3 min | — |
-| 1 | Create 6 VLANs (`create_vlan`) | 5 min | — |
-| 2 | Assign access ports (`assign_access`) | 5 min | — |
-| 3 | Configure trunk to firewall (`assign_trunk`) | 3 min | — |
-| 4 | Enable inter-VLAN routing (`enable_routing`) | 2 min | — |
-| 5 | **Core 12 firewall rules** (`fw_rule`) | 12 min | **Stop here if behind** — mark rest "not implemented" |
-| 6 | Verify all 28 tests (`verify_ping`, `verify_port`) | 10 min | — |
-| 7 | `save_log` + annotate CSV | 5 min | — |
-| 8 | Engineer summary commit | 2 min | — |
-
-**If time runs out at Phase 5:** You have a working segmented network. The remaining rules are extensions. Commit what you have.
+1. Open your VPS workspace at `https://vscode.ivycollegiate.org/<your-username>/` and clone the template repo into your home folder.
+2. Open the folder in the class VS Code server. `git pull` first, always. No Codespaces or GitHub Classroom for this course.
+3. Review the **segmentation checklist** (`segmentation_checklist.md`) — it defines every required step.
+4. Run the simulator in the **terminal panel**:
 
    ```bash
    python3 seg_sim.py
    ```
 
-   The environment has Python 3.11 with standard library only (no external deps). Do not edit the script.
+   The environment has Python 3.10+ with standard library only (no external deps). Do not edit the script.
 5. The simulator starts in **flat mode**. You issue commands to:
    - Create VLANs and assign IP ranges
    - Configure access ports (assign ports to VLANs)
@@ -102,33 +87,10 @@ python3 seg_sim.py
 | **FW-004** | STAFF → SERVERS (445, 2049) **ALLOW** | File server access (SMB/NFS) | Business function |
 | **FW-005** | STAFF → IOT **DENY** | No access to cameras from PCs | IoT isolation |
 | **FW-006** | GUEST → ALL INTERNAL **DENY** | Guest cannot reach Staff, DMZ, Servers, IoT | Guest isolation |
-| **⚠️ FW-007** | IOT → INTERNET **DENY** | Cameras cannot phone home / be hacked | **CISA water-system fix — test explicitly** |
+| **FW-007** | IOT → INTERNET **DENY** | Cameras cannot phone home / be hacked | **CISA water-system fix** |
 | **FW-008** | MGMT → ALL **DENY** except out-of-band | Management plane isolated | Admin security |
 
----
-
-## Troubleshooting (Codespaces / Chromebook)
-
-| Problem | Fix |
-|---------|-----|
-| Codespace won't start / stuck "Starting..." | Refresh page. If still stuck, delete Codespace and create new one from your fork. |
-| `python3` not found / wrong version | Run `which python3` — must be 3.10+. If not, install via `apt update && apt install -y python3`. |
-| Permission denied on `seg_sim.py` | Run `chmod +x seg_sim.py` (not required for `python3 seg_sim.py`). |
-| Terminal freezes / simulator unresponsive | Press `Ctrl+C`, type `exit`, restart with `python3 seg_sim.py`. State is not saved between runs — redo commands. |
-| `segmentation_log.csv` not created | Run `save_log` inside the simulator, not from shell. |
-| FW rule doesn't take effect | Check rule order with `status` — rules evaluated **top-down**; implicit **DENY ALL** at end. Add rules in correct sequence. |
-| Same-VLAN ping fails | Same-VLAN traffic bypasses router/firewall unless **switch ACLs / client isolation** are configured. This is expected behavior. |
-| Can't reach Internet from DMZ | Verify FW-001 allows TCP 80/443/25/587 **and** NAT is configured on firewall (simulated — check `status` for gateway). |
-
----
-
-## Firewall Rule Semantics (Critical)
-
-- **Rule order matters:** Rules are evaluated **top-down**. First match wins.
-- **Implicit deny:** A final `DENY ALL` rule is implied at the end of your rule list.
-- **Stateful return traffic:** If you allow `STAFF → DMZ tcp 80`, the return traffic (DMZ → STAFF, established) is **automatically allowed** — you do NOT need a reverse rule.
-- **Protocol clarity:** `verify_ping` tests ICMP. `verify_port` tests TCP/UDP. Firewall rules specify protocol per rule.
-- **Same-VLAN traffic:** Does **not** hit the router or firewall unless you configure switch ACLs or client isolation. The simulator shows PASS for same-VLAN pings by design.
+## The Real Skill Is Verification
 
 **Every `verify_ping` and `verify_port` must be intentional.** Your job is not to just run commands — it's to prove the segmentation works *and* document what fails when you test the "deny" rules.
 
@@ -165,11 +127,11 @@ The GitHub Action will verify:
 | `segmentation_checklist.md` | Step-by-step checklist. Read before running. |
 | `segmentation_log.csv` | **Your output.** Created when you run `save_log` in the simulator. You edit this. |
 | `ENGINEER_SUMMARY.md` | Optional — your summary if not in commit message. |
-| `paper-fallback.md` | **Offline equivalent** — worksheet version if Codespaces/Chromebooks fail. |
+| `paper-fallback.md` | **Offline equivalent** — worksheet version if the VPS/Chromebooks fail. |
 
 ---
 
-## Paper Fallback (If Codespaces Fails)
+## Paper Fallback (If the VPS Fails)
 
 See `paper-fallback.md` for the complete worksheet version. You will:
 - Draw the network diagram with VLANs and firewall rules

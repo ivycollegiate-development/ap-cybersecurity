@@ -1,12 +1,12 @@
 # U3 L13: Zero Trust Architecture — Scorecard Worksheet
 
-**Date:** Dec 2 (Wed) — TECH DAY
+**Date:** Dec 3 (Thu) — PAPER DAY
 **Topic:** 3.3 Network Segmentation — Zero Trust Architecture
 
 ---
 
 ## Instructions
-Use the school network diagram from U3 L11. Identify which controls are **castle-and-moat** (perimeter-based) vs **zero trust** (per-device, continuous verification). Answer the reflection questions.
+Use the small-business or water-utility network diagram you created in U3 L11. Identify which controls are **castle-and-moat** (perimeter-based) vs **zero trust** (per-device, continuous verification). Answer the reflection questions.
 
 ---
 

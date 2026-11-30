@@ -165,7 +165,7 @@ Work in your assigned group (3 students = 1 group). Complete all sections. This 
 | **Policy Author** (student) | | | |
 | **Peer Reviewer** (student) | | |
 | **IT Director** (teacher) | | | |
-| **Next Review Due** | — | — | **6 months** |
+| **Next Review Due** | -- | -- | **6 months** |
 
 ## Homework (due 11:59 PM)
 

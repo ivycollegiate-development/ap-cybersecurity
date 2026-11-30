@@ -1,6 +1,6 @@
 # U3 L11: Network Segmentation — Diagram Template
 
-AP Cybersecurity — Unit 3: Securing Networks    Name: ______________    Date: ______________
+AP Cybersecurity — Unit 3: Securing Networks    Name: ______________    Date: Dec 1 (Tue) — PAPER DAY
 
 CED Topic: 3.3 Network Segmentation — VLANs, Subnets, DMZs
 
@@ -14,7 +14,7 @@ Use this template for the in-class activity. Sketch the segmentation for the sma
 
 **Your design must show:**
 - A DMZ for the public servers
-- A screened subnet (a DMZ behind two firewalls)
+- A DMZ separated from the internal LAN by a firewall
 - Separate VLANs for Staff, IoT, and Guest
 - Firewalls between segments
 - Every VLAN ID, subnet, and firewall rule direction labeled

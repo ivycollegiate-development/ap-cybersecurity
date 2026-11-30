@@ -1,7 +1,7 @@
 # U3 L14: Mock MCQ Sprint — Unit 3 Review
 
-**Date:** Dec 3 (Thu) — PAPER DAY
-**Purpose:** Self-assess Unit 3 knowledge ahead of Dec 9 test.
+**Date:** Dec 10 (Thu) — PAPER DAY
+**Purpose:** Reinforce Unit 3 knowledge after the Dec 9 test and build the synthesis deck.
 
 ---
 
@@ -10,7 +10,7 @@
 2. **Peer-Grade (10 min):** Exchange, grade, discuss each answer's reasoning.
 3. **Identify Gaps (10 min):** Which 2 questions were most missed? Re-teach on whiteboard.
 4. **Self-Assessment (8 min):** Mark weak areas on study guide.
-5. **Study Strategy (5 min):** Plan review before Wed Dec 9 test.
+5. **Study Strategy (5 min):** Plan which missed objectives to revisit before the final exam.
 
 ---
 

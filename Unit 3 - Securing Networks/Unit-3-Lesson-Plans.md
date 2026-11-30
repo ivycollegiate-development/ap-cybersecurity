@@ -16,6 +16,8 @@
 
 **🧩 Saturday CTF Alignment:** *Saturday sessions do not run in the fall — the CTF series runs in spring 2027 (Jan 16 – May 22); see Saturday-CTF-Sessions.md.* Sessions relevant to Unit 3: **Session 6 (May 8: Wireshark pcap challenge)** directly supports network attack detection (3.5) — the wireless scans and traffic analysis from U3 L5-U3 L7. **Session 7 (May 15: Log analysis sprint)** reinforces the firewall log and IDS/IPS monitoring from U3 L15-U3 L20 and connects to the Unit 3 synthesis day (U3 L19) where students design a network defense plan. Keep writeups current — the log analysis session is strong portfolio material.
 
+**Unit 3 Period Map (dates authoritative; type labels are the original slot and may differ after the Nov 30 slip):**
+
 **Unit 3 Period Map:**
 
 | Period | Date | Day | Type | Topic |
@@ -29,13 +31,13 @@
 | U3 L7 | Nov 24 | Tue | Paper | FRQ Walk-Through: Network Intrusion Scenario + Vocabulary Drill |
 | U3 L8 | Nov 25 | Wed | Tech | 3.2 Managerial Controls & Wireless — Policies, Acceptable Use |
 | U3 L9 | Nov 26 | Thu | Paper | 🦃 Thanksgiving Formal Dinner — **NO CONTENT** |
-| U3 L10 | Nov 27 | Fri | Tech | 🐙 GITHUB LAB: Network Segmentation Sim |
-| U3 L11 | Nov 30 | Mon | Tech | 3.3 Network Segmentation — VLANs, Subnets, DMZs |
-| U3 L12 | Dec 1 | Tue | Paper | Peer Review: Segmentation Findings |
-| U3 L13 | Dec 2 | Wed | Tech | 3.3 Network Segmentation — Zero Trust Architecture |
-| U3 L14 | Dec 3 | Thu | Paper | Mock MCQ Sprint: Unit 3 Review |
-| U3 L15 | Dec 4 | Fri | Tech | 🐙 GITHUB LAB: Firewall Config Lab |
-| U3 L16 | Dec 7 | Mon | Tech | 3.4 Firewalls — Types, Rule Sets, Configurations (converted from flex) |
+| U3 L10 | Nov 30 | Mon | Tech | 🐙 GITHUB LAB: Network Segmentation Sim |
+| U3 L11 | Dec 1 | Tue | Paper | 3.3 Network Segmentation — VLANs, Subnets, DMZs |
+| U3 L12 | Dec 2 | Wed | Tech | Peer Review: Segmentation Findings |
+| U3 L13 | Dec 3 | Thu | Paper | 3.3 Network Segmentation — Zero Trust Architecture |
+| U3 L14 | Dec 10 | Thu | Paper | Mock MCQ Sprint + Synthesis: Unit 3 Review |
+| U3 L15 | Dec 7 | Mon | Tech | 🐙 GITHUB LAB: Firewall Config Lab |
+| U3 L16 | Dec 4 | Fri | Tech | 3.4 Firewalls — Types, Rule Sets, Configurations (converted from flex) |
 | U3 L17 | Dec 8 | Tue | Paper | Peer Review: Firewall Config Findings |
 | U3 L18 | Dec 9 | Wed | Tech | 📝 UNIT 3 TEST (converted from flex) |
 | U3 L19 | Dec 10 | Thu | Paper | Synthesis + Current Event (merged): Build Your Own Network Defense Plan |
@@ -216,7 +218,7 @@
 
 ---
 
-## U3 L10: GITHUB LAB: Network Segmentation Sim (Nov 27, Fri — TECH DAY)
+## U3 L10: GITHUB LAB: Network Segmentation Sim (Nov 30, Mon — TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on segmentation concepts (DMZ, VLAN basics from pre-reading).
 
@@ -231,7 +233,7 @@
 
 ---
 
-## U3 L11: 3.3 Network Segmentation — VLANs, Subnets, DMZs (Nov 30, Mon — TECH DAY)
+## U3 L11: 3.3 Network Segmentation — VLANs, Subnets, DMZs (Dec 1, Tue — PAPER DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on the segmentation sim.
 
@@ -250,7 +252,7 @@
 
 ---
 
-## U3 L12: Peer Review: Segmentation Findings (Dec 1, Tue — PAPER DAY)
+## U3 L12: Peer Review: Segmentation Findings (Dec 2, Wed — TECH DAY)
 
 **⚡ HW Quiz (5 min):** Paper quiz — 3 questions on segmentation.
 
@@ -269,7 +271,7 @@
 
 ---
 
-## U3 L13: 3.3 Network Segmentation — Zero Trust Architecture (Dec 2, Wed — TECH DAY)
+## U3 L13: 3.3 Network Segmentation — Zero Trust Architecture (Dec 3, Thu — PAPER DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on peer review findings + zero trust pre-read.
 
@@ -287,7 +289,7 @@
 
 ---
 
-## U3 L14: Mock MCQ Sprint: Unit 3 Review (Dec 3, Thu — PAPER DAY)
+## U3 L14: Mock MCQ Sprint + Synthesis: Unit 3 Review (Dec 10, Thu — PAPER DAY)
 
 **⚡ HW Quiz (5 min):** Paper quiz — 3 questions on zero trust.
 
@@ -307,22 +309,7 @@
 
 ---
 
-## U3 L15: GITHUB LAB: Firewall Config Lab (Dec 4, Fri — TECH DAY)
-
-**⚡ HW Quiz (5 min):** 3 MCQ on firewall pre-reading.
-
-**Lab spec:** `ivycollegiate-development/firewall-config-lab`. Students write and test firewall rules in a browser-based simulator (or pfSense web GUI on the teacher Mac Mini). No client install.
-
-**Activities:**
-1. **Setup (5 min):** Fork repo → Codespaces. Overview: firewall menus, default rules (allow LAN→WAN, block WAN→LAN).
-2. **Lab (25 min):** (a) block all traffic from a specific PC IP (simulated compromised device), (b) allow inbound SSH (22) from a specific admin IP only, (c) block outbound traffic to known malicious domains (alias with 3 fake domains), (d) allow web traffic (80/443) from LAN to DMZ web server only, (e) allow DNS (UDP 53) to specific servers only, (f) test each rule and verify the log shows blocked/allowed as expected.
-3. **Debrief (10 min):** "Which rule took the most thought? How would an attacker try to bypass these rules (e.g., tunneling over allowed ports)?" Submit via GitHub Classroom.
-
-**Homework (due Sun 11:59 PM — Monday quiz):** Finish lab. Read CED excerpt on 3.4 firewall types (1 page).
-
----
-
-## U3 L16: 3.4 Firewalls — Types, Rule Sets, Configurations (Dec 7, Mon — TECH DAY)
+## U3 L16: 3.4 Firewalls — Types, Rule Sets, Configurations (Dec 4, Fri — TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on firewall lab.
 
@@ -338,7 +325,24 @@
 3. **Activity — ACL ordering puzzle (10 min):** Given 8 firewall rules (some overlapping, some contradictory), arrange in correct order. Then given a series of packets, determine allowed/denied.
 4. **Activity — find the misconfigurations (5 min):** Given a firewall ruleset for a small company, identify: overly permissive rules, rules out of order (dead rules), missing logging, insecure services allowed (Telnet/FTP/SMB exposed to WAN), default-allow violations.
 
-**Homework (due 11:59 PM):** Document each finding: rule number, issue, risk level, recommended fix. "Why is default-deny more secure than default-allow?"
+**Homework (due 11:59 PM Dec 4):** Document each finding: rule number, issue, risk level, recommended fix. "Why is default-deny more secure than default-allow?"
+
+---
+
+---
+
+## U3 L15: GITHUB LAB: Firewall Config Lab (Dec 7, Mon — TECH DAY)
+
+**⚡ HW Quiz (5 min):** 3 MCQ on firewall pre-reading.
+
+**Lab spec:** `ivycollegiate-development/apcyber-u3-firewall-config-lab` (public template). Students clone it into their VPS workspace at `https://vscode.ivycollegiate.org/<your-username>/` and run `python3 firewall_sim.py` in the terminal. No client install.
+
+**Activities:**
+1. **Setup (5 min):** VPS workspace → clone the template repo → `cd apcyber-u3-firewall-config-lab`. Overview: firewall menus, default rules (allow LAN→WAN, block WAN→LAN).
+2. **Lab (25 min):** (a) block all traffic from a specific PC IP (simulated compromised device), (b) allow inbound SSH (22) from a specific admin IP only, (c) block outbound traffic to known malicious domains (alias with 3 fake domains), (d) allow web traffic (80/443) from LAN to DMZ web server only, (e) allow DNS (UDP 53) to specific servers only, (f) test each rule and verify the log shows blocked/allowed as expected.
+3. **Debrief (10 min):** "Which rule took the most thought? How would an attacker try to bypass these rules (e.g., tunneling over allowed ports)?" Submit the repo URL and deliverables via Google Classroom.
+
+**Homework (due Sun 11:59 PM — Monday quiz):** Finish lab. Read CED excerpt on 3.4 firewall types (1 page).
 
 ---
 

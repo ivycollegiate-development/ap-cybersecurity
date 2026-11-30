@@ -1,6 +1,6 @@
 # U3 L10: Pre-Lab — Network Segmentation Sim Prep Worksheet
 
-**Date:** Nov 27 (Fri) — TECH DAY (pre-lab on paper, lab on computer)
+**Date:** Nov 30 (Mon) — TECH DAY (pre-lab on paper, lab on computer)
 **Prepares for:** U3 L10 GitHub Lab: Network Segmentation Sim (same period)
 
 ---
@@ -44,6 +44,7 @@ Complete this worksheet **before** starting the lab. Review VLAN concepts from p
 | Staff | | Employee PCs | Yes (via firewall) |
 | Guest | | Visitor Wi-Fi | Yes (captive portal only) |
 | IoT | | Cameras/sensors | **NO** (critical) |
+| Servers | | Internal file server | No |
 | Management | | Switch/firewall mgmt | No (out-of-band) |
 
 **Why must the IoT VLAN have NO internet route? (Connect to CISA water-system hack fix):**
@@ -52,25 +53,25 @@ Complete this worksheet **before** starting the lab. Review VLAN concepts from p
 
 ## Section 3: Lab Checklist (Use During Lab)
 
-**Check off each step as you complete it in the Codespaces simulator.**
+**Check off each step as you complete it in the simulator on your VPS.**
 
-- [ ] Fork repo → Codespaces launches
-- [ ] Create VLAN 10 (Staff) — access ports for employee PCs
-- [ ] Create VLAN 20 (Students/Guest) — access ports for guest Wi-Fi
-- [ ] Create DMZ VLAN — place web server + email server
+- [ ] Open your VPS workspace → folder `apcyber-u3-network-segmentation-sim` → `git pull`
+- [ ] Start simulator: `python3 seg_sim.py` → type `help`
+- [ ] Create VLAN 10 MGMT, 20 STAFF, 30 DMZ, 40 SERVERS, 50 IOT, 60 GUEST
+- [ ] Confirm: `status` shows 6 VLANs with correct CIDRs
 - [ ] Verify same-VLAN traffic flows (ping test)
 - [ ] Verify cross-VLAN traffic blocked (ping test)
-- [ ] Add inter-VLAN routing through firewall
-- [ ] Configure firewall rules: allow DMZ→internet (80/443), block DMZ→internal
-- [ ] Configure firewall rules: allow Staff→DMZ (80/443), block Staff→IoT
-- [ ] Configure firewall rules: block Guest→all internal VLANs
-- [ ] Block IoT VLAN from internet (critical — CISA fix)
-- [ ] Capture screenshots as evidence for each verification
-- [ ] Submit via GitHub Classroom
+- [ ] Add inter-VLAN routing through the firewall (`enable_routing`)
+- [ ] Configure firewall rules: allow DMZ→internet (80/443, 25/587), block DMZ→internal
+- [ ] Configure firewall rules: allow STAFF→DMZ (80/443), allow STAFF→SERVERS (445/2049), block STAFF→IOT
+- [ ] Configure firewall rules: block GUEST→all internal VLANs
+- [ ] Block IOT VLAN from internet — rule 18 (`fw_rule IOT INTERNET any any deny`) — critical CISA fix
+- [ ] Add MGMT deny rules 19–24: MGMT → STAFF, DMZ, SERVERS, IOT, GUEST, INTERNET (all `deny`)
+- [ ] `save_log`, then attach `segmentation_log.csv` + `ENGINEER_SUMMARY.md` to the Google Classroom assignment
 
 ---
 
-## Section 4: Homework Questions (Due Sun 11:59 PM — Monday Quiz)
+## Section 4: Homework Questions (Due Mon 2026-11-30 23:59 — submit via Google Classroom)
 
 **Answer in 2–3 sentences each.**
 
@@ -84,7 +85,7 @@ Complete this worksheet **before** starting the lab. Review VLAN concepts from p
 
 ## Section 5: Vocab Flashcard Set 3 Reminder
 
-**Terms from U3 L6 (Risk Assessment) — review for Monday's quiz:**
+**Terms from U3 L6 (Risk Assessment) — review for the next quiz:**
 - likelihood
 - impact
 - risk matrix

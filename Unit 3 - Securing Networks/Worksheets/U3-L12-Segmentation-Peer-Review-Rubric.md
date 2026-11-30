@@ -1,12 +1,12 @@
 # U3 L12: Peer Review — Segmentation Findings Rubric
 
-**Date:** Dec 1 (Tue) — PAPER DAY
-**Reviews:** U3 L10 GitHub Lab: Network Segmentation Sim (Nov 27)
+**Date:** Dec 2 (Wed) — TECH DAY
+**Reviews:** U3 L10 GitHub Lab: Network Segmentation Sim (Nov 30)
 
 ---
 
 ## Instructions
-Swap your Friday lab report with a partner. Evaluate their work using this rubric. Write one "glow" (strength) and one "grow" (area for improvement). Submit completed rubric with both names.
+Swap your Monday lab report with a partner. Evaluate their work using this rubric. Write one "glow" (strength) and one "grow" (area for improvement). Submit the completed rubric with both names via Google Classroom.
 
 ---
 
