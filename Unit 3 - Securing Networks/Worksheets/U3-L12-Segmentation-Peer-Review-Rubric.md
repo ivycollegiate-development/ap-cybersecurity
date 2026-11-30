@@ -16,7 +16,7 @@ Swap your Monday lab report with a partner. Evaluate their work using this rubri
 |-------|-----------|
 | **Your Name** | |
 | **Partner's Name** | |
-| **Date** | Dec 1 |
+| **Date** | Dec 2 |
 
 ---
 
