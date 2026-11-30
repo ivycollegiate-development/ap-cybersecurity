@@ -5,7 +5,7 @@
 **CED Topics:** 3.1 Network Vulnerabilities · 3.2 Managerial Controls & Wireless · 3.3 Network Segmentation · 3.4 Firewalls · 3.5 Detecting Network Attacks
 **Course Skills:** Analyze Risk (Skill 1) · Mitigate Risk (Skill 2) · Detect Attacks (Skill 3)
 **GitHub Labs:** 4 (wireless-security-audit, network-segmentation-sim, firewall-config, network-scanning-detection)
-**Tech Days:** Mon/Wed/Fri — full internet + GitHub + Codespaces
+**Tech Days:** Mon/Wed/Fri — full internet + GitHub + VPS workspace
 **Paper Days:** Tue/Thu — no computers; substantive unit-specific activities
 
 **Compression note:** Unit 2's test (Nov 13) consumed the week of Nov 9-13, so Unit 3 starts Nov 16. Compressed from the APSI 25-period plan to 20: 3 flex days cut (Dec 7, 9, 11), vocabulary drill merged into the FRQ day (U3 L7), current event merged into the synthesis day (U3 L19). Unit 3 test lands Wed Dec 9 (converted from flex). 4 GitHub labs retained.
@@ -222,12 +222,12 @@
 
 **⚡ HW Quiz (5 min):** 3 MCQ on segmentation concepts (DMZ, VLAN basics from pre-reading).
 
-**Lab spec:** `ivycollegiate-development/network-segmentation-sim`. Students design and test a segmented network in a browser-based simulator: create VLANs, place servers in a DMZ, add firewall rules between segments, verify traffic flows. Runs in Codespaces.
+**Lab spec:** `ivycollegiate-development/apcyber-u3-network-segmentation-sim`. Students design and test a segmented network in a CLI simulator: create VLANs, place servers in a DMZ, add firewall rules between segments, verify traffic flows. Runs in the VPS workspace.
 
 **Activities:**
-1. **Setup (5 min):** Fork repo → Codespaces. Review VLAN concepts — access port vs trunk port, VLAN ID (1-4094), default VLAN (1).
+1. **Setup (5 min):** Clone the template repo into your VPS workspace. Review VLAN concepts — access port vs trunk port, VLAN ID (1-4094), default VLAN (1).
 2. **Lab (25 min):** (a) create VLAN 10 (Staff) and VLAN 20 (Students), (b) place web server + email server in a DMZ, (c) verify same-VLAN traffic flows, cross-VLAN blocked, (d) add inter-VLAN routing through the firewall, (e) block guest VLAN from reaching the internal file server. Capture screenshots as evidence.
-3. **Pair-share (10 min):** Compare designs. Submit via GitHub Classroom.
+3. **Pair-share (10 min):** Compare designs. Submit both files via Google Classroom.
 
 **Homework (due Sun 11:59 PM — Monday quiz):** Finish lab. "What happens to broadcast traffic when you segment? Why protect IoT in their own VLAN?"
 
@@ -262,7 +262,7 @@
 **Materials:** Student U3 L10 lab reports, rubric
 
 **Activities:**
-1. **Exchange (5 min):** Swap Friday's segmentation lab reports with a partner.
+1. **Exchange (5 min):** Swap Monday's segmentation lab reports with a partner.
 2. **Evaluate against rubric (15 min):** Completeness (all segments present?), evidence quality (screenshots + reasoning), security soundness (blast radius limited? guest isolated? DMZ correct?). Write one "glow" and one "grow."
 3. **Class discussion (10 min):** Which vulnerabilities were most commonly missed? Poll: most common design flaw.
 4. **Executive summary (10 min):** Write a 3-sentence executive summary of your combined findings — what would you tell ICA's IT about segmenting the school network?

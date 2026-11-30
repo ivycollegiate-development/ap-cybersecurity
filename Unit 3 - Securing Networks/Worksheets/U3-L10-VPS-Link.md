@@ -27,7 +27,7 @@
 
 ## Deadline
 
-**Fri Nov 27, 2026 — 23:59 Taipei Time**
+**Mon Nov 30, 2026 — 23:59 Taipei Time**
 
 ---
 

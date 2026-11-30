@@ -6,9 +6,9 @@
 
 ## Phase 0: Setup (2 min)
 
-- [ ] Fork repo → your GitHub account
-- [ ] Open in Codespaces (green "Code" → "Codespaces" → "Create codespace on main")
-- [ ] Wait for container to start (Python 3.11, no extra deps needed)
+- [ ] Open your VPS workspace at `https://vscode.ivycollegiate.org/<your-username>/`
+- [ ] Clone `apcyber-u3-network-segmentation-sim` into your home folder (`git clone https://github.com/ivycollegiate-development/apcyber-u3-network-segmentation-sim.git`)
+- [ ] In the terminal, confirm Python 3.10+ (standard library only; no extra deps needed)
 - [ ] Terminal: `python3 seg_sim.py` → type `help` to see commands
 - [ ] Type `status` — confirm **flat network** (all devices in 10.10.10.0/24, no VLANs)
 
@@ -178,7 +178,7 @@
 - [ ] `git add segmentation_log.csv ENGINEER_SUMMARY.md`
 - [ ] `git commit -m "U3 L10: Segmentation complete — X PASS, Y FAIL. Hardest: FW-007 (IoT internet block). Caught: FW-007 missing initially."`
 - [ ] `git push`
-- [ ] Submit via GitHub Classroom (link in Classroom)
+- [ ] Submit `segmentation_log.csv` and `ENGINEER_SUMMARY.md` via the Google Classroom assignment
 
 ---
 

@@ -105,6 +105,6 @@ Swap your Monday lab report with a partner. Evaluate their work using this rubri
 
 ## Homework (due 11:59 PM)
 
-1. **Revise your lab report** based on peer feedback. Resubmit via GitHub Classroom if changes are substantial.
+1. **Revise your lab report** based on peer feedback. Resubmit via Google Classroom if changes are substantial.
 2. **Read CED excerpt on 3.3 Zero Trust** (1 page — provided separately).
-3. **Prep for U3 L13:** Tomorrow we'll apply Zero Trust principles to the school network diagram from U3 L11.
+3. **Prep for U3 L13:** Tomorrow we'll apply Zero Trust principles to the small-business or water-utility diagram from U3 L11.

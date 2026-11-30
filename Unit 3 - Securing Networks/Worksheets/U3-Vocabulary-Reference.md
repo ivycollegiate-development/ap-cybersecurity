@@ -127,7 +127,7 @@
 | U3 L6 Quiz (Nov 23) | Sets 2, 3 |
 | U3 L7 Quiz (Nov 24) | Sets 1–3 |
 | U3 L8 Quiz (Nov 25) | Set 2 |
-| U3 L10 Quiz (Nov 27) | Set 4 (VLAN basics) |
+| U3 L10 Quiz (Nov 30) | Set 4 (VLAN basics) |
 | U3 L11 Quiz (Nov 30) | Set 4 |
 | U3 L13 Quiz (Dec 2) | Set 4 (Zero Trust) |
 | U3 L14 MCQ Sprint (Dec 3) | Sets 1–5 |
