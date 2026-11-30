@@ -135,12 +135,12 @@
 
 **⚡ HW Quiz (5 min):** 3 MCQ on wireless terms.
 
-**Lab spec:** `ivycollegiate-development/apcyber-u3-wireless-security-audit-lab`. Students audit a simulated wireless environment: identify weak encryption (WEP/WPA), rogue APs, open SSIDs, and misconfigurations; classify findings by severity; recommend fixes. Runs in Codespaces (no local install).
+**Lab spec:** `ivycollegiate-development/apcyber-u3-wireless-security-audit-lab`. Students audit a simulated wireless environment: identify weak encryption (WEP/WPA), rogue APs, open SSIDs, and misconfigurations; classify findings by severity; recommend fixes. Runs in the VPS workspace (no local install).
 
 **Activities:**
-1. **Setup (5 min):** Fork repo → Codespaces auto-launches. Review the audit checklist from U3 L4's pre-lab.
+1. **Setup (5 min):** Clone the template repo into your VPS workspace. Review the audit checklist from U3 L4's pre-lab.
 2. **Lab (25 min):** Complete the audit scenarios in the repo: (a) identify which networks are vulnerable and why, (b) detect the evil twin / rogue AP (the same attack pattern as the Delta flight incident from Unit 1 U3 L9), (c) score each finding (likelihood × impact), (d) write remediation for the top 3.
-3. **Pair-share (10 min):** Compare findings with a partner — what did they catch that you missed? Submit via GitHub Classroom auto-grading.
+3. **Pair-share (10 min):** Compare findings with a partner — what did they catch that you missed? Submit findings via Google Classroom.
 
 **Homework (due Sun 11:59 PM — Monday quiz):** Finish any incomplete lab steps. Read CED excerpt on 3.1 risk assessment (1 page).
 
@@ -413,7 +413,7 @@
 **Activities:**
 1. **Concept primer (10 min):** NIDS (monitor and alert) vs NIPS (monitor and block inline). Signature-based vs anomaly-based detection. SIEM — collect, normalize, correlate, alert, dashboard. Correlation: time-based, pattern-based, threshold-based. Examples: Snort/Suricata, Splunk, ELK, Wazuh. (Condensed from the original 2-day 3.5 sequence to fit the compressed calendar.)
 2. **Lab (25 min):** Given pre-captured scan artifacts (port scan, brute-force, malware C2 beacon), students: (a) identify the scan type (SYN scan, full connect, UDP), (b) trace the attack chain across log sources, (c) write one Snort-style detection rule or SIEM correlation rule that would trigger on the pattern, (d) propose one response per critical finding (block IP, investigate host, patch service).
-3. **Wrap-up (5 min):** Submit via GitHub Classroom. **Winter Break assignment assigned:** Unit 4 device inventory (list every device you own + its attack surface) + pre-read of 4.1-4.2 CED excerpt. Collected Jan 4.
+3. **Wrap-up (5 min):** Submit via Google Classroom. Unit 4 device inventory (list every device you own + its attack surface) + pre-read of 4.1-4.2 CED excerpt. Collected Jan 4.
 
 **Homework (due Sun 11:59 PM — Monday Dec 14 quiz):** Finish lab. Start the Winter Break device inventory.
 
@@ -423,9 +423,9 @@
 
 | Lab | Tech Needed | Accounts Required | Setup Time |
 |-----|-------------|-------------------|------------|
-| Wireless Security Audit (U3 L5) | Simulated wireless environment in Codespaces | GitHub Classroom | Repo pre-built |
-| Network Segmentation Sim (U3 L10) | Browser-based network simulator in Codespaces | GitHub Classroom | Repo pre-built |
-| Firewall Config (U3 L15) | Browser firewall simulator OR pfSense on teacher Mac Mini | None (Chromebook → browser) | 30 min pfSense setup if used |
-| Network Scanning Detection (U3 L20) | Pre-captured pcaps + scan artifacts in repo | GitHub Classroom | 15 min prep artifacts |
+| Wireless Security Audit (U3 L5) | Simulated wireless environment in VPS workspace | VPS account | Repo pre-built |
+| Network Segmentation Sim (U3 L10) | CLI network simulator in VPS workspace | VPS account | Repo pre-built |
+| Firewall Config (U3 L15) | CLI firewall simulator in VPS workspace | VPS account | Repo pre-built |
+| Network Scanning Detection (U3 L20) | Pre-captured pcaps + scan artifacts in repo | VPS account | 15 min prep artifacts |
 
 **Fallback low-infra options:** All labs can run from pre-captured artifacts and printed worksheets if Chromebooks or network access fail — the lab repos should include a `paper-fallback.md` with the equivalent worksheet.
