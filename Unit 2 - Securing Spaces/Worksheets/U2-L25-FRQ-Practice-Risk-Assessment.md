@@ -56,7 +56,7 @@ The two points for the Taiwan conditions are the most commonly lost.
 
 ### Self-scoring (after the paper pass)
 
-**Stop. Pass your paper one seat clockwise.** The class has three students — there are no pairs, so the paper goes to the next seat and comes back to you.
+**Stop. Pass your paper one seat clockwise.** The class has three students — work solo, so the paper goes to the next seat and comes back to you.
 
 | Criterion | Self-score | Grader score | Difference I have to explain |
 |---|---|---|---|

@@ -6,7 +6,7 @@
 ---
 
 ## Instructions
-Swap your firewall config report (lab + findings) with a partner. Evaluate using this rubric. Write one "glow" and one "grow." Submit completed rubric with both names.
+Swap your firewall config report (lab + findings) with a classmate. Evaluate using this rubric. Write one "glow" and one "grow." Submit completed rubric with both names.
 
 ---
 
@@ -15,7 +15,7 @@ Swap your firewall config report (lab + findings) with a partner. Evaluate using
 | Field | Your Info |
 |-------|-----------|
 | **Your Name** | |
-| **Partner's Name** | |
+| **Classmate's Name** | |
 | **Date** | Dec 8 |
 
 ---
@@ -67,9 +67,9 @@ Swap your firewall config report (lab + findings) with a partner. Evaluate using
 
 ### Section 4: U3 L16 Misconfiguration Hunt Findings
 
-**Did the partner identify the same issues from Monday's activity?**
+**Did the classmate identify the same issues from the U3 L15 firewall lab?**
 
-| Misconfiguration Type | Partner Found It? | Your Finding (if different) |
+| Misconfiguration Type | Classmate Found It? | Your Finding (if different) |
 |-----------------------|-------------------|----------------------------|
 | Overly permissive rule (e.g., allow any→any) | | |
 | Rule out of order (dead rule) | | |
@@ -84,7 +84,7 @@ Swap your firewall config report (lab + findings) with a partner. Evaluate using
 
 ### Section 5: Synthesis Quick-Write
 
-**Partner's answer to:** *"What's the single most dangerous firewall misconfiguration you can make?"*
+**Classmate's answer to:** *"What's the single most dangerous firewall misconfiguration you can make?"*
 
 **Your assessment of their answer:**
 - [ ] Identifies a real, high-impact misconfiguration
@@ -121,7 +121,7 @@ Swap your firewall config report (lab + findings) with a partner. Evaluate using
 
 **Reviewer Signature:** _________________________
 
-**Partner Signature (acknowledging feedback):** _________________________
+**Classmate Signature (acknowledging feedback):** _________________________
 
 ---
 

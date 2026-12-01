@@ -55,7 +55,7 @@ Then the two questions that decide tomorrow:
 1. **What is my single worst cell?** Not my worst unit — my worst *cell*. One topic, one specific gap. Tomorrow's final review is built around it.
 2. **What is my best cell?** Name it. The point of this is that a student who knows what they are secure in does not waste tomorrow re-reading it, and instead protects the points they already own.
 
-**Say the honest version out loud to your seat partner:** are you a student who loses points on recall, on reasoning, on artifact reading, or on writing? They have different last-day fixes. Recall is fixed by tonight. Reasoning is not fixable in one night. Artifact reading and writing are fixable by habit, starting tomorrow morning.
+**Say the honest version out loud to your seat classmate:** are you a student who loses points on recall, on reasoning, on artifact reading, or on writing? They have different last-day fixes. Recall is fixed by tonight. Reasoning is not fixable in one night. Artifact reading and writing are fixable by habit, starting tomorrow morning.
 
 ## 🇹🇼 TAIWAN CONTEXT
 

@@ -66,7 +66,7 @@ This worksheet has two parts: **FRQ Response** (individual, timed) and **Vocabul
 
 ## Part 2: Simplified AP Rubric (Peer-Score)
 
-**Exchange papers with a partner. Score each part 0–1 point per row.**
+**Exchange papers with a classmate. Score each part 0–1 point per row.**
 
 | Part | Criteria | Score (0 or 1) | Notes |
 |------|----------|----------------|-------|

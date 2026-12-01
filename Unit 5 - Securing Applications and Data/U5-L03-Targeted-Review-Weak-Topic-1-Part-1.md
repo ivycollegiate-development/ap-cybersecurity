@@ -44,11 +44,11 @@ Eight minutes on the map. Then five minutes comparing with a neighbour's, in thi
 - ☐ Name one node you have that they do not. Say it out loud — it is worth something.
 - ☐ Name one edge you both drew but labeled differently. **Discuss it.** These are the expensive disagreements: two people think a detection control and a preventive control sit in different places. On the exam, one of you is wrong and it is worth knowing which.
 
-## PART 3 — GAP LIST AND PAIR TEST (10 min)
+## PART 3 — GAP LIST AND PEER TEST (10 min)
 
 **Gap list (4 min).** Transcribe your map gaps into a numbered list. Be specific: not "weak on access control" but "could not name the four models from memory in order."
 
-**Pair test (6 min).** Swap gap lists with your neighbour. For their top two gaps, you write the answer **as if you were writing an exam response** — a specific control, a specific term, a specific artifact reading. Not a hint, not a pointer to a page. The actual content.
+**Peer test (6 min).** Swap gap lists with your neighbour. For their top two gaps, you write the answer **as if you were writing an exam response** — a specific control, a specific term, a specific artifact reading. Not a hint, not a pointer to a page. The actual content.
 
 Then hand back. They read it and mark it: **would this earn the point on a rubric?** Mark honestly. A kind mark here is a wasted week.
 

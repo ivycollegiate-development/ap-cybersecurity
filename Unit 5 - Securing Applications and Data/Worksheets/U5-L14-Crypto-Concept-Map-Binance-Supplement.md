@@ -9,7 +9,7 @@
 
 ### Setup (Teacher)
 - Project the three transaction screenshots (see Teacher Reference below)
-- Students work in pairs with their completed concept maps
+- Students work in groups of three with their completed concept maps
 
 ---
 

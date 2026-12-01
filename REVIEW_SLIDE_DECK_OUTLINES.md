@@ -45,7 +45,7 @@
 | 7 | High-Miss Items (6) | HM-001 to HM-006 from packet | Walk through each with distractor analysis |
 | 8 | Mini-Lesson: Zero Trust | Architecture diagram | PDP/PEP | Micro-segmentation | Exam tips |
 | 9 | Mini-Lesson: MITRE Recon | TA0043 techniques | Recon vs Discovery distinction | Exam traps |
-| 10 | Practice Questions | 5 new items from packet | Think-pair-share | Immediate feedback |
+| 10 | Practice Questions | 5 new items from packet | Think–peer-share | Immediate feedback |
 | 11 | Common Pitfalls | Confusing threat/vuln/risk | Mixing up Recon/Discovery | Zero Trust = "trust but verify" (WRONG) |
 | 12 | Study Resources | U1 Review Packet | NIST CSF | MITRE ATT&CK Navigator |
 | 13 | Homework | Complete U1 packet | Flashcards: STRIDE, CIA, IR phases |

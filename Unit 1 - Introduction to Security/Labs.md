@@ -4,7 +4,7 @@ Unit 1 labs live in their own repos under the **ivycollegiate-development** org 
 
 | Lab | Lesson | Repo | Student workflow |
 |-----|--------|------|------------------|
-| Phishing email classification (Issues) | U1 L3/U1 L5 | [apcyber-u1-phishing-samples](https://github.com/ivycollegiate-development/apcyber-u1-phishing-samples) | fork → clone fork → open Issues per email pair |
+| Phishing email classification (Issues) | U1 L3/U1 L5 | [apcyber-u1-phishing-samples](https://github.com/ivycollegiate-development/apcyber-u1-phishing-samples) | fork → clone fork → open one Issue per email |
 | Password strength lab (PR + Actions CI) | U1 L8 | [apcyber-u1-password-strength-lab](https://github.com/ivycollegiate-development/apcyber-u1-password-strength-lab) | fork → clone fork → branch → fix → PR → CI passes |
 
 ## Upcoming labs (repos not yet created)

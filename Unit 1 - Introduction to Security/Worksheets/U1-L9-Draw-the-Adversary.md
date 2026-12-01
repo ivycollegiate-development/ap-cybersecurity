@@ -2,7 +2,7 @@ AP Cybersecurity — Unit 1 · U1 L9 (Sep 14, Mon)\t\tName: ______________\t\tDa
 
 # Draw the Adversary — Matching Cards
 
-**Instructions:** Six cards below describe fictional adversary characteristics. Match each card to ONE of the six adversary categories. Then, for your assigned pair, write a one-sentence threat profile (motive → target → methods).
+**Instructions:** Six cards below describe fictional adversary characteristics. Match each card to ONE of the six adversary categories. Then, for your assigned category, write a one-sentence threat profile (motive → target → methods).
 
 ## The Six Adversary Categories
 1. **Script Kiddie** — low skill, opportunistic, uses existing tools

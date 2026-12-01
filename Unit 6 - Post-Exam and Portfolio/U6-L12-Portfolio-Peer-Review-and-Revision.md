@@ -16,9 +16,9 @@
 
 ## PART 1 — THE REVIEW PROTOCOL (12 min)
 
-**Read your partner's portfolio the way a stranger would, and in the same order a stranger would.** The order is not arbitrary; the first thirty seconds decides whether anything else gets read.
+**Read your classmate's portfolio the way a stranger would, and in the same order a stranger would.** The order is not arbitrary; the first thirty seconds decides whether anything else gets read.
 
-**Protocol, timed, 10 minutes per pair. Two of you, swapping halfway:**
+**Protocol, timed, 10 minutes per reviewer. Two of you, swapping halfway:**
 
 1. **The thirty-second read (2 min).** Open the README only. Read for thirty seconds, then close it and write, without looking:
    - ☐ What kind of security person does this person want to be?
@@ -121,7 +121,7 @@ Collect portfolios, revision notes, and the reject-and-why lines.
 
 ## TURN IN —
 
-1. **Completed peer review**, both halves, with scores on the six criteria and the one question you wrote for your partner.
+1. **Completed peer review**, both halves, with scores on the six criteria and the one question you wrote for your classmate.
 2. **Revision log.** The three piles (FIX / CONSIDER / DEFER), the changes you actually made, and — for anything you rejected — **one line on why you rejected it.** Rejecting feedback is legitimate; rejecting it silently is not.
 3. **The revised portfolio**, committed. Show the diff: **what changed between last night and tonight should be visible in the history**, because a portfolio that shows no iteration on the final day has not been revised.
 4. **The 15% cut, itemised.** What you removed and why. Cutting is a skill and naming what you cut is how I can see that you did it.

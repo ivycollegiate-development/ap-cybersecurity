@@ -2,9 +2,9 @@ AP Cybersecurity — Unit 1  Name: ______________  Date: ______________
 
 # Adversary Types Review + FRQ Walk-Through
 
-## 1: Think-Pair-Share — Threat Profiles
+## 1: Think–peer-share — Threat Profiles
 
-Your pair is assigned ONE adversary category. Build a detailed threat profile, then present to the class. Everyone fills in all six boxes as the presentations happen.
+Your group is assigned ONE adversary category. Build a detailed threat profile, then present to the class. Everyone fills in all six boxes as the presentations happen.
 
 **The six adversary categories:**
 1. Script kiddies — low skill, opportunistic, using existing tools

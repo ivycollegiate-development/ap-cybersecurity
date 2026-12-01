@@ -39,8 +39,8 @@ By the end of this lesson, students will be able to:
 |------|----------|---------|
 | 0-5 | **Context** | "CTFs aren't just games — they're interview prep. Every challenge = a portfolio artifact if documented." |
 | 5-20 | **Guided Walkthrough** (15 min) | Teacher leads analysis of `ctf-session6.pcap`:<br>1. **Overview**: `tshark -r ctf-session6.pcap -q -z io,phs` — protocol hierarchy<br>2. **DNS Tunneling**: `tshark -r ctf-session6.pcap -Y "dns.qry.name.len > 50" -T fields -e dns.qry.name \| sort -u`<br>3. **C2 Beaconing**: `tshark -r ctf-session6.pcap -Y "http" -T fields -e frame.time -e ip.src -e ip.dst -e http.host -e http.request.uri \| head -30`<br>4. **Lateral Movement**: `tshark -r ctf-session6.pcap -Y "smb || smb2" -T fields -e ip.src -e ip.dst -e smb2.cmd` |
-| 20-35 | **Student Analysis** (15 min) | In pairs, students answer on shared doc:<br>1. **Initial Access**: What technique? (TA0001) — Evidence?<br>2. **Command & Control**: Protocol? Domain pattern? (TA0011)<br>3. **Lateral Movement**: Service used? Accounts? (TA0008)<br>4. **Exfiltration**: Data volume? Encryption? (TA0010)<br>5. **Detection**: What Suricata/Zeek rules would fire? |
-| 35-45 | **MITRE Mapping** (10 min) | Each pair adds their findings to class MITRE ATT&CK Navigator layer (shared link). Teacher highlights: T1071.004 (DNS), T1021.002 (SMB), T1567.002 (Exfil to Cloud) |
+| 20-35 | **Student Analysis** (15 min) | As a group of three, students answer on a shared doc:<br>1. **Initial Access**: What technique? (TA0001) — Evidence?<br>2. **Command & Control**: Protocol? Domain pattern? (TA0011)<br>3. **Lateral Movement**: Service used? Accounts? (TA0008)<br>4. **Exfiltration**: Data volume? Encryption? (TA0010)<br>5. **Detection**: What Suricata/Zeek rules would fire? |
+| 35-45 | **MITRE Mapping** (10 min) | Each group adds their findings to the class MITRE ATT&CK Navigator layer (shared link). Teacher highlights: T1071.004 (DNS), T1021.002 (SMB), T1567.002 (Exfil to Cloud) |
 | 45-50 | **Portfolio Connection** | "Document this like Portfolio Section 3: problem → analysis → evidence → MITRE mapping. Save your tshark commands and output as `ctf-session6-analysis.md` in your portfolio repo." |
 
 ---
@@ -66,7 +66,7 @@ By the end of this lesson, students will be able to:
 
 ## Assessment
 
-**Formative**: Pair analysis doc collected — checks for MITRE technique accuracy and evidence citation.
+**Formative**: Group analysis doc collected — checks for MITRE technique accuracy and evidence citation.
 
 ---
 

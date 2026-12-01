@@ -48,7 +48,7 @@ Say the uncomfortable thing first, because it is true and it will save you on Ma
 
 ## PART 3 — BUILD AND REHEARSE (16 min)
 
-**Draft: five minutes. Rehear: eight minutes. Three pairs, three rotations.**
+**Draft: five minutes. Rehear: eight minutes. Three classmates, three rotations.**
 
 **Draft (5 min).** One page, the five parts with a word budget for each. Write the sentences, not bullets — **you cannot speak from bullets, and finding the sentence on the day is where talks fall apart.** Then write down, at the bottom, the three questions you most expect to be asked about this work. **Write them now, while you are still close to the argument.** For a capstone talk they will be something like: why that architecture, what would you have done with more time, how do you know the threat model is reasonable.
 
@@ -81,7 +81,7 @@ You present the whole portfolio for five minutes on May 28. Sketch it now, in fo
 **The local advantage, stated as a speaking skill rather than a knowledge claim:** a candidate who can explain a Taiwanese semiconductor or data-protection context to an international listener, in English, without either exaggerating it or apologising for it, is doing something genuinely difficult. That is a communication skill, and it is rarer than the technical knowledge.
 
 **Practise it in this lesson:**
-- ☐ Pick one Taiwan-specific element of your capstone and **explain it in one sentence to a partner who has never been there.** No jargon, no acronyms, no assumed context. If your partner had to ask a follow-up to understand it, the sentence failed.
+- ☐ Pick one Taiwan-specific element of your capstone and **explain it in one sentence to a classmate who has never been there.** No jargon, no acronyms, no assumed context. If your classmate had to ask a follow-up to understand it, the sentence failed.
 - ☐ Then say it again with the jargon restored. **The gap between those two versions is the skill**, and being able to move between them is what makes someone credible in an international room.
 
 **The failure modes to avoid, all of them common:**
@@ -101,4 +101,4 @@ Collect the one-page outlines with the three anticipated questions written on th
 
 1. **The one-page talk outline**, with the five parts, a word budget per part, and **the three questions you most expect to be asked**, written at the bottom.
 2. **Timing evidence.** The time from your full spoken rehearsal, written down, and an honest statement of whether you finished under 3:00. **If you went over, say so — I would rather know now.**
-3. **The feedback you received** from your rehearsal partners, in their words, plus the one change you are making in response. **Receiving specific feedback and acting on it is a professional skill and it is graded.**
+3. **The feedback you received** from your rehearsal classmates, in their words, plus the one change you are making in response. **Receiving specific feedback and acting on it is a professional skill and it is graded.**

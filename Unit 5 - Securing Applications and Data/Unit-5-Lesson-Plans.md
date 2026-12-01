@@ -303,7 +303,7 @@
 |------|----------|
 | 5 min | **Setup:** Distribute the log file and explain the format. Demonstrate a few analysis techniques in Google Sheets (filter, sort, COUNTIF, conditional formatting). |
 | 30 min | **Lab — log forensics:** Given a 500+ line simulated web server log, identify and document: (a) SQL injection attempts — count them, list the attacker IPs, and identify which URL parameters were targeted. (b) XSS probing — find reflected XSS attempts in search parameters. (c) Directory traversal — trace an attacker's path through your file system. (d) Brute-force timeline — when did the attack start, end, how many attempts, was any successful? (e) Data exfiltration — was large data accessed or transferred? (f) Write a one-paragraph incident summary describing the attack. |
-| 10 min | **Debrief:** Compare findings in pairs. Did everyone identify the same attack timeline? What's the difference between a real attack and a false positive? |
+| 10 min | **Debrief:** Compare findings with a classmate. Did everyone identify the same attack timeline? What's the difference between a real attack and a false positive? |
 | 5 min | **Exit ticket:** "What's the most important log entry you found — and why?" |
 
 **Lab spec:** CSV file with ~500 web server log entries. Students use Google Sheets for analysis. File provided as a Google Sheet or downloadable CSV.

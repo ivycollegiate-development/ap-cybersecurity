@@ -1,12 +1,12 @@
 # U3 L12: Peer Review — Segmentation Findings Rubric
 
-**Date:** Dec 2 (Wed) — TECH DAY
-**Reviews:** U3 L10 GitHub Lab: Network Segmentation Sim (Nov 30)
+**AP Cybersecurity — Unit 3 · U3 L12**
+**Reviews:** U3 L10 GitHub Lab: Network Segmentation Sim
 
 ---
 
 ## Instructions
-Swap your Monday lab report with a partner. Evaluate their work using this rubric. Write one "glow" (strength) and one "grow" (area for improvement). Submit the completed rubric with both names via Google Classroom.
+Swap your segmentation lab report with a classmate. Evaluate their work using this rubric. Write one "glow" (strength) and one "grow" (area for improvement). Submit the completed rubric with both names via Google Classroom.
 
 ---
 
@@ -15,8 +15,8 @@ Swap your Monday lab report with a partner. Evaluate their work using this rubri
 | Field | Your Info |
 |-------|-----------|
 | **Your Name** | |
-| **Partner's Name** | |
-| **Date** | Dec 2 |
+| **Classmate's Name** | |
+| **Date** | ____________ |
 
 ---
 
@@ -99,7 +99,7 @@ Swap your Monday lab report with a partner. Evaluate their work using this rubri
 
 **Reviewer Signature:** _________________________
 
-**Partner Signature (acknowledging feedback):** _________________________
+**Classmate Signature (acknowledging feedback):** _________________________
 
 ---
 
@@ -107,4 +107,4 @@ Swap your Monday lab report with a partner. Evaluate their work using this rubri
 
 1. **Revise your lab report** based on peer feedback. Resubmit via Google Classroom if changes are substantial.
 2. **Read CED excerpt on 3.3 Zero Trust** (1 page — provided separately).
-3. **Prep for U3 L13:** Tomorrow we'll apply Zero Trust principles to the small-business or water-utility diagram from U3 L11.
+3. **Prep for U3 L13:** We'll apply Zero Trust principles to the small-business or water-utility diagram from U3 L11.

@@ -58,7 +58,7 @@ Then, for every point you did not earn, write one line:
 
 Not "I didn't know the content." Specific: "I wrote 'use encryption' when the rubric wanted the named mode and the key-management answer." "I left (c) blank because I ran out of time and (c) was the easiest one." "I answered the risk-treatment question with a detection control."
 
-Then compute the number that matters: **points lost per sub-part.** If you lost points evenly, you have a coverage problem and the sweeps will fix it. If you lost them all in the last two parts, you have a *pacing* problem, and that is fixed by a habit, not by more review. Say which one you have out loud to your seat partner.
+Then compute the number that matters: **points lost per sub-part.** If you lost points evenly, you have a coverage problem and the sweeps will fix it. If you lost them all in the last two parts, you have a *pacing* problem, and that is fixed by a habit, not by more review. Say which one you have out loud to your seat classmate.
 
 ## 🇹🇼 TAIWAN CONTEXT
 

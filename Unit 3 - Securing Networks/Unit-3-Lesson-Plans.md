@@ -31,13 +31,13 @@
 | U3 L7 | Nov 24 | Tue | Paper | FRQ Walk-Through: Network Intrusion Scenario + Vocabulary Drill |
 | U3 L8 | Nov 25 | Wed | Tech | 3.2 Managerial Controls & Wireless — Policies, Acceptable Use |
 | U3 L9 | Nov 26 | Thu | Paper | 🦃 Thanksgiving Formal Dinner — **NO CONTENT** |
-| U3 L10 | Nov 30 | Mon | Tech | 🐙 GITHUB LAB: Network Segmentation Sim |
-| U3 L11 | Dec 1 | Tue | Paper | 3.3 Network Segmentation — VLANs, Subnets, DMZs |
+| U3 L10 | Nov 27 | Fri | Tech | 🐙 GITHUB LAB: Network Segmentation Sim |
+| U3 L11 | Nov 30 | Mon | Tech | 3.3 Network Segmentation — VLANs, Subnets, DMZs |
+| U3 L14 | Dec 1 | Tue | Paper | Mock MCQ Sprint: Unit 3 Review (pre-test) |
 | U3 L12 | Dec 2 | Wed | Tech | Peer Review: Segmentation Findings |
 | U3 L13 | Dec 3 | Thu | Paper | 3.3 Network Segmentation — Zero Trust Architecture |
-| U3 L14 | Dec 10 | Thu | Paper | Mock MCQ Sprint + Synthesis: Unit 3 Review |
-| U3 L15 | Dec 7 | Mon | Tech | 🐙 GITHUB LAB: Firewall Config Lab |
-| U3 L16 | Dec 4 | Fri | Tech | 3.4 Firewalls — Types, Rule Sets, Configurations (converted from flex) |
+| U3 L15 | Dec 4 | Fri | Tech | 🐙 GITHUB LAB: Firewall Config Lab |
+| U3 L16 | Dec 7 | Mon | Tech | 3.4 Firewalls — Types, Rule Sets, Configurations (converted from flex) |
 | U3 L17 | Dec 8 | Tue | Paper | Peer Review: Firewall Config Findings |
 | U3 L18 | Dec 9 | Wed | Tech | 📝 UNIT 3 TEST (converted from flex) |
 | U3 L19 | Dec 10 | Thu | Paper | Synthesis + Current Event (merged): Build Your Own Network Defense Plan |
@@ -83,7 +83,7 @@
 **Activities:**
 1. **Read (10 min):** Read the Equifax breach summary from Cyber Case Files (nascar-paul.github.io/cyber-case-files/).
 2. **Trace the attack path (15 min):** On the worksheet, trace: entry point (Apache Struts CVE-2017-5638) → lateral movement → data exfiltration (143M records). Map each step to a 3.1 vulnerability.
-3. **Segmentation discussion (10 min):** "Which 3.3 segmentation would have contained the breach?" Pair discussion — why didn't Equifax's network stop the attacker from reaching consumer dispute data?
+3. **Segmentation discussion (10 min):** "Which 3.3 segmentation would have contained the breach?" Small-group discussion — why didn't Equifax's network stop the attacker from reaching consumer dispute data?
 4. **Quick-write (5 min):** "If you were Equifax's CISO in 2017, what's the ONE control you'd add first?"
 
 **Homework (due 11:59 PM):** Finish worksheet. Read CED excerpt on 3.1 exploitation (1 page).
@@ -140,7 +140,7 @@
 **Activities:**
 1. **Setup (5 min):** Clone the template repo into your VPS workspace. Review the audit checklist from U3 L4's pre-lab.
 2. **Lab (25 min):** Complete the audit scenarios in the repo: (a) identify which networks are vulnerable and why, (b) detect the evil twin / rogue AP (the same attack pattern as the Delta flight incident from Unit 1 U3 L9), (c) score each finding (likelihood × impact), (d) write remediation for the top 3.
-3. **Pair-share (10 min):** Compare findings with a partner — what did they catch that you missed? Submit findings via Google Classroom.
+3. **Peer-share (10 min):** Compare findings with a classmate — what did they catch that you missed? Submit findings via Google Classroom.
 
 **Homework (due Sun 11:59 PM — Monday quiz):** Finish any incomplete lab steps. Read CED excerpt on 3.1 risk assessment (1 page).
 
@@ -218,7 +218,7 @@
 
 ---
 
-## U3 L10: GITHUB LAB: Network Segmentation Sim (Nov 30, Mon — TECH DAY)
+## U3 L10: GITHUB LAB: Network Segmentation Sim (Nov 27, Fri — TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on segmentation concepts (DMZ, VLAN basics from pre-reading).
 
@@ -227,13 +227,13 @@
 **Activities:**
 1. **Setup (5 min):** Clone the template repo into your VPS workspace. Review VLAN concepts — access port vs trunk port, VLAN ID (1-4094), default VLAN (1).
 2. **Lab (25 min):** (a) create VLAN 10 (Staff) and VLAN 20 (Students), (b) place web server + email server in a DMZ, (c) verify same-VLAN traffic flows, cross-VLAN blocked, (d) add inter-VLAN routing through the firewall, (e) block guest VLAN from reaching the internal file server. Capture screenshots as evidence.
-3. **Pair-share (10 min):** Compare designs. Submit both files via Google Classroom.
+3. **Peer-share (10 min):** Compare designs. Submit both files via Google Classroom.
 
 **Homework (due Sun 11:59 PM — Monday quiz):** Finish lab. "What happens to broadcast traffic when you segment? Why protect IoT in their own VLAN?"
 
 ---
 
-## U3 L11: 3.3 Network Segmentation — VLANs, Subnets, DMZs (Dec 1, Tue — PAPER DAY)
+## U3 L11: 3.3 Network Segmentation — VLANs, Subnets, DMZs (Nov 30, Mon — TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on the segmentation sim.
 
@@ -254,15 +254,13 @@
 
 ## U3 L12: Peer Review: Segmentation Findings (Dec 2, Wed — TECH DAY)
 
-**⚡ HW Quiz (5 min):** Paper quiz — 3 questions on segmentation.
-
 **Learning Objectives:**
 - 3.3.B Evaluate a segmentation design against a rubric
 
 **Materials:** Student U3 L10 lab reports, rubric
 
 **Activities:**
-1. **Exchange (5 min):** Swap Monday's segmentation lab reports with a partner.
+1. **Exchange (5 min):** Swap your segmentation lab report with a classmate.
 2. **Evaluate against rubric (15 min):** Completeness (all segments present?), evidence quality (screenshots + reasoning), security soundness (blast radius limited? guest isolated? DMZ correct?). Write one "glow" and one "grow."
 3. **Class discussion (10 min):** Which vulnerabilities were most commonly missed? Poll: most common design flaw.
 4. **Executive summary (10 min):** Write a 3-sentence executive summary of your combined findings — what would you tell ICA's IT about segmenting the school network?
@@ -289,9 +287,9 @@
 
 ---
 
-## U3 L14: Mock MCQ Sprint + Synthesis: Unit 3 Review (Dec 10, Thu — PAPER DAY)
+## U3 L14: Mock MCQ Sprint: Unit 3 Review (Dec 1, Tue — PAPER DAY — PRE-TEST)
 
-**⚡ HW Quiz (5 min):** Paper quiz — 3 questions on zero trust.
+**⚡ HW Quiz (5 min):** Paper quiz — 3 questions on network segmentation (3.3).
 
 **Learning Objectives:**
 - Self-assess Unit 3 knowledge ahead of the Dec 9 test
@@ -309,7 +307,7 @@
 
 ---
 
-## U3 L16: 3.4 Firewalls — Types, Rule Sets, Configurations (Dec 4, Fri — TECH DAY)
+## U3 L16: 3.4 Firewalls — Types, Rule Sets, Configurations (Dec 7, Mon — TECH DAY — converted from flex)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on firewall lab.
 
@@ -331,7 +329,7 @@
 
 ---
 
-## U3 L15: GITHUB LAB: Firewall Config Lab (Dec 7, Mon — TECH DAY)
+## U3 L15: GITHUB LAB: Firewall Config Lab (Dec 4, Fri — TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on firewall pre-reading.
 
@@ -356,7 +354,7 @@
 **Materials:** Student U3 L15 lab reports + U3 L16 findings, rubric
 
 **Activities:**
-1. **Exchange (5 min):** Swap firewall config reports with a partner.
+1. **Exchange (5 min):** Swap firewall config reports with a classmate.
 2. **Evaluate against rubric (15 min):** Evidence quality (rule snapshots + logs), correctness (would the rules do what was claimed?), security soundness (default-deny? least privilege? logging?). One "glow," one "grow."
 3. **Class discussion (10 min):** Compare findings from U3 L16's misconfiguration hunt. Did everyone find the same issues? Any false positives — rules that look wrong but are actually needed?
 4. **Synthesis (10 min):** "What's the single most dangerous firewall misconfiguration you can make?" Quick-write + share.
@@ -393,7 +391,7 @@
 **Activities:**
 1. **Scenario launch (5 min):** "You are the IT security team for Ecosoft Electronics, a 50-person company in Hsinchu Science Park (embedded chips). 40 workstations, 1 web server, 1 internal file server (R&D — most sensitive), 1 dev server, 20 IoT sensors on the factory floor, guest Wi-Fi. Budget: one managed switch, one firewall/NGFW, one wireless AP. Design a defense-in-depth network."
 2. **Design phase (15 min):** Groups design: VLAN segmentation with justification, firewall ACLs between segments, wireless security configuration, DMZ placement, NIDS placement, managerial controls (acceptable use, guest policy). Document with a network diagram + defense rationale.
-3. **Pair-critique (10 min):** Swap with another group (with a single team, exchange documents with a classmate within the team) — identify at least 3 weaknesses or missing controls.
+3. **Peer-critique (10 min):** Swap with another group (with a single team, exchange documents with a classmate within the team) — identify at least 3 weaknesses or missing controls.
 4. **Current event analysis (folded in, 10 min):** Distribute the printed Arkéa brief (Nov 4–5 2026: €100M+ fraudulent transfers from a French bank's own accounts, amount unconfirmed, crypto dispersion). Students map it to the CED framework — vulnerability → attack vector → exploit action → impact — labeling each row **Confirmed / Claimed / Unknown**. The entry vector is undisclosed; "unknown" is the correct answer and should not be corrected into a guess. Then they test three controls from their own Ecosoft design against it. Debrief Part B verbally; collect Part C. If time runs short, cut Part D (the conflicting recovery claims) and keep Part C — it is the 3.5.C assessment moment. France 24 video (2:02) is optional homework, not in class.
 
 **Homework (due 11:59 PM):** Revise your design based on peer feedback. Tomorrow: final lab (network scanning detection).

@@ -64,7 +64,7 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 
 | Period | Date | Day | Topic | Activity |
 |--------|------|-----|-------|----------|
-| P1 | 09/29 | Tue | 2.1 — Case Study: ShinyHunters Breach of FBIjobs.gov | Taiwan Threat Brief opener. Read the case; sort claimed vs reporter-confirmed. Pairs map vulnerability -> exploit -> impact |
+| P1 | 09/29 | Tue | 2.1 — Case Study: ShinyHunters Breach of FBIjobs.gov | Taiwan Threat Brief opener. Read the case; sort claimed vs reporter-confirmed. Groups map vulnerability -> exploit -> impact |
 | P2 | 09/30 | Wed | 2.1 — Phases of a Cyberattack | |
 | P3 | 10/01 | Thu | 2.1 — Risk Assessment | |
 | P4 | 10/02 | Fri | 2.1 — Defense in Depth | |
@@ -111,22 +111,22 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 | P2 | Nov 17 | Tue | 📄 Case Study: Equifax Breach — Network Attack Path | Trace entry→lateral→exfil; which 3.1 vulns; segmentation fix |
 | P3 | Nov 18 | Wed | 3.1 Network Vulnerabilities — How Adversaries Exploit Networks | Direct instruction + guided notes |
 | P4 | Nov 19 | Thu | 📄 Pre-Lab: Wireless Security Audit Prep | Wi-Fi attack types, predict misconfig, key terms (WPA3, 802.1X) |
-| P5 | Nov 20 | Fri | 🐙 GITHUB LAB: Wireless Security Audit Lab | fork → Codespaces → submit → peer-share |
+| P5 | Nov 20 | Fri | 🐙 GITHUB LAB: Wireless Security Audit Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
 | P6 | Nov 23 | Mon | 3.1 Network Vulnerabilities — Risk Assessment Framework | Direct instruction + guided notes |
 | P7 | Nov 24 | Tue | 📄 FRQ Walk-Through: Network Intrusion Scenario + Vocabulary Drill (merged) | 3-part FRQ (3.1/3.2/3.3), peer-score. Vocab chain game folded in |
 | P8 | Nov 25 | Wed | 3.2 Managerial Controls & Wireless — Policies, Acceptable Use | Direct instruction + guided notes |
 | P9 | Nov 26 | Thu | 🦃 Thanksgiving Formal Dinner — **NO CONTENT** | Evening event only; no instruction, no deliverable. Optional reflection available async. |
-| P10 | Nov 27 | Fri | 🐙 GITHUB LAB: Network Segmentation Sim | fork → Codespaces → submit → peer-share |
+| P10 | Nov 27 | Fri | 🐙 GITHUB LAB: Network Segmentation Sim | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
 | P11 | Nov 30 | Mon | 3.3 Network Segmentation — VLANs, Subnets, DMZs | Direct instruction + guided notes |
-| P12 | Dec 1 | Tue | 📄 Peer Review: Segmentation Findings | Rubric exchange, compare findings, executive summary |
-| P13 | Dec 2 | Wed | 3.3 Network Segmentation — Zero Trust Architecture | Direct instruction + guided notes |
-| P14 | Dec 3 | Thu | 📄 Mock MCQ Sprint: Unit 3 Review | 5 timed MCQs, peer-grade, self-assessment |
-| P15 | Dec 4 | Fri | 🐙 GITHUB LAB: Firewall Config Lab | fork → Codespaces → submit → peer-share |
+| P12 | Dec 1 | Tue | 📄 Mock MCQ Sprint: Unit 3 Review (pre-test) | 5 timed AP-style MCQs (3.1–3.3), peer-grade, gap re-teach |
+| P13 | Dec 2 | Wed | 📄 Peer Review: Segmentation Findings | Rubric exchange, compare findings, executive summary |
+| P14 | Dec 3 | Thu | 3.3 Network Segmentation — Zero Trust Architecture | Direct instruction + guided notes |
+| P15 | Dec 4 | Fri | 🐙 GITHUB LAB: Firewall Config Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
 | P16 | Dec 7 | Mon | 3.4 Firewalls — Types, Rule Sets, Configurations | Direct instruction + guided notes (converted from flex) |
 | P17 | Dec 8 | Tue | 📄 Peer Review: Firewall Config Findings | Rubric exchange, compare rules, class discussion |
 | **P18** | **Dec 9** | **Wed** | **📝 UNIT 3 TEST** | Paper-based, all 3.1-3.5 LOs (converted from flex) |
-| P19 | Dec 10 | Thu | 📄 Synthesis + Current Event (merged): Build Your Own Network Defense Plan | Design VLAN/firewall/IDS for 50-person business, justify vs CED LOs, pair-critique. Current event analysis folded in |
-| P20 | Dec 11 | Fri | 🐙 GITHUB LAB: Network Scanning Detection Lab | fork → Codespaces → submit (converted from flex; applies 3.5) |
+| P19 | Dec 10 | Thu | 📄 Synthesis + Current Event (merged): Build Your Own Network Defense Plan | Design VLAN/firewall/IDS for 50-person business, justify vs CED LOs, peer-critique. Current event analysis folded in |
+| P20 | Dec 11 | Fri | 🐙 GITHUB LAB: Network Scanning Detection Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL (converted from flex; applies 3.5) |
 
 **Unit 3 GitHub labs (4):** P5 wireless-security-audit · P10 network-segmentation-sim · P15 firewall-config · P20 network-scanning-detection.
 **Winter Break assignment (assigned in P19/P20, collected Jan 4):** Unit 4 device inventory + pre-read of 4.1-4.2 CED excerpt (changed from old "network mapping + review packet" — bridges the Dec 14-17 Unit 4 start so pre-break content isn't forgotten).
@@ -148,13 +148,13 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 | P7 | Jan 6 | Wed | 📄 Pre-Lab: Authentication Bypass Lab Prep | Auth factors, predict weakest methods, key terms (MFA, OAuth) |
 | P8 | Jan 7 | Thu | 4.2 Authentication — Passwords, MFA, Biometrics | Direct instruction + guided notes |
 | P9 | Jan 8 | Fri | 📄 Vocabulary Drill + Concept Map: 4.1-4.2 Terms | Notecard drill + malware taxonomy whiteboard *(fixed: APSI had peer review here before its lab ran)* |
-| P10 | Jan 11 | Mon | 🐙 GITHUB LAB: Auth Bypass Lab | fork → Codespaces → submit → peer-share (peer review of findings in peer-share) |
+| P10 | Jan 11 | Mon | 🐙 GITHUB LAB: Auth Bypass Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share (peer review of findings in peer-share) |
 | P11 | Jan 12 | Tue | 4.2 Authentication — Certificate-Based & Token Auth | Direct instruction + guided notes |
 | P12 | Jan 13 | Wed | 📄 Pre-Lab: Device Hardening Workshop Prep | Hardening techniques, predict biggest impact, key terms |
 | P13 | Jan 14 | Thu | 4.3 Protecting Devices — Hardening, Patching, Encryption | Direct instruction + guided notes |
 | P14 | Jan 15 | Fri | 📄 FRQ Walk-Through: Stolen Laptop Scenario | 3-part FRQ (4.1/4.2/4.3), peer-score |
 | P15 | Jan 18-21 | Mon-Thu | **Midterm Exams — no AP Cyber class** | |
-| P16 | Jan 22 | Fri | 🐙 GITHUB LAB: Device Hardening Workshop | fork → Codespaces → submit → peer-share |
+| P16 | Jan 22 | Fri | 🐙 GITHUB LAB: Device Hardening Workshop | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
 | P17 | Jan 25 | Mon | 4.4 Detecting Attacks on Devices — Antivirus, EDR, HIDS | Direct instruction + guided notes |
 | P18 | Jan 26 | Tue | 📄 Current Event: Recent Ransomware Attack Analysis | CED framework, ransom-payment debate |
 | P19 | Jan 27 | Wed | 🔄 Flex / Catch-Up Day | Buffer |
@@ -176,27 +176,27 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 | P2 | Feb 16 | Tue | 📄 Case Study: WannaCry — Application-Layer Attack | Vulnerability, spread, impact; EternalBlue timing question |
 | P3 | Feb 17 | Wed | 5.2 Managerial & Access Controls — DAC, MAC, RBAC, ABAC | Direct instruction + guided notes |
 | P4 | Feb 18 | Thu | 📄 Pre-Lab: Juice Shop Lab Prep | Web vuln list, predictions, OWASP Top 10 reference |
-| P5 | Feb 19 | Fri | 🐙 GITHUB LAB: Juice Shop Lab | fork → Codespaces → submit → peer-share |
+| P5 | Feb 19 | Fri | 🐙 GITHUB LAB: Juice Shop Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
 | P6 | Feb 22 | Mon | 5.3 Symmetric Cryptography — AES, DES, Key Management | Direct instruction + guided notes |
 | P7 | Feb 23 | Tue | 📄 Peer Review: Juice Shop Findings | Compare vulns, risk ranking, remediation plan top 3 |
 | P8 | Feb 24 | Wed | 5.4 Asymmetric Cryptography — RSA, ECC, PKI | Direct instruction + guided notes |
 | P9 | Feb 25 | Thu | 📄 Access Control Deep Dive: DAC, MAC, RBAC, ABAC | 4-scenario exercise, RBAC for ICA, exit ticket |
-| P10 | Feb 26 | Fri | 🐙 GITHUB LAB: Access Control Sim | fork → Codespaces → submit → peer-share |
+| P10 | Feb 26 | Fri | 🐙 GITHUB LAB: Access Control Sim | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
 | P11 | Mar 1 | Mon | 5.4 Asymmetric Cryptography — Digital Signatures & Certificates | Direct instruction + guided notes |
 | P12 | Mar 2 | Tue | 📄 Pre-Lab: Symmetric Encryption Lab Prep | Caesar cipher warmup, AES vs Caesar, key terms |
 | P13 | Mar 3 | Wed | 5.5 Protecting Applications — Secure SDLC, Code Review, SAST/DAST | Direct instruction + guided notes |
 || P14 | Mar 4 | Thu | 📄 Crypto Concept Map: Symmetric vs Asymmetric | Notecard drill, TLS whiteboard, "Crypto or not?" game + **Crypto in the Wild: Binance Hack supplement** (10 min — on-chain tx analysis: USDC freeze, Tornado Cash ZK, Aave loan, freezable vs unfreezable classification) |
-| P15 | Mar 5 | Fri | 🐙 GITHUB LAB: Symmetric Encryption Lab | fork → Codespaces → submit → peer-share |
+| P15 | Mar 5 | Fri | 🐙 GITHUB LAB: Symmetric Encryption Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
 | P16 | Mar 8 | Mon | 5.6 Detecting Attacks on Data/Apps — WAF, DLP, Audit Logs | Direct instruction + guided notes |
 | P17 | Mar 9 | Tue | 📄 Pre-Lab: PKI Simulation Lab Prep | Trace cert chain, compromised-CA prediction, key terms |
 | P18 | Mar 10 | Wed | 🔄 Flex / Catch-Up Day | Buffer |
 | P19 | Mar 11 | Thu | 📄 FRQ Walk-Through: E-Commerce Data Breach Scenario | 4-part FRQ (5.1/5.2/5.3-4/5.6), peer-score |
-| P20 | Mar 12 | Fri | 🐙 GITHUB LAB: PKI Simulation Lab | fork → Codespaces → submit → peer-share |
+| P20 | Mar 12 | Fri | 🐙 GITHUB LAB: PKI Simulation Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
 | P21 | Mar 15 | Mon | 🔄 Flex / Catch-Up Day | Buffer |
 || P22 | Mar 16 | Tue | 📄 Current Event: **Option A** Software Supply Chain Attack + 🇹🇼 TSMC Semiconductor Case Study **OR Option B** Binance Hack ($6.3B) — DeFi Laundering & Freezable/Unfreezable Dilemma | Option A: SolarWinds-style analysis, SDLC + detection synthesis; TSMC supply-chain FRQ exercise. **Option B:** voidzilla video (8 min) + worksheet — DevOps compromise, DeFi laundering, stablecoin freezes, AI attack angle. Students choose one; gallery walk covers both. |
 | P23 | Mar 17 | Wed | 🔄 Flex / Catch-Up Day | Buffer |
 | P24 | Mar 18 | Thu | 📄 Mock MCQ Sprint + Final Review: Units 1-5 | 5 timed MCQs (8 min), "one thing from each unit", AP strategy |
-| P25 | Mar 19 | Fri | 🐙 GITHUB LAB: Secure Code Review Lab | fork → Codespaces → submit → peer-share |
+| P25 | Mar 19 | Fri | 🐙 GITHUB LAB: Secure Code Review Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
 | **P26** | **Mar 22** | **Mon** | **📝 UNIT 5 TEST** | Paper-based, all 5.1-5.6 LOs (converted from flex) |
 | P27 | Mar 23 | Tue | 📄 Attack Tree Exercise: E-Commerce Platform | Build attack tree, label CED topics, gallery walk |
 | P28 | Mar 24 | Wed | 🔄 Flex / Catch-Up Day | Buffer |
@@ -292,7 +292,7 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 
 **Formative (mostly ungraded, feedback only):**
 - **Exit tickets:** 2-3 ungraded MCQs on every tech day
-- **Mock MCQ Sprints:** pre-test paper days — U2 Nov 11, U3 Dec 3, U4 Jan 28, U5 Mar 18
+- **Mock MCQ Sprints:** pre-test paper days — U2 Nov 11, U3 Dec 1, U4 Jan 28, U5 Mar 18
 - **FRQ Walk-Throughs with peer-scoring:** U2 P11, U3 P7, U4 P13, U5 P19
 - **Peer review with rubrics** after every GitHub lab (peer-share component)
 - **Pre-lab prediction worksheets** on every pre-lab paper day
@@ -302,6 +302,6 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 *Notes:*
 - *Buffer periods marked with *flex* are available for snow days, illness, or extended topics.*
 - *All Scenario references (1A, 2A, etc.) refer to the CED's built-in scenarios.*
-- *Lab activities use GitHub Classroom + Codespaces + Actions; org: ivycollegiate-development.*
+- *Lab activities use GitHub Classroom + code-server on the VPS + Actions; org: ivycollegiate-development.*
 - *Adjust pacing based on actual student progress; Unit 5 has the most flexibility (6 flex days).*
 - *Unit 3 is the tightest unit (20 periods, 0 flex) — if fall-back is needed, pull from Unit 5's flex before touching Unit 3 content.*

@@ -220,7 +220,7 @@
 |------|----------|
 | 5 min | **Setup:** "What does a 'hardened' endpoint look like?" Introduce the concept of a security baseline — the minimum acceptable configuration. |
 | 30 min | **Lab — Build an endpoint hardening guide:** Given a scenario (onboarding a new employee laptop for a Taiwan semiconductor company), students create a hardening checklist covering all 5 categories: OS hardening, application security, network security, access controls, monitoring. For each item: setting, rationale, priority (P1-P3). |
-| 10 min | **Peer review:** Swap hardening guides with another pair (with a class of three, swap with a classmate instead). Review: is it complete? Are the priorities reasonable? Could any setting break productivity? |
+| 10 min | **Peer review:** Swap hardening guides with a classmate. Review: is it complete? Are the priorities reasonable? Could any setting break productivity? |
 | 5 min | **Exit ticket:** "What's the hardest balance to strike when hardening an endpoint?" |
 
 **Lab spec:** Browser-accessible checklist template (Google Docs or printed) + scenario sheet. No system access required.

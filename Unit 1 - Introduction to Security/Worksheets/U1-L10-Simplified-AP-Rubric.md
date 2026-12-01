@@ -2,7 +2,7 @@ AP Cybersecurity — Unit 1 · Period 8 (Tue, Sep 15)   Name: ______________   D
 
 # Simplified AP Rubric — Adversary Types FRQ
 
-Use this rubric to peer-score a partner's FRQ response. Circle the points earned for each row, then total at the bottom.
+Use this rubric to peer-score a classmate's FRQ response. Circle the points earned for each row, then total at the bottom.
 
 ## Rubric
 
@@ -30,7 +30,7 @@ Use this rubric to peer-score a partner's FRQ response. Circle the points earned
 - Valid: VPN, HTTPS/certificate checking, no auto-connect, two-factor/MFA, company-managed device
 - Each protection needs a brief explanation of *how* it helps (not just the name)
 
-## Feedback to Partner
+## Feedback to Classmate
 
 What they did well: ______________________________________________________
 

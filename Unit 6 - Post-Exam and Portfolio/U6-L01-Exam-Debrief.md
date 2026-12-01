@@ -62,17 +62,17 @@ Rules for these three, so they are worth something:
 
 ## PART 3 — THE FIVE-MINUTE PIECE (16 min)
 
-**Work in pairs. This is the actual skill.** In an interview, a candidate who says "the exam was hard" is uninteresting; a candidate who can say "here is what the exam asked, here is what I got wrong, here is what I changed, here is the evidence I have since produced" is hireable. That is the whole portfolio thesis in one sentence, and it starts today.
+**Work as a group of three. This is the actual skill.** In an interview, a candidate who says "the exam was hard" is uninteresting; a candidate who can say "here is what the exam asked, here is what I got wrong, here is what I changed, here is the evidence I have since produced" is hireable. That is the whole portfolio thesis in one sentence, and it starts today.
 
-**Partner A, four minutes, no notes, answering to B:** the three changes, in order, and for each, one sentence on *why it was that change rather than another*.
+**Student A, four minutes, no notes, answering to B:** the three changes, in order, and for each, one sentence on *why it was that change rather than another*.
 
-**Swap. Partner B, four minutes.**
+**Swap. Student B, four minutes.**
 
-**Partner B then asks, for each of the three:** *"what would evidence look like that you actually did it?"* And Partner A answers. **This is the pressure-test, and it is the part that converts a reflection into a plan.** A change with no observable evidence is a wish. Ask the question; make your partner answer it.
+**Student B then asks, for each of the three:** *"what would evidence look like that you actually did it?"* And Student A answers. **This is the pressure-test, and it is the part that converts a reflection into a plan.** A change with no observable evidence is a wish. Ask the question; make your classmate answer it.
 
 **Four minutes left:** each person writes down the one change that survived the pressure test, and the evidence they will produce. That becomes the opening of their portfolio.
 
-**Why a pair for this, and not solo:** solo reflection is generous to yourself. A partner asking "what would prove it?" is the cheapest quality control in education, and it is the same pressure a hiring manager will apply.
+**Why work with a classmate for this, and not solo:** solo reflection is generous to yourself. A classmate asking "what would prove it?" is the cheapest quality control in education, and it is the same pressure a hiring manager will apply.
 
 ## PART 4 — WHAT HAPPENS NEXT (5 min)
 

@@ -129,7 +129,7 @@ Work in groups of 3–4. Design a defense-in-depth network for the scenario belo
 
 ---
 
-## Part 5: Pair-Critique (10 min)
+## Part 5: Peer-Critique (10 min)
 
 **Swap with another group. Identify at least 3 weaknesses or missing controls.**
 

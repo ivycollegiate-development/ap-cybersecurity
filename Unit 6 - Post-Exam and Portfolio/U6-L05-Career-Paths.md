@@ -80,7 +80,7 @@ For each: what the work actually is, what a first year looks like, the honest do
 
 **Method:** write the first draft in ten minutes without stopping, then revise for five. The first draft finds the argument; the revision makes it readable. Do not write it in order.
 
-**Then, in pairs, five minutes each:** read your partner's memo aloud. The partner's only job is to answer one question — *"what would I have to believe to hire this person based on this memo?"* — and to say whether they could.
+**Then, with a classmate, five minutes each:** read your classmate's memo aloud. The classmate's only job is to answer one question — *"what would I have to believe to hire this person based on this memo?"* — and to say whether they could.
 
 ## 🇹🇼 TAIWAN CONTEXT
 

@@ -170,7 +170,7 @@
   - Which tactic was hardest to identify? Why?
   - Students share their Issue classifications and reasoning
   - Instructor highlights exemplary Issues and corrects common misclassifications
-2. **Peer Review:** Pair up, exchange Issue URLs. Give one "glow" and one "grow" on your partner's analysis. Quick class poll: most common misclassification.
+2. **Peer Review:** Exchange Issue URLs with a classmate. Give one "glow" and one "grow" on your classmate's analysis. Quick class poll: most common misclassification.
 
 **Materials:**
 - **Deck:** [Phishing Lab Review Deck](https://docs.google.com/presentation/d/12OiNbHeKbzmfjxEhwDLprTaqelpUSMuIAyAks584XGE/edit)
@@ -260,7 +260,7 @@
   4. Document findings in README: which passwords were weak and why (length, complexity, dictionary words)
   5. Submit a Pull Request adding your report (README must be complete)
   - 🤖 GitHub Action runs on PR: validates report format and flags any uncracked hashes that SHOULD have cracked
-3. **Pair-Share:** Last 5 min — pair up, compare: which password cracked fastest? Which surprised you?
+3. **Peer-share:** Last 5 min — compare with a classmate: which password cracked fastest? Which surprised you?
 4. **Early Finishers:** Edit the cracker to add a dictionary wordlist — test against the hash file. Does it find more?
 
 **Homework (due Sun 20:30):** If PR not yet merged, address Action feedback. Read CED excerpt on adversary types (1.3.A). Make one flashcard per adversary category.
@@ -311,7 +311,7 @@
 - FRQ skill: Analyze Risk (1.A)
 
 **Activity:**
-1. **Think-Pair-Share:** Each pair gets one adversary category, creates a detailed threat profile (motive, target, methods, real-world example), presents to class. Class fills in the remaining categories on a shared worksheet.
+1. **Think–peer-share:** Each group gets one adversary category, creates a detailed threat profile (motive, target, methods, real-world example), presents to class. Class fills in the remaining categories on a shared worksheet.
 2. **FRQ Walk-Through:** AP-style FRQ prompt: "An employee at a semiconductor company receives a suspicious email from their CEO requesting a wire transfer..."
   - Part A: Identify the adversary type and motivation (1.3.A)
   - Part B: What wireless attack could intercept their communications? (1.3.B preview)
@@ -469,7 +469,7 @@
 4. **🐙 GitHub Activity — AI Phishing Comparison:**
   1. Fork `ivycollegiate-development/apcyber-u1-ai-phishing-samples`
   2. Each sample has a real phishing email and an AI-generated version side-by-side
-  3. Open Issues on the repo: for each pair, identify which is real and which is AI — and list the tells
+  3. Open Issues on the repo: for each sample, identify which version is real and which is AI — and list the tells
   4. Which is more convincing? Why?
   - **Cyber Attack of the Day:** AI-themed phishing case study
 

@@ -38,9 +38,9 @@ Class discussion — answer in complete sentences:
 
 ## 2: Peer Review
 
-Pair up and exchange Issue URLs with a partner. Give one "glow" and one "grow" on their analysis.
+Exchange Issue URLs with a classmate. Give one "glow" and one "grow" on their analysis.
 
-My partner's name: ______________
+My classmate's name: ______________
 
 - GLOW (something they did well): ______________________________________
 
@@ -81,7 +81,7 @@ Class poll — the most common misclassification was:
 
 **Common misclassification to correct:** students often label Authority-based emails as Scarcity when the email also creates time pressure — both can apply; the dominant trigger wins.
 
-**Peer review norms:** model one glow + one grow before pairing. Glow must be specific ("your reasoning about the g00gle.com domain was sharp"), not generic ("good job").
+**Peer review norms:** model one glow + one grow before students swap. Glow must be specific ("your reasoning about the g00gle.com domain was sharp"), not generic ("good job").
 
 **Scoring:** Exit ticket is ungraded — immediate feedback only. The 10-min quiz is graded (Quizzes/Assessments 25%).
 
