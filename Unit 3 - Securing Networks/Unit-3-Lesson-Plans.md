@@ -1,6 +1,6 @@
 # Unit 3 — Securing Networks: Lesson Plans
 
-**Time Allotment:** 20 class periods (compressed — 0 flex), Nov 16 – Dec 11
+**Time Allotment:** 20 class periods, Nov 16 – Dec 14
 **CED Pages:** 55-82 (scenarios + topic pages)
 **CED Topics:** 3.1 Network Vulnerabilities · 3.2 Managerial Controls & Wireless · 3.3 Network Segmentation · 3.4 Firewalls · 3.5 Detecting Network Attacks
 **Course Skills:** Analyze Risk (Skill 1) · Mitigate Risk (Skill 2) · Detect Attacks (Skill 3)
@@ -8,7 +8,7 @@
 **Tech Days:** Mon/Wed/Fri — full internet + GitHub + VPS workspace
 **Paper Days:** Tue/Thu — no computers; substantive unit-specific activities
 
-**Compression note:** Unit 2's test (Nov 13) consumed the week of Nov 9-13, so Unit 3 starts Nov 16. Compressed from the APSI 25-period plan to 20: 3 flex days cut (Dec 7, 9, 11), vocabulary drill merged into the FRQ day (U3 L7), current event merged into the synthesis day (U3 L19). Unit 3 test lands Wed Dec 9 (converted from flex). 4 GitHub labs retained.
+**Compression note:** Unit 2's test (Nov 13) consumed the week of Nov 9-13, so Unit 3 starts Nov 16. Compressed from the APSI 25-period plan; 0 flex retained, vocabulary drill merged into the FRQ day (U3 L7), current event merged into the synthesis day (U3 L19). **Revision 2026-12-02:** U3 L11 was split across two days (Day 1 Nov 30, Day 2 Dec 2) after the segmentation build ran long; every downstream date moved one teaching day and the standalone Review Day 3 (FRQ practice) was absorbed into Review Day 2 on Dec 9. The unit test stays on Fri Dec 11. Firewall instruction now precedes the firewall lab (Dec 4 → Dec 7). 4 GitHub labs retained.
 
 **⚡ Graded HW Quiz Convention:** Every class period opens with a 5-10 min graded quiz on the previous night's homework (homework assigned in class, due 11:59 PM the night it is assigned; Friday-assigned homework due Sun 11:59 PM). Paper days = paper quiz; tech days = quick MCQ. Part of Quizzes/Assessments 25%. Test days skip the quiz (test replaces it).
 
@@ -32,18 +32,19 @@
 | U3 L8 | Nov 25 | Wed | Tech | 3.2 Managerial Controls & Wireless — Policies, Acceptable Use |
 | U3 L9 | Nov 26 | Thu | Paper | 🦃 Thanksgiving Formal Dinner — **NO CONTENT** |
 | U3 L10 | Nov 27 | Fri | Tech | 🐙 GITHUB LAB: Network Segmentation Sim |
-| U3 L11 | Nov 30 | Mon | Tech | 3.3 Network Segmentation — VLANs, Subnets, DMZs |
-| U3 L14 | Dec 1 | Tue | Paper | Mock MCQ Sprint: Unit 3 Review (pre-test) |
-| U3 L12 | Dec 2 | Wed | Tech | Peer Review: Segmentation Findings |
+| U3 L11 | Nov 30 | Mon | Tech | 3.3 Network Segmentation — VLANs, Subnets, DMZs (Day 1) |
+| U3 L12 | Dec 1 | Tue | Paper | Peer Review: Segmentation Findings |
+| U3 L11 Day 2 | Dec 2 | Wed | Tech | 3.3 Network Segmentation — VLANs, Subnets, DMZs (Day 2: build & defend) |
 | U3 L13 | Dec 3 | Thu | Paper | 3.3 Network Segmentation — Zero Trust Architecture |
-| U3 L15 | Dec 4 | Fri | Tech | 🐙 GITHUB LAB: Firewall Config Lab |
-| U3 L16 | Dec 7 | Mon | Tech | 3.4 Firewalls — Types, Rule Sets, Configurations (converted from flex) |
-| U3 L17 | Dec 8 | Tue | Paper | Peer Review: Firewall Config Findings |
-| U3 L18 | Dec 9 | Wed | Tech | 📝 UNIT 3 TEST (converted from flex) |
-| U3 L19 | Dec 10 | Thu | Paper | Synthesis + Current Event (merged): Build Your Own Network Defense Plan |
-| U3 L20 | Dec 11 | Fri | Tech | 🐙 GITHUB LAB: Network Scanning Detection Lab (converted from flex) |
+| U3 L16 | Dec 4 | Fri | Tech | 3.4 Firewalls — Types, Rule Sets, Configurations |
+| U3 L15 | Dec 7 | Mon | Tech | 🐙 GITHUB LAB: Firewall Config Lab |
+| U3 L14 | Dec 8 | Tue | Paper | Unit 3 Review Day 1 — 3.1 Network Vulnerabilities |
+| U3 L17 | Dec 9 | Wed | Tech | Unit 3 Review Day 2 — 3.2/3.3 + FRQ Practice |
+| U3 L19 | Dec 10 | Thu | Paper | Mock MCQ Sprint + Synthesis (merged): Build Your Own Network Defense Plan |
+| U3 L18 | Dec 11 | Fri | Tech | 📝 UNIT 3 TEST |
+| U3 L20 | Dec 14 | Mon | Tech | 🐙 GITHUB LAB: Network Scanning Detection Lab |
 
-**Winter Break assignment (assigned in U3 L20, collected Jan 4):** Unit 4 device inventory + pre-read of 4.1-4.2 CED excerpt. (Changed from the old "network mapping + review packet" — bridges the Dec 14-17 Unit 4 pre-break start so that content isn't forgotten over break.)
+**Winter Break assignment (assigned in U3 L20, collected Jan 4):** Unit 4 device inventory + pre-read of 4.1-4.2 CED excerpt. (Changed from the old "network mapping + review packet" — bridges the Dec 15-18 Unit 4 pre-break start so that content isn't forgotten over break.)
 
 ---
 
@@ -63,7 +64,7 @@
 1. **Hook (5 min):** "How many ways can someone attack a network they've never physically touched?" Brainstorm on whiteboard. Then connect to current events: **"In August 2026, hackers linked to Iran hit water systems in at least 7 U.S. states — chemical-treatment controllers, water pressure monitors — by finding internet-connected operational computers. No water was made unsafe, but utilities had to run manual operations. The FBI/EPA advisory: unplug vulnerable controllers from the internet."** Play **PBS NewsHour — "What we know about the cyberattacks on water systems in 7 states"** (https://youtu.be/4cqSk0EGH10, 6:33) — FBI confirms the 7 states and Iran as likely culprit. Then ask: what kind of network did they attack? (NYT, Aug 1 2026 — teacher prints/PDFs the article; students may be paywalled.)
 2. **Direct instruction (20 min):** OSI model recap focusing on Layers 2–4 (Data Link, Network, Transport). Attack surface: every protocol is an attack vector. Introduce the four categories of network attacks covered in this unit — interception (sniffing/ARP), disruption (DoS/DDoS), redirection (DNS poisoning), and infiltration (MAC flooding).
 3. **Activity — attack surface mapping (10 min):** Given a simple network diagram (router, switch, AP, 3 PCs, printer, server), students mark each attack vector opportunity at each layer.
-4. **Preview the unit (5 min):** Quick walkthrough of the 5 CED topics, the 4 labs they'll do (wireless audit, segmentation sim, firewall config, scanning detection), and the synthesis day. Connect to the Term 2 timeline (Unit 3 test Dec 9).
+4. **Preview the unit (5 min):** Quick walkthrough of the 5 CED topics, the 4 labs they'll do (wireless audit, segmentation sim, firewall config, scanning detection), and the synthesis day. Connect to the Term 2 timeline (Unit 3 test Dec 11).
 5. **🇹🇼 Taiwan context — APT41 case study (3 min):** Show the 3-slide mini-case ([Taiwan Threat Brief — APT41](https://docs.google.com/presentation/d/1Ak5iZw5KOMoL0wUscc_fuTy8KGkF31szIdiGzon5EG4/edit)): APT41 (China-nexus group, DOJ-assessed Chengdu base) compromised a Taiwanese government-affiliated research institute — activity from July 2023, per Cisco Talos. Initial access came through an outdated Office IME binary abused as a loader, followed by ShadowPad and Cobalt Strike. Elsewhere in Taiwan: unpatched internet-facing VPN appliances and weak or default SNMP community strings. Key point: these are the exact CED 3.1 attack vectors, deployed against companies within 50 km of this classroom. Question: "If you were the CISO of a Taiwan IC design firm, which attack vector from today keeps you up at night?" (Maps to: vulnerability, attack vector, threat actor targeting — CED Skills 1.A, 1.B.)
 
 **Homework (due 11:59 PM):** Guided notes: list 3 network vulnerabilities from today + one from the water-system story. Vocab flashcard set 1: vulnerability, attack vector, OSI layers 2-4, interception, disruption, redirection, infiltration.
@@ -252,7 +253,28 @@
 
 ---
 
-## U3 L12: Peer Review: Segmentation Findings (Dec 2, Wed — TECH DAY)
+## U3 L11 Day 2: 3.3 Network Segmentation — VLANs, Subnets, DMZs (Dec 2, Wed — TECH DAY)
+
+**⚡ HW Quiz (5 min):** 3 MCQ on VLANs, subnets, and DMZs.
+
+**Learning Objectives:**
+- 3.3.A Explain segmentation concepts
+- 3.3.B Design and justify a segmented network
+
+**Materials:** U3 L11 deck, U3-L10-Segmentation-PreLab-Worksheet (build sheet), blank port map, Day 1 exit tickets
+
+**Activities:**
+1. **Gap read-back (5 min):** Return Day 1 exit tickets. Name the single most-missed item in the room and put it on the board — that is the target for today.
+2. **Build drill — logical design to port map (15 min):** Take the small-business diagram from Day 1 and make it buildable: assign each device to a VLAN, mark every switch port as access or trunk, and write the inter-VLAN rule table (which VLAN may reach which, on what port). No design is accepted without the port map.
+3. **SCADA extension (10 min):** Add the water utility: SCADA controller, chemical dosing pumps, water quality monitor. Place them on a dedicated OT VLAN with **no route to the internet and no route to the corporate VLAN**. Students justify placement against the CISA post-Aug 2026 guidance referenced in Day 1.
+4. **Blast-radius trace (10 min):** "The guest Wi-Fi AP is compromised. Trace what the attacker can and cannot reach from it." Students walk the path through the rule table they just wrote and name the single control that stops lateral movement.
+5. **Exit ticket (5 min):** One sentence — the control that limits lateral movement in *your* design, and why it works.
+
+**Homework (due 11:59 PM):** Finish the port map and the blast-radius paragraph. Read the zero trust pre-read (NIST SP 800-207 summary) — 3 MCQ on it at the start of the next class.
+
+---
+
+## U3 L12: Peer Review: Segmentation Findings (Dec 1, Tue — PAPER DAY)
 
 **Learning Objectives:**
 - 3.3.B Evaluate a segmentation design against a rubric
@@ -287,27 +309,27 @@
 
 ---
 
-## U3 L14: Mock MCQ Sprint: Unit 3 Review (Dec 1, Tue — PAPER DAY — PRE-TEST)
+## U3 L14: Unit 3 Review Day 1 — 3.1 Network Vulnerabilities (Dec 8, Tue — PAPER DAY)
 
-**⚡ HW Quiz (5 min):** Paper quiz — 3 questions on network segmentation (3.3).
+**⚡ HW Quiz (5 min):** Paper quiz — 3 questions on the firewall config lab.
 
 **Learning Objectives:**
-- Self-assess Unit 3 knowledge ahead of the Dec 9 test
+- 3.1.A-3.1.E Retrieve and apply attack vectors, adversary TTPs, and network risk assessment
 
-**Materials:** 5 AP-style MCQs, answer key, self-assessment sheet
+**Materials:** CED 3.1 excerpt, printed attack-vector cards, Equifax case one-pager, likelihood/impact grid, test study guide
 
 **Activities:**
-1. **Timed sprint (7 min):** 5 timed AP-style MCQs covering 3.1-3.5.
-2. **Peer-grade (10 min):** Exchange, grade, discuss each answer's reasoning.
-3. **Identify gaps (10 min):** Which 2 questions were most missed? Re-teach those concepts on the spot (whiteboard).
-4. **Self-assessment (8 min):** Which 3.1-3.5 topic do you need to review most? Study guide check — mark weak areas.
-5. **Study strategy (5 min):** How to use the study guide + flashcards between now and the test.
+1. **Gap check (5 min):** From the firewall lab exit tickets, name the three most-missed items and post them on the board.
+2. **Attack-vector sort (10 min):** Sort the CED attack-vector cards (ARP poisoning, DNS spoofing, MAC flooding, DoS/DDoS, on-path, social engineering) into categories and match each to the control that stops it.
+3. **TTP mapping (10 min):** Map the Equifax 2017 chain (unpatched Apache Struts → web shell → credential theft → lateral movement) onto the CED exploit-action model.
+4. **Re-rank the risk (10 min):** Re-score the small-business risk register from U3 L3 on the likelihood/impact grid with everything learned since; justify each move.
+5. **Reteach + study plan (10 min):** On-the-spot reteach of the top-3 misses; each student writes the two objectives they will drill before the test.
 
-**Homework (due Sun 11:59 PM — Monday quiz):** Study guide section for your weakest topic. Test is Wed Dec 9.
+**Homework (due 11:59 PM):** Study guide section for your weakest 3.1 objective. Unit 3 test is Fri Dec 11.
 
 ---
 
-## U3 L16: 3.4 Firewalls — Types, Rule Sets, Configurations (Dec 7, Mon — TECH DAY — converted from flex)
+## U3 L16: 3.4 Firewalls — Types, Rule Sets, Configurations (Dec 4, Fri — TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on firewall lab.
 
@@ -329,7 +351,7 @@
 
 ---
 
-## U3 L15: GITHUB LAB: Firewall Config Lab (Dec 4, Fri — TECH DAY)
+## U3 L15: GITHUB LAB: Firewall Config Lab (Dec 7, Mon — TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on firewall pre-reading.
 
@@ -344,26 +366,28 @@
 
 ---
 
-## U3 L17: Peer Review: Firewall Config Findings (Dec 8, Tue — PAPER DAY)
+## U3 L17: Unit 3 Review Day 2 — 3.2/3.3 + FRQ Practice (Dec 9, Wed — TECH DAY)
 
-**⚡ HW Quiz (5 min):** Paper quiz — 3 questions on firewall types/rules.
+**⚡ HW Quiz (5 min):** Paper quiz — 3 questions on the 3.1 review topics.
 
 **Learning Objectives:**
-- 3.4.C Evaluate firewall configurations against security principles
+- 3.2.A-3.2.B Retrieve managerial controls and wireless hardening
+- 3.3.A-3.3.C Retrieve segmentation and zero trust
+- 3.4.C Evaluate firewall configurations against security principles (rubric exchange carried from the lab)
 
-**Materials:** Student U3 L15 lab reports + U3 L16 findings, rubric
+**Materials:** U3 L15 lab reports + rubric, zero trust scorecard, AP FRQ prompt + scoring guide (network intrusion scenario), study-sheet template
 
 **Activities:**
-1. **Exchange (5 min):** Swap firewall config reports with a classmate.
-2. **Evaluate against rubric (15 min):** Evidence quality (rule snapshots + logs), correctness (would the rules do what was claimed?), security soundness (default-deny? least privilege? logging?). One "glow," one "grow."
-3. **Class discussion (10 min):** Compare findings from U3 L16's misconfiguration hunt. Did everyone find the same issues? Any false positives — rules that look wrong but are actually needed?
-4. **Synthesis (10 min):** "What's the single most dangerous firewall misconfiguration you can make?" Quick-write + share.
+1. **Rubric exchange (8 min):** Swap firewall config reports — one "glow," one "grow" against the lab rubric (evidence quality, correctness, security soundness). This is the 3.4.C evaluation.
+2. **3.2 review (7 min):** Policy, acceptable use, wireless hardening — quick-fire round on the CED 3.2 objectives.
+3. **3.3 review (5 min):** Segmentation and the zero trust scorecard — which controls on the school network are castle-and-moat, which are zero trust.
+4. **FRQ practice (20 min):** Timed FRQ on the network intrusion scenario, written against the AP rubric; then peer-score with the scoring guide and file the misses by objective code.
 
-**Homework (due 11:59 PM):** Study for tomorrow's test. Bring a one-page handwritten study sheet (allowed on test).
+**Homework (due 11:59 PM):** Finish the FRQ rewrite using the scoring guide. Bring a one-page handwritten study sheet to the test on Dec 11.
 
 ---
 
-## U3 L18: UNIT 3 TEST (Dec 9, Wed — TECH DAY)
+## U3 L18: UNIT 3 TEST (Dec 11, Fri — TECH DAY)
 
 **⚡ No HW quiz — test replaces it.**
 
@@ -374,13 +398,13 @@
 2. **Test (35 min):** Complete the test.
 3. **Early finishers (5 min):** Preview Unit 4 (Securing Devices) one-pager or complete course feedback form.
 
-**Homework (due 11:59 PM):** None (test day). Preview: Unit 4 starts Monday Dec 14 — 4.1 device vulnerabilities.
+**Homework (due 11:59 PM):** None (test day). Next up: the network scanning detection lab on Dec 14, then Unit 4 starts Dec 15 — 4.1 device vulnerabilities.
 
 ---
 
-## U3 L19: Synthesis + Current Event (merged): Build Your Own Network Defense Plan (Dec 10, Thu — PAPER DAY)
+## U3 L19: Mock MCQ Sprint + Synthesis + Current Event (merged): Build Your Own Network Defense Plan (Dec 10, Thu — PAPER DAY)
 
-**⚡ HW Quiz (5 min):** Paper quiz — 2 questions (post-test check-in on test topics).
+**⚡ Mock MCQ Sprint (10 min):** 5 timed AP-style MCQs across 3.1-3.4, peer-graded, with on-the-spot reteach of the two most-missed.
 
 **Learning Objectives:**
 - Synthesize 3.1-3.5 into a complete defense design
@@ -390,15 +414,15 @@
 
 **Activities:**
 1. **Scenario launch (5 min):** "You are the IT security team for Ecosoft Electronics, a 50-person company in Hsinchu Science Park (embedded chips). 40 workstations, 1 web server, 1 internal file server (R&D — most sensitive), 1 dev server, 20 IoT sensors on the factory floor, guest Wi-Fi. Budget: one managed switch, one firewall/NGFW, one wireless AP. Design a defense-in-depth network."
-2. **Design phase (15 min):** Groups design: VLAN segmentation with justification, firewall ACLs between segments, wireless security configuration, DMZ placement, NIDS placement, managerial controls (acceptable use, guest policy). Document with a network diagram + defense rationale.
-3. **Peer-critique (10 min):** Swap with another group (with a single team, exchange documents with a classmate within the team) — identify at least 3 weaknesses or missing controls.
+2. **Design phase (12 min):** Groups design: VLAN segmentation with justification, firewall ACLs between segments, wireless security configuration, DMZ placement, NIDS placement, managerial controls (acceptable use, guest policy). Document with a network diagram + defense rationale.
+3. **Peer-critique (8 min):** Swap with another group (with a single team, exchange documents with a classmate within the team) — identify at least 3 weaknesses or missing controls.
 4. **Current event analysis (folded in, 10 min):** Distribute the printed Arkéa brief (Nov 4–5 2026: €100M+ fraudulent transfers from a French bank's own accounts, amount unconfirmed, crypto dispersion). Students map it to the CED framework — vulnerability → attack vector → exploit action → impact — labeling each row **Confirmed / Claimed / Unknown**. The entry vector is undisclosed; "unknown" is the correct answer and should not be corrected into a guess. Then they test three controls from their own Ecosoft design against it. Debrief Part B verbally; collect Part C. If time runs short, cut Part D (the conflicting recovery claims) and keep Part C — it is the 3.5.C assessment moment. France 24 video (2:02) is optional homework, not in class.
 
-**Homework (due 11:59 PM):** Revise your design based on peer feedback. Tomorrow: final lab (network scanning detection).
+**Homework (due 11:59 PM):** Revise your design based on peer feedback. Next class: UNIT 3 TEST — bring your handwritten study sheet.
 
 ---
 
-## U3 L20: GITHUB LAB: Network Scanning Detection Lab (Dec 11, Fri — TECH DAY)
+## U3 L20: GITHUB LAB: Network Scanning Detection Lab (Dec 14, Mon — TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on detection concepts (NIDS/NIPS, SIEM).
 
@@ -413,7 +437,7 @@
 2. **Lab (25 min):** Given pre-captured scan artifacts (port scan, brute-force, malware C2 beacon), students: (a) identify the scan type (SYN scan, full connect, UDP), (b) trace the attack chain across log sources, (c) write one Snort-style detection rule or SIEM correlation rule that would trigger on the pattern, (d) propose one response per critical finding (block IP, investigate host, patch service).
 3. **Wrap-up (5 min):** Submit via Google Classroom. Unit 4 device inventory (list every device you own + its attack surface) + pre-read of 4.1-4.2 CED excerpt. Collected Jan 4.
 
-**Homework (due Sun 11:59 PM — Monday Dec 14 quiz):** Finish lab. Start the Winter Break device inventory.
+**Homework (due Sun 11:59 PM):** Finish lab. Start the Winter Break device inventory.
 
 ---
 

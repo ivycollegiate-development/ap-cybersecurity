@@ -101,9 +101,9 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 
 ---
 
-## Unit 3: Securing Networks (20 periods — compressed, 0 flex)
+## Unit 3: Securing Networks (21 periods — 0 flex)
 
-*Starts Nov 16 (Unit 2 test consumed Nov 9-13). Compressed from APSI 25 → 20 periods: 3 flex days cut (Dec 7, 9, 11), vocab drill merged into FRQ day, current event merged into synthesis day. 4 GitHub labs retained.*
+*Starts Nov 16 (Unit 2 test consumed Nov 9-13). Compressed from APSI 25 periods: vocab drill merged into FRQ day, current event merged into synthesis day. **Revised 2026-12-02:** U3 L11 split across Nov 30 + Dec 2, downstream shifted one teaching day, the standalone Review Day 3 (FRQ) absorbed into Review Day 2, unit test held on Fri Dec 11. 4 GitHub labs retained.*
 
 | Period | Date | Day | Topic | Activity |
 |--------|------|-----|-------|----------|
@@ -117,19 +117,22 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 | P8 | Nov 25 | Wed | 3.2 Managerial Controls & Wireless — Policies, Acceptable Use | Direct instruction + guided notes |
 | P9 | Nov 26 | Thu | 🦃 Thanksgiving Formal Dinner — **NO CONTENT** | Evening event only; no instruction, no deliverable. Optional reflection available async. |
 | P10 | Nov 27 | Fri | 🐙 GITHUB LAB: Network Segmentation Sim | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
-| P11 | Nov 30 | Mon | 3.3 Network Segmentation — VLANs, Subnets, DMZs | Direct instruction + guided notes |
-| P12 | Dec 1 | Tue | 📄 Mock MCQ Sprint: Unit 3 Review (pre-test) | 5 timed AP-style MCQs (3.1–3.3), peer-grade, gap re-teach |
-| P13 | Dec 2 | Wed | 📄 Peer Review: Segmentation Findings | Rubric exchange, compare findings, executive summary |
+| P11 | Nov 30 | Mon | 3.3 Network Segmentation — VLANs, Subnets, DMZs (Day 1) | Direct instruction + guided notes |
+| P12 | Dec 1 | Tue | 📄 Peer Review: Segmentation Findings | Rubric exchange, compare findings, executive summary |
+| P13 | Dec 2 | Wed | 3.3 Network Segmentation — VLANs, Subnets, DMZs (Day 2: build & defend) | Port map build, SCADA OT-VLAN extension, blast-radius trace *(inserted 2026-12-02)* |
 | P14 | Dec 3 | Thu | 3.3 Network Segmentation — Zero Trust Architecture | Direct instruction + guided notes |
-| P15 | Dec 4 | Fri | 🐙 GITHUB LAB: Firewall Config Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
-| P16 | Dec 7 | Mon | 3.4 Firewalls — Types, Rule Sets, Configurations | Direct instruction + guided notes (converted from flex) |
-| P17 | Dec 8 | Tue | 📄 Peer Review: Firewall Config Findings | Rubric exchange, compare rules, class discussion |
-| **P18** | **Dec 9** | **Wed** | **📝 UNIT 3 TEST** | Paper-based, all 3.1-3.5 LOs (converted from flex) |
-| P19 | Dec 10 | Thu | 📄 Synthesis + Current Event (merged): Build Your Own Network Defense Plan | Design VLAN/firewall/IDS for 50-person business, justify vs CED LOs, peer-critique. Current event analysis folded in |
-| P20 | Dec 11 | Fri | 🐙 GITHUB LAB: Network Scanning Detection Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL (converted from flex; applies 3.5) |
+| P15 | Dec 4 | Fri | 3.4 Firewalls — Types, Rule Sets, Configurations | Direct instruction + guided notes (moved ahead of the lab) |
+| P16 | Dec 7 | Mon | 🐙 GITHUB LAB: Firewall Config Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
+| P17 | Dec 8 | Tue | 📄 Unit 3 Review Day 1 — 3.1 Network Vulnerabilities | Attack-vector sort, Equifax TTP mapping, risk re-rank, top-3 reteach |
+| P18 | Dec 9 | Wed | 📄 Unit 3 Review Day 2 — 3.2/3.3 + FRQ Practice | Firewall rubric exchange, 3.2/3.3 quick-fire, timed FRQ + scoring guide *(absorbs the retired Review Day 3)* |
+| P19 | Dec 10 | Thu | 📄 Mock MCQ Sprint + Synthesis (merged): Build Your Own Network Defense Plan | 5 timed MCQs, peer-grade; design VLAN/firewall/IDS for 50-person business, peer-critique; current event folded in |
+| **P20** | **Dec 11** | **Fri** | **📝 UNIT 3 TEST** | Paper-based, all 3.1-3.5 LOs |
+| P21 | Dec 14 | Mon | 🐙 GITHUB LAB: Network Scanning Detection Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL (applies 3.5) |
 
-**Unit 3 GitHub labs (4):** P5 wireless-security-audit · P10 network-segmentation-sim · P15 firewall-config · P20 network-scanning-detection.
-**Winter Break assignment (assigned in P19/P20, collected Jan 4):** Unit 4 device inventory + pre-read of 4.1-4.2 CED excerpt (changed from old "network mapping + review packet" — bridges the Dec 14-17 Unit 4 start so pre-break content isn't forgotten).
+**Unit 3 GitHub labs (4):** P5 wireless-security-audit · P10 network-segmentation-sim · P16 firewall-config · P21 network-scanning-detection.
+**Winter Break assignment (assigned in P21, collected Jan 4):** Unit 4 device inventory + pre-read of 4.1-4.2 CED excerpt (changed from old "network mapping + review packet" — bridges the Dec 15-18 Unit 4 start so pre-break content isn't forgotten).
+
+> ⚠️ **PRE-EXISTING COLLISION (flagged 2026-12-02, not changed):** the Sheet schedules the U3 scanning detection lab on Mon Dec 14, but the Unit 4 table below still opens on Dec 14 with the France supermarket case study. One of the two must move. Everything after Dec 14 in Unit 4 shifts accordingly. Decide before the Jan planning pass.
 
 ---
 
@@ -283,7 +286,7 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 ## Assessment Map (formative & summative)
 
 **Summative (graded, weighted):**
-- **Unit tests (📝):** Units 1-5, paper-based, ~45 min. Unit 1 Sep 28 · Unit 2 Nov 13 · Unit 3 Dec 9 · Unit 4 Jan 29 · Unit 5 Mar 22. → Quizzes/Assessments 25%
+- **Unit tests (📝):** Units 1-5, paper-based, ~45 min. Unit 1 Sep 28 · Unit 2 Nov 13 · Unit 3 Dec 11 · Unit 4 Jan 29 · Unit 5 Mar 22. → Quizzes/Assessments 25%
 - **⚡ Graded HW quizzes:** every class period, 5-10 min, previous night's HW (due 20:30). → Quizzes/Assessments 25%
 - **Full practice exam:** Apr 1 (all units, self-keyed over Spring Break). → diagnostic for AP review
 - **GitHub lab submissions:** auto-graded via GitHub Classroom + Actions (Labs 40%)
@@ -292,7 +295,7 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 
 **Formative (mostly ungraded, feedback only):**
 - **Exit tickets:** 2-3 ungraded MCQs on every tech day
-- **Mock MCQ Sprints:** pre-test paper days — U2 Nov 11, U3 Dec 1, U4 Jan 28, U5 Mar 18
+- **Mock MCQ Sprints:** pre-test paper days — U2 Nov 11, U3 Dec 10, U4 Jan 28, U5 Mar 18
 - **FRQ Walk-Throughs with peer-scoring:** U2 P11, U3 P7, U4 P13, U5 P19
 - **Peer review with rubrics** after every GitHub lab (peer-share component)
 - **Pre-lab prediction worksheets** on every pre-lab paper day
