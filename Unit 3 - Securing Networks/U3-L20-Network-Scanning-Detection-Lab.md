@@ -7,7 +7,7 @@
 - 3.5.B Explain SIEM functions and log correlation
 - 3.1.B Apply ARP-flood detection heuristics to a captured network trace
 
-**Materials:** Repo: `ivycollegiate-development/network-scanning-detection-lab` (composite pcap + scan artifacts), Wireshark (local or Wireshark Online), Snort/Suricata rule reference sheet, response-playbook worksheet
+**Materials:** Repo: `ivycollegiate-development/apcyber-u3-network-scanning-detection-lab` (4 PCAPs, `pcap_analyzer.py`, starter `ids_rules.yaml`), Wireshark (local or Wireshark Online), Snort/Suricata rule reference sheet, response-playbook worksheet, paper fallback `paper-fallback.md`
 
 **Lesson note (added Sep 26, 2026):** This lab now ships a purpose-built **composite capture**, `composite_arp_lesson.pcap`, which replaces the generic pre-captured scans. It contains three deliberate segments on a single timeline — a benign baseline, a real ARP flood, and a **benign authorized asset scan that looks like an attack**. See the "Composite Capture Design" appendix below for the exact windows and the answer key. Do not distribute the appendix to students.
 

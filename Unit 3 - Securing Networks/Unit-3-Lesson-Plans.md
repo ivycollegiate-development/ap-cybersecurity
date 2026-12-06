@@ -432,7 +432,7 @@
 - 3.5.A Explain how NIDS/NIPS detect network attacks
 - 3.5.B Explain SIEM functions and log correlation
 
-**Materials:** Repo: `ivycollegiate-development/network-scanning-detection-lab` (pre-captured pcaps + scan artifacts)
+**Materials:** Repo: `ivycollegiate-development/apcyber-u3-network-scanning-detection-lab` public template — 4 PCAPs (scan/exploit/c2/exfil, 130 packets), `pcap_analyzer.py`, starter `ids_rules.yaml`; paper fallback `paper-fallback.md` (Drive: U3 L20 Worksheet — Network Scanning Detection (Paper))
 
 **Activities:**
 1. **Concept primer (10 min):** NIDS (monitor and alert) vs NIPS (monitor and block inline). Signature-based vs anomaly-based detection. SIEM — collect, normalize, correlate, alert, dashboard. Correlation: time-based, pattern-based, threshold-based. Examples: Snort/Suricata, Splunk, ELK, Wazuh. (Condensed from the original 2-day 3.5 sequence to fit the compressed calendar.)
