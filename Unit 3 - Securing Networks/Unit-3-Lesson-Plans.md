@@ -316,7 +316,7 @@
 **Learning Objectives:**
 - 3.1.A-3.1.E Retrieve and apply attack vectors, adversary TTPs, and network risk assessment
 
-**Materials:** CED 3.1 excerpt, printed attack-vector cards, Equifax case one-pager, likelihood/impact grid, test study guide
+**Materials:** CED 3.1 excerpt, printed attack-vector cards, Equifax case one-pager, likelihood/impact grid, Unit 3 study guide (`Worksheets/U3-Study-Guide-Securing-Networks.md`)
 
 **Activities:**
 1. **Gap check (5 min):** From the firewall lab exit tickets, name the three most-missed items and post them on the board.
@@ -375,7 +375,7 @@
 - 3.3.A-3.3.C Retrieve segmentation and zero trust
 - 3.4.C Evaluate firewall configurations against security principles (rubric exchange carried from the lab)
 
-**Materials:** U3 L15 lab reports + rubric, zero trust scorecard, AP FRQ prompt + scoring guide (network intrusion scenario), study-sheet template
+**Materials:** U3 L15 lab reports + rubric, zero trust scorecard, timed FRQ + self-scoring checklist (`Worksheets/U3-L17-Timed-FRQ-Network-Intrusion.md`), Unit 3 study guide (`Worksheets/U3-Study-Guide-Securing-Networks.md`)
 
 **Activities:**
 1. **Rubric exchange (8 min):** Swap firewall config reports — one "glow," one "grow" against the lab rubric (evidence quality, correctness, security soundness). This is the 3.4.C evaluation.
@@ -392,6 +392,8 @@
 **⚡ No HW quiz — test replaces it.**
 
 **Assessment spec:** Paper-based, ~45 min, all 3.1-3.5 LOs. Structure: 20 MCQs (attack identification — ARP, DNS, MAC flooding, DoS/DDoS; wireless security controls; segmentation benefits; firewall rule interpretation; NIDS vs NIPS; SIEM functions) + 1 FRQ (network breach scenario: identify attack type, explain how it worked, propose mitigations — firewall rules, segmentation changes, NIDS signatures). One-page handwritten study sheet allowed.
+
+**Test packet:** `Tests/U3-Unit-3-Test.md` — 20 MCQ + 1 FRQ, 30 points, rubric printed. Answer key lives in `ap-cyber-answer-keys/Unit 3 - Securing Networks/Tests/` (not in this repo).
 
 **Activities:**
 1. **Setup (5 min):** Distribute tests, review format, confirm study-sheet policy.
