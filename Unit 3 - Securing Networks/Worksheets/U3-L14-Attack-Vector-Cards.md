@@ -2,6 +2,8 @@
 
 Print one copy per student or one set per group, cut along the rows. Each card is one attack: what it exploits, how it works, what you would actually see, and the control that addresses it. The back of every card is the same question — which CED objective (3.1, 3.2 or 3.3) does this belong to, and is the weakness the protocol or the configuration?
 
+> Print layout: the cut-and-deal version is the Drive doc **U3 L14 Handout - Attack Vector Cards (4-up print)** — three pages, four cards per page, cut once across the middle and once down the middle. The table above is the same twelve cards in one view, for reading and reference.
+
 | # | Attack | Exploits | How it works | What you see on the wire | Primary control |
 |---|---|---|---|---|---|
 | 1 | ARP poisoning | ARP has no authentication | The attacker answers ARP requests for the gateway with its own MAC, so traffic meant for the router comes to the attacker first | Two hosts claiming the same IP with different MACs; a gateway MAC that changes mid-session; duplicate ARP replies | Dynamic ARP inspection, static ARP for gateways, port security |

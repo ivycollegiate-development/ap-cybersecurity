@@ -316,7 +316,7 @@
 **Learning Objectives:**
 - 3.1.A-3.1.E Retrieve and apply attack vectors, adversary TTPs, and network risk assessment
 
-**Materials:** CED 3.1 excerpt, printed attack-vector cards (`Worksheets/U3-L14-Attack-Vector-Cards.md`), Equifax case one-pager, likelihood/impact grid (`Worksheets/U3-L14-Likelihood-Impact-Grid.md`), Unit 3 study guide (`Worksheets/U3-Study-Guide-Securing-Networks.md`)
+**Materials:** CED 3.1 excerpt, printed attack-vector cards (`Worksheets/U3-L14-Attack-Vector-Cards.md`; printable 4-up sheet in Drive — U3 L14 Handout - Attack Vector Cards (4-up print), 3 pages, cut once across and once down), Equifax case one-pager, likelihood/impact grid (`Worksheets/U3-L14-Likelihood-Impact-Grid.md`), Unit 3 study guide (`Worksheets/U3-Study-Guide-Securing-Networks.md`)
 
 **Activities:**
 1. **Gap check (5 min):** From the firewall lab exit tickets, name the three most-missed items and post them on the board.
