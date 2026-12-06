@@ -362,7 +362,7 @@
 2. **Lab (25 min):** (a) block all traffic from a specific PC IP (simulated compromised device), (b) allow inbound SSH (22) from a specific admin IP only, (c) block outbound traffic to known malicious domains (alias with 3 fake domains), (d) allow web traffic (80/443) from LAN to DMZ web server only, (e) allow DNS (UDP and TCP 53) to the internal DNS servers only, (f) test each rule and verify the log shows blocked/allowed as expected.
 3. **Debrief (10 min):** "Which rule took the most thought? How would an attacker try to bypass these rules (e.g., tunneling over allowed ports)?" Attach all three deliverables in Google Classroom — `firewall_rules.yaml`, `firewall_sim_output.txt`, `RULE_JUSTIFICATION.md`. No repo URL and no push: students have no write access to the template.
 
-**Homework (due Sun 11:59 PM — Monday quiz):** Finish lab. Read CED excerpt on 3.4 firewall types (1 page).
+**Homework (due 11:59 PM Dec 7 — Classroom):** Finish the lab if you did not reach 32/32 in class; attach all three files. Read the CED 3.4 firewall-types excerpt (1 page).
 
 ---
 
