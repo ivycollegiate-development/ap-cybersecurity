@@ -1,6 +1,8 @@
 # U3 L11: Network Segmentation — Diagram Template
 
-AP Cybersecurity — Unit 3: Securing Networks    Name: ______________    Date: Dec 1 (Tue) — PAPER DAY
+AP Cybersecurity  Unit 3: Securing Networks
+
+Name: ______________    Date: ______________
 
 CED Topic: 3.3 Network Segmentation — VLANs, Subnets, DMZs
 
