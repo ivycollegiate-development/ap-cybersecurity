@@ -122,7 +122,7 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 | P13 | Dec 2 | Wed | 3.3 Network Segmentation — VLANs, Subnets, DMZs (Day 2: build & defend) | Port map build, SCADA OT-VLAN extension, blast-radius trace *(inserted 2026-12-02)* |
 | P14 | Dec 3 | Thu | 3.3 Network Segmentation — Zero Trust Architecture | Direct instruction + guided notes |
 | P15 | Dec 4 | Fri | 3.4 Firewalls — Types, Rule Sets, Configurations | Direct instruction + guided notes (moved ahead of the lab) |
-| P16 | Dec 7 | Mon | 🐙 GITHUB LAB: Firewall Config Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
+| P16 | Dec 7 | Mon | 🐙 GITHUB LAB: Firewall Config Lab | clone via <> Code (HTTPS) into VPS → code-server → run firewall_sim.py → attach 3 files in Classroom (no repo URL, no push) |
 | P17 | Dec 8 | Tue | 📄 Unit 3 Review Day 1 — 3.1 Network Vulnerabilities | Attack-vector sort, Equifax TTP mapping, risk re-rank, top-3 reteach |
 | P18 | Dec 9 | Wed | 📄 Unit 3 Review Day 2 — 3.2/3.3 + FRQ Practice | Firewall rubric exchange, 3.2/3.3 quick-fire, timed FRQ + scoring guide *(absorbs the retired Review Day 3)* |
 | P19 | Dec 10 | Thu | 📄 Mock MCQ Sprint + Synthesis (merged): Build Your Own Network Defense Plan | 5 timed MCQs, peer-grade; design VLAN/firewall/IDS for 50-person business, peer-critique; current event folded in |

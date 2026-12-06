@@ -131,7 +131,7 @@
 | U3 L11 Quiz (Nov 30) | Set 4 |
 | U3 L13 Quiz (Dec 2) | Set 4 (Zero Trust) |
 | U3 L14 MCQ Sprint (Dec 3) | Sets 1–5 |
-| U3 L15 Quiz (Dec 4) | Set 5 (firewall pre-read) |
-| U3 L16 Quiz (Dec 7) | Set 5 |
+| U3 L16 Quiz (Dec 4) | Set 5 (firewall pre-read) |
+| U3 L15 Quiz (Dec 7) | Set 5 (firewall pre-read) |
 | U3 L18 Test (Dec 11) | **ALL SETS 1–6** |
 | U3 L20 Quiz (Dec 11) | Set 6 |
