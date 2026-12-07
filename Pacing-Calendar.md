@@ -18,8 +18,8 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 **Key School Dates (Instructional):**
 - Term 1: Aug 31 - Oct 30 (Fall Break dismiss @12:30 Oct 30)
 - Term 2: Nov 9 - Dec 18 (Winter Break dismiss @12:30 Dec 18)
-- Term 3: Jan 4 - Feb 3 (CNY Break dismiss @12:30 Feb 3)
-- Term 3 cont: Feb 14 - Apr 2 (Spring Break dismiss @12:30 Apr 2)
+- Term 3: Jan 4 - Feb 2 (CNY Half Day dismiss @12:30 Feb 2, Periods 1-4 meet; CNY Break Feb 3-14)
+- Term 3 cont: Feb 15 - Apr 2 (Spring Break dismiss @12:30 Apr 2)
 - Term 4: Apr 12 - Late May (AP exam window ~1st-2nd week May)
 - Finals: May 31 - Jun 3
 
@@ -101,9 +101,9 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 
 ---
 
-## Unit 3: Securing Networks (21 periods — 0 flex)
+## Unit 3: Securing Networks (22 periods — 0 flex)
 
-*Starts Nov 16 (Unit 2 test consumed Nov 9-13). Compressed from APSI 25 periods: vocab drill merged into FRQ day, current event merged into synthesis day. **Revised 2026-12-02:** U3 L11 split across Nov 30 + Dec 2, downstream shifted one teaching day, the standalone Review Day 3 (FRQ) absorbed into Review Day 2, unit test held on Fri Dec 11. 4 GitHub labs retained.*
+*Starts Nov 16 (Unit 2 test consumed Nov 9-13). Compressed from APSI 25 periods: vocab drill merged into FRQ day, current event merged into synthesis day. **Revised 2026-12-02:** U3 L11 split across Nov 30 + Dec 2, downstream shifted one teaching day, the standalone Review Day 3 (FRQ) absorbed into Review Day 2. **Revised 2026-12-07:** Fri Dec 11 became a review day by decision — a full-length practice test, so Dec 11 holds a reinstated Review Day 3 and the unit test moved to Mon Dec 14; the scanning detection lab moved to Dec 15. 4 GitHub labs retained.*
 
 | Period | Date | Day | Topic | Activity |
 |--------|------|-----|-------|----------|
@@ -124,50 +124,56 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 | P15 | Dec 4 | Fri | 3.4 Firewalls — Types, Rule Sets, Configurations | Direct instruction + guided notes (moved ahead of the lab) |
 | P16 | Dec 7 | Mon | 🐙 GITHUB LAB: Firewall Config Lab | clone via <> Code (HTTPS) into VPS → code-server → run firewall_sim.py → attach 3 files in Classroom (no repo URL, no push) |
 | P17 | Dec 8 | Tue | 📄 Unit 3 Review Day 1 — 3.1 Network Vulnerabilities | Attack-vector sort, Equifax TTP mapping, risk re-rank, top-3 reteach |
-| P18 | Dec 9 | Wed | 📄 Unit 3 Review Day 2 — 3.2/3.3 + FRQ Practice | Firewall rubric exchange, 3.2/3.3 quick-fire, timed FRQ + scoring guide *(absorbs the retired Review Day 3)* |
+| P18 | Dec 9 | Wed | 📄 Unit 3 Review Day 2 — 3.2/3.3 + FRQ Practice | Firewall rubric exchange, 3.2/3.3 quick-fire, timed FRQ + scoring guide *(the short Review Day 3 was retired into this day; Dec 11 now carries a full-length practice test)* |
 | P19 | Dec 10 | Thu | 📄 Mock MCQ Sprint + Synthesis (merged): Build Your Own Network Defense Plan | 5 timed MCQs, peer-grade; design VLAN/firewall/IDS for 50-person business, peer-critique; current event folded in |
-| **P20** | **Dec 11** | **Fri** | **📝 UNIT 3 TEST** | Paper-based, all 3.1-3.5 LOs |
-| P21 | Dec 14 | Mon | 🐙 GITHUB LAB: Network Scanning Detection Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL (applies 3.5) |
+| P20 | Dec 11 | Fri | 📄 Unit 3 Review Day 3 — Full-Length Practice Test | 20 MCQs + 1 FRQ under test conditions (45 min), self-scored with the key, error analysis by objective code on the study guide; no new content |
+| **P21** | **Dec 14** | **Mon** | **📝 UNIT 3 TEST** | Paper-based, all 3.1-3.5 LOs (moved from Dec 11 — Dec 11 is now a review day) |
+| P22 | Dec 15 | Tue | 🐙 GITHUB LAB: Network Scanning Detection Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL (applies 3.5) |
 
-**Unit 3 GitHub labs (4):** P5 wireless-security-audit · P10 network-segmentation-sim · P16 firewall-config · P21 network-scanning-detection.
-**Winter Break assignment (assigned in P21, collected Jan 4):** Unit 4 device inventory + pre-read of 4.1-4.2 CED excerpt (changed from old "network mapping + review packet" — bridges the Dec 15-18 Unit 4 start so pre-break content isn't forgotten).
+**Unit 3 GitHub labs (4):** P5 wireless-security-audit · P10 network-segmentation-sim · P16 firewall-config · P22 network-scanning-detection.
+**Winter Break assignment (assigned in P22, collected Jan 4):** Unit 4 device inventory + pre-read of 4.1-4.2 CED excerpt (changed from old "network mapping + review packet" — bridges the Dec 16-18 Unit 4 start so pre-break content isn't forgotten).
 
-> ⚠️ **PRE-EXISTING COLLISION (flagged 2026-12-02, not changed):** the Sheet schedules the U3 scanning detection lab on Mon Dec 14, but the Unit 4 table below still opens on Dec 14 with the France supermarket case study. One of the two must move. Everything after Dec 14 in Unit 4 shifts accordingly. Decide before the Jan planning pass.
+> ✅ **COLLISION RESOLVED (2026-12-07):** the Sheet and this table disagreed over Mon Dec 14 — the sheet ran the U3 scanning detection lab there, this table opened Unit 4 with the France supermarket case study. Resolved in the Sheet's favour: **Dec 14 is the Unit 3 test, Dec 15 is the scanning detection lab**, so Unit 4 now has exactly one pre-break day (Dec 16, Stuxnet). The France ICS/OT case study and both remaining 4.1 blocks are parked in the backlog below.
 
 ---
 
-## Unit 4: Securing Devices (24 periods)
+## Unit 4: Securing Devices (18 periods)
 
-*Starts Dec 14 (4 pre-break days) to keep Unit 4 at CED after midterms eat Jan 18-21. Winter Break: Dec 18 - Jan 3. **Added 1 period:** France 2026 supermarket refrigeration hack case study (ICS/OT) opens the unit on Dec 14.*
+*Reconciled to the Sheet 2026-12-07. **Starts Dec 16 with one pre-break day** (the Stuxnet case study); 4.1 opens Jan 4 on the return day with the Winter Break device audit in hand — the audit's Part 3 pre-reads CED 4.1-4.2, so the lesson consolidates homework already done instead of starting cold. Winter Break: Dec 19 - Jan 3. Two flex days survive inside the unit (Jan 27 and Feb 1); Jan 4's is gone, so there is **no room to append a lesson** — anything added must merge into a day that already carries content. **Feb 3 is the first day of the CNY break, not a class day** (calendar PDF: "Feb. 3-14 Chinese New Year"), so Unit 4 ends with one buffer day on Feb 1 and nothing after the test. Saturday sessions (not periods, but committed): Jan 16 CTF 0 picoCTF (mandatory), Jan 23 Session 2 (continued + writeup review); Jan 9 no class (teacher duty, dorm outings), Jan 30 no class (TEDx).*
 
 | Period | Date | Day | Topic | Activity |
 |--------|------|-----|-------|----------|
-| P1 | Dec 14 | Mon | 📄 Case Study: France Supermarket Refrigeration Hack (ICS/OT) | Watch France 24 segment (11:27), viewing guide, IT/OT convergence failure discussion |
-| P2 | Dec 15 | Tue | 4.1 Device Vulnerabilities — What Counts as a Computing Device? | Direct instruction + guided notes. ⚡ HW quiz opens |
-| P3 | Dec 16 | Wed | 📄 Case Study: Stuxnet — Device-Level Attack | Map attack chain, device vulns, consumer device discussion |
-| P4 | Dec 17 | Thu | 4.1 Device Vulnerabilities — Types of Malware | Direct instruction + guided notes |
-| P5 | Jan 4 | Mon | 📄 Threat Modeling: Personal Device Attack Surface | List own devices, attack surface, risk ranking, peer-share |
-| P6 | Jan 5 | Tue | 4.1 Device Vulnerabilities — How Adversaries Exploit Devices | ⚡ Quiz on Winter Break assignment. Direct instruction + guided notes |
-| P7 | Jan 6 | Wed | 📄 Pre-Lab: Authentication Bypass Lab Prep | Auth factors, predict weakest methods, key terms (MFA, OAuth) |
-| P8 | Jan 7 | Thu | 4.2 Authentication — Passwords, MFA, Biometrics | Direct instruction + guided notes |
-| P9 | Jan 8 | Fri | 📄 Vocabulary Drill + Concept Map: 4.1-4.2 Terms | Notecard drill + malware taxonomy whiteboard *(fixed: APSI had peer review here before its lab ran)* |
-| P10 | Jan 11 | Mon | 🐙 GITHUB LAB: Auth Bypass Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share (peer review of findings in peer-share) |
-| P11 | Jan 12 | Tue | 4.2 Authentication — Certificate-Based & Token Auth | Direct instruction + guided notes |
-| P12 | Jan 13 | Wed | 📄 Pre-Lab: Device Hardening Workshop Prep | Hardening techniques, predict biggest impact, key terms |
-| P13 | Jan 14 | Thu | 4.3 Protecting Devices — Hardening, Patching, Encryption | Direct instruction + guided notes |
-| P14 | Jan 15 | Fri | 📄 FRQ Walk-Through: Stolen Laptop Scenario | 3-part FRQ (4.1/4.2/4.3), peer-score |
-| P15 | Jan 18-21 | Mon-Thu | **Midterm Exams — no AP Cyber class** | |
-| P16 | Jan 22 | Fri | 🐙 GITHUB LAB: Device Hardening Workshop | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
-| P17 | Jan 25 | Mon | 4.4 Detecting Attacks on Devices — Antivirus, EDR, HIDS | Direct instruction + guided notes |
-| P18 | Jan 26 | Tue | 📄 Current Event: Recent Ransomware Attack Analysis | CED framework, ransom-payment debate |
-| P19 | Jan 27 | Wed | 🔄 Flex / Catch-Up Day | Buffer |
-| P20 | Jan 28 | Thu | 📄 Mock MCQ Sprint: Unit 4 Review | 5 timed MCQs, peer-grade, self-assessment, midterm Q&A |
-| **P21** | **Jan 29** | **Fri** | **📝 UNIT 4 TEST** | Paper-based, all 4.1-4.4 LOs (converted from flex) |
-| P22 | Feb 1 | Mon | 🔄 Flex / Catch-Up Day | Buffer |
-| P23 | Feb 2 | Tue | 📄 Vocabulary Drill: Device Security Terms | Notecard drill, term triangle, malware taxonomy |
-| P24 | Feb 3 | Wed | 🔄 Flex / Catch-Up Day [HALF-DAY] | CNY dismissal @12:30 |
+| P1 | Dec 16 | Wed | 📄 Case Study: Stuxnet — Device-Level Attack | Opens by defining "computing device" and naming the PLC; watch/brief, map the attack chain, device vulns, consumer device discussion. **Advance organiser for 4.1 on Jan 4** |
+| P2 | Jan 4 | Mon | 4.1 Device Vulnerabilities — What Counts as a Computing Device? | Direct instruction + guided notes; Winter Break device audit collected; ⚡ graded HW quiz on the audit |
+| P3 | Jan 5 | Tue | 📄 Pre-Lab: Authentication Bypass Lab Prep | Auth factors, predict weakest methods, key terms (MFA, OAuth) |
+| P4 | Jan 6 | Wed | 4.2 Authentication — Passwords, MFA, Biometrics | Direct instruction + guided notes |
+| P5 | Jan 7 | Thu | 📄 Vocabulary Drill + Concept Map: 4.1-4.2 Terms | Notecard drill + **malware taxonomy whiteboard** (this is where 4.1's malware classes are taught and assessed — see the retirement note below) |
+| P6 | Jan 8 | Fri | 🐙 GITHUB LAB: Auth Bypass Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL; peer-share of findings |
+| P7 | Jan 11 | Mon | 4.2 Authentication — Certificate-Based & Token Auth | Direct instruction + guided notes |
+| P8 | Jan 12 | Tue | 📄 Pre-Lab: Device Hardening Workshop Prep | Hardening techniques, predict biggest impact, key terms |
+| P9 | Jan 13 | Wed | 4.3 Protecting Devices — Hardening, Patching, Encryption | Direct instruction + guided notes |
+| P10 | Jan 14 | Thu | 📄 FRQ Walk-Through: Stolen Laptop Scenario | 3-part FRQ (4.1/4.2/4.3) — **the attack chain here is where "how adversaries exploit devices" is taught**; peer-score |
+| P11 | Jan 15 | Fri | 🐙 GITHUB LAB: Device Hardening Workshop | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL; peer-share |
+| — | Jan 18-21 | Mon-Thu | **Midterm Exams — no AP Cyber class** | |
+| P12 | Jan 22 | Fri | 🐙 GITHUB LAB: Host IDS Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL; first detection lab of the unit |
+| P13 | Jan 25 | Mon | 4.4 Detecting Attacks on Devices — Antivirus, EDR, HIDS | Direct instruction + guided notes |
+| P14 | Jan 26 | Tue | 📄 Current Event: Recent Ransomware Attack Analysis | CED framework, ransom-payment debate |
+| P15 | Jan 27 | Wed | 🔄 Flex / Catch-Up Day | Buffer — the only one before the test |
+| P16 | Jan 28 | Thu | 📄 Mock MCQ Sprint: Unit 4 Review | 5 timed MCQs, peer-grade, self-assessment, midterm Q&A |
+| **P17** | **Jan 29** | **Fri** | **📝 UNIT 4 TEST** | Paper-based, all 4.1-4.4 LOs (converted from flex) |
+| P18 | Feb 1 | Mon | 🔄 Flex / Catch-Up Day | Buffer |
+| — | Feb 2 | Tue | **CNY Half Day — Periods 1-4 meet (dismiss 12:30) · AP Cyber (P6) NO CLASS** | |
 
-**🧧 CNY Break: Feb 4-14.** Assignment: Device hardening checklist + Unit 5 pre-read.
+### Unit 4 content with no period — disposition (was "deferred", now settled)
+
+| Content | Where it lives now |
+|---|---|
+| 4.1 Types of Malware (standalone day) | **Retired into P5 (Jan 7).** The vocabulary drill's standards column already assesses LO 4.1.A-D, so the taxonomy is taught and assessed there. Plan file carries a `STATUS: NOT SCHEDULED` banner. |
+| 4.1 How Adversaries Exploit Devices (standalone day) | **Retired into P10 (Jan 14) + P13 (Jan 25).** The stolen-laptop FRQ walks the exploit chain; 4.4 supplies the detection counterpoint. Plan file bannered. |
+| France supermarket refrigeration hack (ICS/OT case study) | **No slot.** It was written to open Unit 4 before the Dec 14-17 block collapsed to one day. Plan file (Lesson 4.0) carries a `STATUS: NOT SCHEDULED` banner and its viewing guide stays on disk; it is the natural enrichment for a Feb 1 / Feb 3 flex if the class has slack, and it is not on the calendar until someone decides that. |
+| Threat Modeling: Personal Device Attack Surface | Folded into the Dec 17 audit launch (pair-share) and the Jan 4 audit review. Never had its own sheet row. |
+
+**🧧 CNY Break: Feb 3-14.** Classes resume Mon Feb 15. Assignment: device hardening checklist + Unit 5 pre-read.
 
 ---
 
@@ -188,7 +194,7 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 | P11 | Mar 1 | Mon | 5.4 Asymmetric Cryptography — Digital Signatures & Certificates | Direct instruction + guided notes |
 | P12 | Mar 2 | Tue | 📄 Pre-Lab: Symmetric Encryption Lab Prep | Caesar cipher warmup, AES vs Caesar, key terms |
 | P13 | Mar 3 | Wed | 5.5 Protecting Applications — Secure SDLC, Code Review, SAST/DAST | Direct instruction + guided notes |
-|| P14 | Mar 4 | Thu | 📄 Crypto Concept Map: Symmetric vs Asymmetric | Notecard drill, TLS whiteboard, "Crypto or not?" game + **Crypto in the Wild: Binance Hack supplement** (10 min — on-chain tx analysis: USDC freeze, Tornado Cash ZK, Aave loan, freezable vs unfreezable classification) |
+| P14 | Mar 4 | Thu | 📄 Crypto Concept Map: Symmetric vs Asymmetric | Notecard drill, TLS whiteboard, "Crypto or not?" game + **Crypto in the Wild: Binance Hack supplement** (10 min — on-chain tx analysis: USDC freeze, Tornado Cash ZK, Aave loan, freezable vs unfreezable classification) |
 | P15 | Mar 5 | Fri | 🐙 GITHUB LAB: Symmetric Encryption Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
 | P16 | Mar 8 | Mon | 5.6 Detecting Attacks on Data/Apps — WAF, DLP, Audit Logs | Direct instruction + guided notes |
 | P17 | Mar 9 | Tue | 📄 Pre-Lab: PKI Simulation Lab Prep | Trace cert chain, compromised-CA prediction, key terms |
@@ -196,7 +202,7 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 | P19 | Mar 11 | Thu | 📄 FRQ Walk-Through: E-Commerce Data Breach Scenario | 4-part FRQ (5.1/5.2/5.3-4/5.6), peer-score |
 | P20 | Mar 12 | Fri | 🐙 GITHUB LAB: PKI Simulation Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
 | P21 | Mar 15 | Mon | 🔄 Flex / Catch-Up Day | Buffer |
-|| P22 | Mar 16 | Tue | 📄 Current Event: **Option A** Software Supply Chain Attack + 🇹🇼 TSMC Semiconductor Case Study **OR Option B** Binance Hack ($6.3B) — DeFi Laundering & Freezable/Unfreezable Dilemma | Option A: SolarWinds-style analysis, SDLC + detection synthesis; TSMC supply-chain FRQ exercise. **Option B:** voidzilla video (8 min) + worksheet — DevOps compromise, DeFi laundering, stablecoin freezes, AI attack angle. Students choose one; gallery walk covers both. |
+| P22 | Mar 16 | Tue | 📄 Current Event: **Option A** Software Supply Chain Attack + 🇹🇼 TSMC Semiconductor Case Study **OR Option B** Binance Hack ($6.3B) — DeFi Laundering & Freezable/Unfreezable Dilemma | Option A: SolarWinds-style analysis, SDLC + detection synthesis; TSMC supply-chain FRQ exercise. **Option B:** voidzilla video (8 min) + worksheet — DevOps compromise, DeFi laundering, stablecoin freezes, AI attack angle. Students choose one; gallery walk covers both. |
 | P23 | Mar 17 | Wed | 🔄 Flex / Catch-Up Day | Buffer |
 | P24 | Mar 18 | Thu | 📄 Mock MCQ Sprint + Final Review: Units 1-5 | 5 timed MCQs (8 min), "one thing from each unit", AP strategy |
 | P25 | Mar 19 | Fri | 🐙 GITHUB LAB: Secure Code Review Lab | clone via <> Code (HTTPS) into VPS → code-server → submit repo URL → peer-share |
@@ -286,7 +292,7 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 ## Assessment Map (formative & summative)
 
 **Summative (graded, weighted):**
-- **Unit tests (📝):** Units 1-5, paper-based, ~45 min. Unit 1 Sep 28 · Unit 2 Nov 13 · Unit 3 Dec 11 · Unit 4 Jan 29 · Unit 5 Mar 22. → Quizzes/Assessments 25%
+- **Unit tests (📝):** Units 1-5, paper-based, ~45 min. Unit 1 Sep 28 · Unit 2 Nov 13 · Unit 3 Dec 14 · Unit 4 Jan 29 · Unit 5 Mar 22. → Quizzes/Assessments 25%
 - **⚡ Graded HW quizzes:** every class period, 5-10 min, previous night's HW (due 20:30). → Quizzes/Assessments 25%
 - **Full practice exam:** Apr 1 (all units, self-keyed over Spring Break). → diagnostic for AP review
 - **GitHub lab submissions:** auto-graded via GitHub Classroom + Actions (Labs 40%)

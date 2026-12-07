@@ -42,7 +42,7 @@
    - **Bring:** the packet, plus a two-sentence answer to each of the two Taiwan addenda.
    - **The graded thing is the reasoning, not the device.** A student who finds a serious flaw on a cheap phone and treats it well outscores a student who finds nothing on new hardware.
 
-   Then the break logistics, and be specific because it is long: **Winter Break runs Friday Dec 18 (dismiss 12:30) through Sunday Jan 3. That is sixteen days** — twice as long as Fall Break. Classes resume **Monday, Jan 4.** Midterms are Jan 18–21, no class, and **Term 3 begins Jan 22** with Unit 4 continuing straight through 4.2 authentication and 4.3 hardening. The Dec 15–17 Unit 4 lessons, including the Stuxnet case study, are what the break sits in the middle of — do not let them fade.
+   Then the break logistics, and be specific because it is long: **Winter Break runs Friday Dec 18 (dismiss 12:30) through Sunday Jan 3. That is sixteen days** — twice as long as Fall Break. Classes resume **Monday, Jan 4.** Midterms are Jan 18–21, no class, and **Term 3 begins Jan 22** with Unit 4 continuing straight through 4.2 authentication and 4.3 hardening. The **Dec 16 Stuxnet case study** is the Unit 4 lesson the break sits in the middle of, and the audit's Part 3 pre-reads CED 4.1–4.2 because **4.1 opens the first day back, Jan 4** — so what they read over break is the next lesson, not a review of one they already sat through. Do not let either fade.
 
 6. **Open Q&A (5 min):** Remaining time on questions. Take questions about the checklist, about what counts as acceptable evidence, and about the two addenda — the addenda are the part students most often get wrong.
 

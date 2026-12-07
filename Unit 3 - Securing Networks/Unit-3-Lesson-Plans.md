@@ -1,6 +1,6 @@
 # Unit 3 — Securing Networks: Lesson Plans
 
-**Time Allotment:** 20 class periods, Nov 16 – Dec 14
+**Time Allotment:** 22 class periods, Nov 16 – Dec 15
 **CED Pages:** 55-82 (scenarios + topic pages)
 **CED Topics:** 3.1 Network Vulnerabilities · 3.2 Managerial Controls & Wireless · 3.3 Network Segmentation · 3.4 Firewalls · 3.5 Detecting Network Attacks
 **Course Skills:** Analyze Risk (Skill 1) · Mitigate Risk (Skill 2) · Detect Attacks (Skill 3)
@@ -8,7 +8,7 @@
 **Tech Days:** Mon/Wed/Fri — full internet + GitHub + VPS workspace
 **Paper Days:** Tue/Thu — no computers; substantive unit-specific activities
 
-**Compression note:** Unit 2's test (Nov 13) consumed the week of Nov 9-13, so Unit 3 starts Nov 16. Compressed from the APSI 25-period plan; 0 flex retained, vocabulary drill merged into the FRQ day (U3 L7), current event merged into the synthesis day (U3 L19). **Revision 2026-12-02:** U3 L11 was split across two days (Day 1 Nov 30, Day 2 Dec 2) after the segmentation build ran long; every downstream date moved one teaching day and the standalone Review Day 3 (FRQ practice) was absorbed into Review Day 2 on Dec 9. The unit test stays on Fri Dec 11. Firewall instruction now precedes the firewall lab (Dec 4 → Dec 7). 4 GitHub labs retained.
+**Compression note:** Unit 2's test (Nov 13) consumed the week of Nov 9-13, so Unit 3 starts Nov 16. Compressed from the APSI 25-period plan; 0 flex retained, vocabulary drill merged into the FRQ day (U3 L7), current event merged into the synthesis day (U3 L19). **Revision 2026-12-02:** U3 L11 was split across two days (Day 1 Nov 30, Day 2 Dec 2) after the segmentation build ran long; every downstream date moved one teaching day and the standalone Review Day 3 (FRQ practice) was absorbed into Review Day 2 on Dec 9. The unit test stayed on Fri Dec 11 at that point. **Revision 2026-12-07:** Fri Dec 11 became a review day by decision, so a reinstated Review Day 3 (full-length practice test) now holds Dec 11, the unit test moved to Mon Dec 14, and the scanning detection lab moved to Dec 15. 4.1 What Counts as a Computing Device moved off Dec 15 to Jan 4 so the Winter Break audit's 4.1-4.2 pre-read lands before the lesson; the Stuxnet case study stays on Dec 16. Firewall instruction now precedes the firewall lab (Dec 4 → Dec 7). 4 GitHub labs retained.
 
 **⚡ Graded HW Quiz Convention:** Every class period opens with a 5-10 min graded quiz on the previous night's homework (homework assigned in class, due 11:59 PM the night it is assigned; Friday-assigned homework due Sun 11:59 PM). Paper days = paper quiz; tech days = quick MCQ. Part of Quizzes/Assessments 25%. Test days skip the quiz (test replaces it).
 
@@ -41,10 +41,11 @@
 | U3 L14 | Dec 8 | Tue | Paper | Unit 3 Review Day 1 — 3.1 Network Vulnerabilities |
 | U3 L17 | Dec 9 | Wed | Tech | Unit 3 Review Day 2 — 3.2/3.3 + FRQ Practice |
 | U3 L19 | Dec 10 | Thu | Paper | Mock MCQ Sprint + Synthesis (merged): Build Your Own Network Defense Plan |
-| U3 L18 | Dec 11 | Fri | Tech | 📝 UNIT 3 TEST |
-| U3 L20 | Dec 14 | Mon | Tech | 🐙 GITHUB LAB: Network Scanning Detection Lab |
+| — | Dec 11 | Fri | Paper | Unit 3 Review Day 3 — Full-Length Practice Test |
+| U3 L18 | Dec 14 | Mon | Paper | 📝 UNIT 3 TEST |
+| U3 L20 | Dec 15 | Tue | Tech | 🐙 GITHUB LAB: Network Scanning Detection Lab |
 
-**Winter Break assignment (assigned in U3 L20, collected Jan 4):** Unit 4 device inventory + pre-read of 4.1-4.2 CED excerpt. (Changed from the old "network mapping + review packet" — bridges the Dec 15-18 Unit 4 pre-break start so that content isn't forgotten over break.)
+**Winter Break assignment (assigned in U3 L20, collected Jan 4):** Unit 4 device inventory + pre-read of 4.1-4.2 CED excerpt. (Changed from the old "network mapping + review packet" — bridges the Dec 16-18 Unit 4 pre-break start so that content isn't forgotten over break. 4.1 What Counts as a Computing Device is taught Jan 4, the first day back, so the pre-read lands before the lesson instead of after it.)
 
 ---
 
@@ -64,7 +65,7 @@
 1. **Hook (5 min):** "How many ways can someone attack a network they've never physically touched?" Brainstorm on whiteboard. Then connect to current events: **"In August 2026, hackers linked to Iran hit water systems in at least 7 U.S. states — chemical-treatment controllers, water pressure monitors — by finding internet-connected operational computers. No water was made unsafe, but utilities had to run manual operations. The FBI/EPA advisory: unplug vulnerable controllers from the internet."** Play **PBS NewsHour — "What we know about the cyberattacks on water systems in 7 states"** (https://youtu.be/4cqSk0EGH10, 6:33) — FBI confirms the 7 states and Iran as likely culprit. Then ask: what kind of network did they attack? (NYT, Aug 1 2026 — teacher prints/PDFs the article; students may be paywalled.)
 2. **Direct instruction (20 min):** OSI model recap focusing on Layers 2–4 (Data Link, Network, Transport). Attack surface: every protocol is an attack vector. Introduce the four categories of network attacks covered in this unit — interception (sniffing/ARP), disruption (DoS/DDoS), redirection (DNS poisoning), and infiltration (MAC flooding).
 3. **Activity — attack surface mapping (10 min):** Given a simple network diagram (router, switch, AP, 3 PCs, printer, server), students mark each attack vector opportunity at each layer.
-4. **Preview the unit (5 min):** Quick walkthrough of the 5 CED topics, the 4 labs they'll do (wireless audit, segmentation sim, firewall config, scanning detection), and the synthesis day. Connect to the Term 2 timeline (Unit 3 test Dec 11).
+4. **Preview the unit (5 min):** Quick walkthrough of the 5 CED topics, the 4 labs they'll do (wireless audit, segmentation sim, firewall config, scanning detection), and the synthesis day. Connect to the Term 2 timeline (Unit 3 test Dec 14).
 5. **🇹🇼 Taiwan context — APT41 case study (3 min):** Show the 3-slide mini-case ([Taiwan Threat Brief — APT41](https://docs.google.com/presentation/d/1Ak5iZw5KOMoL0wUscc_fuTy8KGkF31szIdiGzon5EG4/edit)): APT41 (China-nexus group, DOJ-assessed Chengdu base) compromised a Taiwanese government-affiliated research institute — activity from July 2023, per Cisco Talos. Initial access came through an outdated Office IME binary abused as a loader, followed by ShadowPad and Cobalt Strike. Elsewhere in Taiwan: unpatched internet-facing VPN appliances and weak or default SNMP community strings. Key point: these are the exact CED 3.1 attack vectors, deployed against companies within 50 km of this classroom. Question: "If you were the CISO of a Taiwan IC design firm, which attack vector from today keeps you up at night?" (Maps to: vulnerability, attack vector, threat actor targeting — CED Skills 1.A, 1.B.)
 
 **Homework (due 11:59 PM):** Guided notes: list 3 network vulnerabilities from today + one from the water-system story. Vocab flashcard set 1: vulnerability, attack vector, OSI layers 2-4, interception, disruption, redirection, infiltration.
@@ -325,7 +326,7 @@
 4. **Re-rank the risk (10 min):** Re-score the small-business risk register from U3 L3 on the likelihood/impact grid with everything learned since; justify each move.
 5. **Reteach + study plan (10 min):** On-the-spot reteach of the top-3 misses; each student writes the two objectives they will drill before the test.
 
-**Homework (due 11:59 PM):** Study guide section for your weakest 3.1 objective. Unit 3 test is Fri Dec 11.
+**Homework (due 11:59 PM):** Study guide section for your weakest 3.1 objective. Unit 3 test is Mon Dec 14.
 
 ---
 
@@ -383,11 +384,11 @@
 3. **3.3 review (5 min):** Segmentation and the zero trust scorecard — which controls on the school network are castle-and-moat, which are zero trust.
 4. **FRQ practice (20 min):** Timed FRQ on the network intrusion scenario, written against the AP rubric; then peer-score with the scoring guide and file the misses by objective code.
 
-**Homework (due 11:59 PM):** Finish the FRQ rewrite using the scoring guide. Bring a one-page handwritten study sheet to the test on Dec 11.
+**Homework (due 11:59 PM):** Finish the FRQ rewrite using the scoring guide. Bring a one-page handwritten study sheet to the test on Dec 14.
 
 ---
 
-## U3 L18: UNIT 3 TEST (Dec 11, Fri — TECH DAY)
+## U3 L18: UNIT 3 TEST (Dec 14, Mon — PAPER DAY)
 
 **⚡ No HW quiz — test replaces it.**
 
@@ -400,7 +401,7 @@
 2. **Test (35 min):** Complete the test.
 3. **Early finishers (5 min):** Preview Unit 4 (Securing Devices) one-pager or complete course feedback form.
 
-**Homework (due 11:59 PM):** None (test day). Next up: the network scanning detection lab on Dec 14, then Unit 4 starts Dec 15 — 4.1 device vulnerabilities.
+**Homework (due 11:59 PM):** None (test day). Next up: the network scanning detection lab on Dec 15, then Unit 4 starts Dec 16 with the Stuxnet case study — 4.1 device vulnerabilities opens Jan 4, the first day back.
 
 ---
 
@@ -424,7 +425,7 @@
 
 ---
 
-## U3 L20: GITHUB LAB: Network Scanning Detection Lab (Dec 14, Mon — TECH DAY)
+## U3 L20: GITHUB LAB: Network Scanning Detection Lab (Dec 15, Tue — TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on detection concepts (NIDS/NIPS, SIEM).
 

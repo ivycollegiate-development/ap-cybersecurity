@@ -127,7 +127,7 @@ Swap your firewall config report (lab + findings) with a classmate. Evaluate usi
 
 ## Homework (due 11:59 PM)
 
-**Study for the unit test (Dec 11).** Bring a one-page handwritten study sheet (allowed on test).
+**Study for the unit test (Dec 14).** Bring a one-page handwritten study sheet (allowed on test).
 
 **Focus areas based on today's review:**
 1. _________________________________

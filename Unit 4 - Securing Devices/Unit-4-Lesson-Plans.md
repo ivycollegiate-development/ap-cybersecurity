@@ -1,6 +1,34 @@
 # Unit 4 — Securing Devices: Lesson Plans
 
-**~24 periods (Periods 55–77) | CED Topics 4.1–4.4 | Skills: Analyze (1.A, 1.B) · Mitigate (2.A, 2.B, 2.D) · Detect (3.A–3.D)**
+> **⚠️ STATUS: SUPERSEDED — this file is a content bank, not the schedule.**
+>
+> Reconciled against the Sheet 2026-12-07. The `26-27 AP CyberSecurity` tab in the lesson-plans
+> workbook is the authority for what happens on which day; `Pacing-Calendar.md` mirrors it.
+>
+> - The unit is **18 periods**, Dec 16 through Feb 1 — not 24 and not Periods 55-77. The period
+>   numbering below (55-77) belongs to an earlier draft of the year and no longer maps to anything.
+> - The sheets' Unit 4 runs Stuxnet (Dec 16) → 4.1 What Counts (Jan 4) → Pre-Lab → 4.2 Passwords/MFA
+>   → Vocab Drill → **Auth Bypass Lab** → 4.2 Certs/Tokens → Pre-Lab → 4.3 Protecting Devices →
+>   **FRQ Stolen Laptop** → **Device Hardening Workshop Lab** → (Midterms) → **Host IDS Lab** →
+>   4.4 Detecting Attacks → Current Event → Flex → Mock MCQ → **Unit 4 Test (Jan 29)** → Flex (Feb 1).
+> - The LO codes below (`1.A`, `2.A`, `3.A`…) are the **pre-CED device-unit numbering**. The current
+>   codes are `4.1.A`–`4.4.D`. Do not copy these into a worksheet or a sheet cell.
+>
+> **Lessons in this file with no slot on the calendar — do not treat them as scheduled:**
+> - **Lesson 4.0** (France supermarket ICS/OT opener) — no slot. The unit now opens with Stuxnet on
+>   Dec 16. This case study is the natural enrichment for a flex day (Feb 1) if the class has slack;
+>   it is not on the calendar. Its viewing guide stays at `Worksheets/U4-L00-Supermarket-Fridge-Hack-Viewing-Guide.md`.
+> - **Lesson 4.1 Malware Types** — retired into the Jan 7 Vocabulary Drill + Concept Map, whose
+>   standards column already assesses 4.1.A-D.
+> - **Lesson 4.2 Attack Vectors** ("how adversaries exploit devices") — retired into the Jan 14 FRQ
+>   stolen-laptop walk-through and the Jan 25 4.4 detection lesson.
+> - **Lessons 4.3, 4.5, 4.7, 4.8, 4.13, 4.14** (malware analysis demo, salting/peppering, advanced
+>   auth attacks, hash cracking lab, sysmon, EDR telemetry) — no slot and no CED 4.x home; they are
+>   reference material only. Several contradict the sheet's lesson split and should not be taught as written.
+> - Threat Modeling (personal device attack surface) — folded into the Dec 17 audit launch pair-share
+>   and the Jan 4 audit review.
+
+**~18 periods (Dec 16 - Feb 1, 2027) | CED Topics 4.1–4.4 | Skills: Analyze (4.1.A-D) · Mitigate (4.2, 4.3) · Detect (4.4)**
 
 **🇹🇼 Taiwan Threat Brief format (recurring):** The unit opener (Lesson 4.0) starts with the France 2026 supermarket refrigeration hack case study (ICS/OT convergence failure). Lesson 4.1 follows with a 3-minute Taiwan-focused cyber threat brief — one current event, TWNCERT advisory, or iThome news item relevant to device security. Keeps threat awareness local and current across the unit.
 
