@@ -33,7 +33,7 @@ The IT contractor's report for last month contains four findings:
 
 ## Scoring checklist
 
-Use this after time is called, before we review as a class. Score your own answer honestly, then a partner's.
+Use this after time is called, before we review as a class. Score your own answer honestly, then a classmate's.
 
 | Part | 2 points | 1 point | 0 points |
 |---|---|---|---|

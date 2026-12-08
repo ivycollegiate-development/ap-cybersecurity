@@ -376,7 +376,7 @@
 - 3.3.A-3.3.C Retrieve segmentation and zero trust
 - 3.4.C Evaluate firewall configurations against security principles (rubric exchange carried from the lab)
 
-**Materials:** U3 L15 lab reports + rubric, zero trust scorecard, timed FRQ + self-scoring checklist (`Worksheets/U3-L17-Timed-FRQ-Network-Intrusion.md`), Unit 3 study guide (`Worksheets/U3-Study-Guide-Securing-Networks.md`)
+**Materials:** U3 L15 lab reports + rubric, zero trust scorecard, timed FRQ + self-scoring checklist (`Worksheets/U3-L17-Timed-FRQ-Network-Intrusion.md`), Unit 3 study guide (`Worksheets/U3-Study-Guide-Securing-Networks.md`), quiz ([GDoc](https://docs.google.com/document/d/1DT6TEdUpSVEnzMJtLx2sDC7C6xfzKH3fyT6aHeVoonQ/edit))
 
 **Activities:**
 1. **Rubric exchange (8 min):** Swap firewall config reports — one "glow," one "grow" against the lab rubric (evidence quality, correctness, security soundness). This is the 3.4.C evaluation.
