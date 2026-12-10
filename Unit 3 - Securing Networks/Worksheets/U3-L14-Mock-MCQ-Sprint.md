@@ -1,7 +1,7 @@
 # U3 L14: Mock MCQ Sprint — Unit 3 Review
 
 **PAPER DAY**
-**Purpose:** Reinforce Unit 3 knowledge before the Dec 14 test and build the synthesis deck.
+**Purpose:** Reinforce Unit 3 knowledge before the test and build the synthesis deck.
 
 ---
 
@@ -129,7 +129,7 @@ D. All of the above
 | 3.4 Firewalls (types, ACL ordering, default-deny) | | | — |
 | 3.5 Detection (NIDS/NIPS, SIEM, correlation) | | | — |
 
-**My TOP 3 weakest topics to review before the Dec 14 test:**
+**My TOP 3 weakest topics to review before the test:**
 
 1. _________________________________
 2. _________________________________
@@ -139,18 +139,18 @@ D. All of the above
 
 ## Study Strategy (5 min)
 
-**How I'll use the study guide + flashcards between now and the test (Dec 14):**
+**How I'll use the study guide + flashcards between now and the test:**
 
 | Day | Action | Resources |
 |-----|--------|-----------|
-| Dec 4 | | |
-| Dec 7 | | |
-| Dec 8 | | |
+| Day 1 | | |
+| Day 2 | | |
+| Day 3 | | |
 
 ---
 
 ## Homework (Due 11:59 PM — Quiz next class)
 
-**Study guide section for your weakest topic.** Test is **Dec 14**.
+**Study guide section for your weakest topic.** The test date is posted in Classroom.
 
 **Bring a one-page handwritten study sheet** (allowed on test) — start drafting this weekend.
