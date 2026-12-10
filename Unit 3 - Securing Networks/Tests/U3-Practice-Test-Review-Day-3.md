@@ -1,6 +1,6 @@
 # AP Cybersecurity — Unit 3 Practice Test: Securing Networks
 
-**Ivy Collegiate Academy · December 11, 2026 · 45 minutes · 30 points**
+**Ivy Collegiate Academy · 45 minutes · 30 points**
 
 **Practice instrument.** This is scored out of 30 the same way the Unit 3 test is scored, and it is self-scored in class from the answer key. It does not count toward your grade. Its only job is to show you which objective codes you still miss before the test.
 
