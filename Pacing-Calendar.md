@@ -97,13 +97,13 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 **Unit 2 GitHub labs:** Physical Security Audit (Oct 2) - Risk Register (Oct 7) - Badge Log Analysis (Oct 16).
 **Mini-project (2.2-2.4):** Design Oct 20 - Peer Review Oct 21 - Presentations Oct 22.
 **Fall Break (Oct 31 - Nov 8):** home physical-security audit, paper exercise, no tech. Assigned Oct 28 (P22) via single Classroom assignment "U2 L21–L22: Home Physical Security Synthesis + Fall Break Audit" (due Nov 9, topic Unit Tests). Work day Oct 29 (P23). Collected Nov 9. Taiwan-specific: shared building network infrastructure in local apartments, plus typhoon/flood physical resilience — students note 1 shared-infrastructure risk and 1 weather-resilience gap.
-**Unit 2 Test:** Fri Nov 13 (P29). Review block Nov 9-12 falls BEFORE the test, not after.
+**Unit 2 Test:** Nov 13 (P29). Review block Nov 9-12 falls BEFORE the test, not after.
 
 ---
 
 ## Unit 3: Securing Networks (22 periods — 0 flex)
 
-*Starts Nov 16 (Unit 2 test consumed Nov 9-13). Compressed from APSI 25 periods: vocab drill merged into FRQ day, current event merged into synthesis day. **Revised 2026-12-02:** U3 L11 split across Nov 30 + Dec 2, downstream shifted one teaching day, the standalone Review Day 3 (FRQ) absorbed into Review Day 2. **Revised 2026-12-07:** Fri Dec 11 became a review day by decision — a full-length practice test, so Dec 11 holds a reinstated Review Day 3 and the unit test moved to Mon Dec 14; the scanning detection lab moved to Dec 15. 4 GitHub labs retained.*
+*Starts Nov 16 (Unit 2 test consumed Nov 9-13). Compressed from APSI 25 periods: vocab drill merged into FRQ day, current event merged into synthesis day. **Revised 2026-12-02:** U3 L11 split across Nov 30 + Dec 2, downstream shifted one teaching day, the standalone Review Day 3 (FRQ) absorbed into Review Day 2. **Revised 2026-12-07:** Dec 11 became a review day by decision — a full-length practice test, so Dec 11 holds a reinstated Review Day 3 and the unit test moved to Dec 14; the scanning detection lab moved to Dec 15. 4 GitHub labs retained.*
 
 | Period | Date | Day | Topic | Activity |
 |--------|------|-----|-------|----------|
@@ -133,7 +133,7 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 **Unit 3 GitHub labs (4):** P5 wireless-security-audit · P10 network-segmentation-sim · P16 firewall-config · P22 network-scanning-detection.
 **Winter Break assignment (assigned in P22, collected Jan 4):** Unit 4 device inventory + pre-read of 4.1-4.2 CED excerpt (changed from old "network mapping + review packet" — bridges the Dec 16-18 Unit 4 start so pre-break content isn't forgotten).
 
-> ✅ **COLLISION RESOLVED (2026-12-07):** the Sheet and this table disagreed over Mon Dec 14 — the sheet ran the U3 scanning detection lab there, this table opened Unit 4 with the France supermarket case study. Resolved in the Sheet's favour: **Dec 14 is the Unit 3 test, Dec 15 is the scanning detection lab**, so Unit 4 now has exactly one pre-break day (Dec 16, Stuxnet). The France ICS/OT case study and both remaining 4.1 blocks are parked in the backlog below.
+> ✅ **COLLISION RESOLVED (2026-12-07):** the Sheet and this table disagreed over Dec 14 — the sheet ran the U3 scanning detection lab there, this table opened Unit 4 with the France supermarket case study. Resolved in the Sheet's favour: **Dec 14 is the Unit 3 test, Dec 15 is the scanning detection lab**, so Unit 4 now has exactly one pre-break day (Dec 16, Stuxnet). The France ICS/OT case study and both remaining 4.1 blocks are parked in the backlog below.
 
 ---
 
@@ -173,7 +173,7 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 | France supermarket refrigeration hack (ICS/OT case study) | **No slot.** It was written to open Unit 4 before the Dec 14-17 block collapsed to one day. Plan file (Lesson 4.0) carries a `STATUS: NOT SCHEDULED` banner and its viewing guide stays on disk; it is the natural enrichment for a Feb 1 / Feb 3 flex if the class has slack, and it is not on the calendar until someone decides that. |
 | Threat Modeling: Personal Device Attack Surface | Folded into the Dec 17 audit launch (pair-share) and the Jan 4 audit review. Never had its own sheet row. |
 
-**🧧 CNY Break: Feb 3-14.** Classes resume Mon Feb 15. Assignment: device hardening checklist + Unit 5 pre-read.
+**🧧 CNY Break: Feb 3-14.** Classes resume Feb 15. Assignment: device hardening checklist + Unit 5 pre-read.
 
 ---
 
@@ -258,7 +258,7 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 | 120 | May 3 | Mon | Review logistics + Q&A; calculator/answer-sheet check |
 | 121 | May 4 | Tue | Final review; light, confidence-building |
 
-*AP Exam: Wednesday, May 5, 2027 (8:00 AM local).*
+*AP Exam: May 5, 2027 (8:00 AM local).*
 
 ---
 

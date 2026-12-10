@@ -5,11 +5,11 @@
 **Gradebook category:** Unit Tests
 **LOs:** 4.A–4.D (Collaborate) — analyzing one's own performance data and acting on it
 
-**Materials:** Round-1 (Apr 1) self-score, Round-2 (Apr 16) self-score, the Mon Apr 19 remediation card, the three targeted days' gap lists, the re-teach board
+**Materials:** Round-1 (Apr 1) self-score, Round-2 (Apr 16) self-score, the Apr 19 remediation card, the three targeted days' gap lists, the re-teach board
 
 > **Note for the sheet:** `Pacing-Calendar.md` labels Apr 26 "Final prep + study strategies." The period **numbering** (P115) is authoritative from that file; today's **topic** is the round-2 results review, which the pacing calendar never sketched and which is the highest-value day in the block. See `ap_final_spec.md`.
 
-**This is the day the whole review block has been building to.** Round 2 ran on Friday Apr 16 (P110), before any of the targeted work. You have had ten days of review since. Today we find out whether it worked — and if it did not, today is the last chance to change what you do with the next three weeks.
+**This is the day the whole review block has been building to.** Round 2 ran on Apr 16 (P110), before any of the targeted work. You have had ten days of review since. Today we find out whether it worked — and if it did not, today is the last chance to change what you do with the next three weeks.
 
 ---
 
@@ -76,7 +76,7 @@ The reason this matters on the exam: a scenario question almost never asks you t
 
 Hand in your comparison table, your three-item analysis, and your four-day plan.
 
-**Next:** Tue Apr 27, P116 — **FRQ round 2.** Six of the most common scoring misses, worked in full, timed. Bring the named misconceptions you wrote today; that is the raw material for tomorrow.
+**Next:** Apr 27, P116 — **FRQ round 2.** Six of the most common scoring misses, worked in full, timed. Bring the named misconceptions you wrote today; that is the raw material for tomorrow.
 
 ## TURN IN —
 

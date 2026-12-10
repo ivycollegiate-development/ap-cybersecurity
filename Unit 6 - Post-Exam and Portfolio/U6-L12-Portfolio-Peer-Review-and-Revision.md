@@ -112,11 +112,11 @@
 
 Collect portfolios, revision notes, and the reject-and-why lines.
 
-**Tomorrow: Fri May 28, P134 — portfolio presentations and course close.** Bring your five-minute talk, your open portfolio, and your opening memorised.
+**Tomorrow: May 28, P134 — portfolio presentations and course close.** Bring your five-minute talk, your open portfolio, and your opening memorised.
 
 **Last note of the academic year, and it is a genuine one:** thirteen days ago the exam was over and this course had nothing left to teach you. What happened instead was this — thirteen days of turning a year of work into something a stranger can evaluate in five minutes. **That conversion, not the exam, is the professional skill.** It is the one you will use in every job interview you ever have, and it is the reason the Saturday sessions mattered.
 
-**Next: Fri May 28, P134 — portfolio presentations and course close.** Five minutes, then questions. **This is the last lesson of AP Cybersecurity and the last period of the year.**
+**Next: May 28, P134 — portfolio presentations and course close.** Five minutes, then questions. **This is the last lesson of AP Cybersecurity and the last period of the year.**
 
 ## TURN IN —
 

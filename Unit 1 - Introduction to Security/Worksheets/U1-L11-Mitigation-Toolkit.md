@@ -1,4 +1,4 @@
-AP Cybersecurity — Unit 1 · Period 9 (Wed, Sep 16)   Name: ______________   Date: ______________
+AP Cybersecurity — Unit 1 · Period 9 (Sep 16)   Name: ______________   Date: ______________
 
 # Mitigation Toolkit — Public Wi-Fi & Wireless Protections
 

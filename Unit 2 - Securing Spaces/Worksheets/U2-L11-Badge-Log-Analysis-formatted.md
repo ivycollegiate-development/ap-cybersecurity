@@ -1,4 +1,4 @@
-AP Cybersecurity Unit 2 · Period 6 (Wed, Oct 14, 2026)				Name: ___________________________
+AP Cybersecurity Unit 2 · Period 6 (Oct 14, 2026)				Name: ___________________________
 
 U2 L11 — Worksheet: Badge Log Analysis
 

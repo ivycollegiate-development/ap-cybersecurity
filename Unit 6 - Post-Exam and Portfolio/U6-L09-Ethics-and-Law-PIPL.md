@@ -90,7 +90,7 @@ Scenario: a Taiwanese online retailer suffers an incident in which customer pers
 
 Collect the six-part card, the one-page comparison, and the four-line note.
 
-**Next: Wed May 19, P131 — Session 8 debrief: OWASP Juice Shop findings.** **Saturday May 22 is the CTF session itself**; this is where you prepare, and the web app writeup is the deliverable. **Then May 20–25 is thesis week — no school, nothing scheduled — and portfolio build day 2 is Wednesday May 26.** You are working with one week of slack in the middle; use it deliberately rather than discovering it late.
+**Next: May 19, P131 — Session 8 debrief: OWASP Juice Shop findings.** **May 22 is the CTF session itself**; this is where you prepare, and the web app writeup is the deliverable. **Then May 20–25 is thesis week — no school, nothing scheduled — and portfolio build day 2 is May 26.** You are working with one week of slack in the middle; use it deliberately rather than discovering it late.
 
 ## TURN IN —
 

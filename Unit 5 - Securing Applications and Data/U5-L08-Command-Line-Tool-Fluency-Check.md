@@ -99,7 +99,7 @@ For every station where your first answer was wrong, write one line:
 
 ## CLOSE (5 min)
 
-**Next:** Fri Apr 30, P119 — **Full topic sweep, part 1.** This is the first of the two broad sweeps across every unit, built from your error ledger. Bring the ledger.
+**Next:** Apr 30, P119 — **Full topic sweep, part 1.** This is the first of the two broad sweeps across every unit, built from your error ledger. Bring the ledger.
 
 ## TURN IN —
 

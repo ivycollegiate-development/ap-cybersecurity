@@ -172,4 +172,4 @@ Work in groups of 3–4. Design a defense-in-depth network for the scenario belo
 
 **Revise your design based on peer feedback.** Submit revised diagram + rationale tomorrow.
 
-**Tomorrow (Dec 11):** Unit 3 Review Day 3 — full-length practice test, self-scored. **Monday (Dec 14):** UNIT 3 TEST. **Tuesday (Dec 15):** U3 L20 GitHub Lab: Network Scanning Detection Lab — final lab of Unit 3.
+**Following class:** Unit 3 Review Day 3 — full-length practice test, self-scored. **Then:** the UNIT 3 TEST. **After that:** U3 L20 GitHub Lab: Network Scanning Detection Lab — final lab of Unit 3.

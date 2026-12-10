@@ -73,7 +73,7 @@ Then the two questions that decide tomorrow:
 
 Collect the sweeps and the combined triage. Set out tomorrow's two behaviour cards and your worst-cell note on your desk tonight.
 
-**Next:** Tue May 4, P121 — **Final review and exam logistics.** The last period before the exam. Nothing new; the last day is for confidence, logistics, and the two or three things you personally have to carry into the room on Wednesday.
+**Next:** May 4, P121 — **Final review and exam logistics.** The last period before the exam. Nothing new; the last day is for confidence, logistics, and the two or three things you personally have to carry into the room on Wednesday.
 
 ## TURN IN —
 

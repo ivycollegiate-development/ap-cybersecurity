@@ -8,7 +8,7 @@
 
 ## The short version
 
-**Friday, Nov 13 — Unit 2 Test. Paper. No computers. 45 minutes. 30 points.**
+**Nov 13 — Unit 2 Test. Paper. No computers. 45 minutes. 30 points.**
 
 ---
 

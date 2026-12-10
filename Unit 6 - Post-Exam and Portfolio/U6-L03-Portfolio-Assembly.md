@@ -106,7 +106,7 @@ Because that is the portfolio section 5, and it is the section nobody in this ro
 
 Hand in the one-page structure. **Tomorrow: the credential ladder** — what each certification costs, what it proves, and what it does not. Bring your inventory; you will use it.
 
-**Next:** Tue May 11, P125 — Credential ladder: certifications, cost, and what each actually proves. Graded as participation. **Wednesday May 12: career paths.** **Thursday May 13: Session 7 debrief.** **Friday May 14: portfolio build day 1** — the capstone writeup, which is the first of the three build days and the one that most students underestimate.
+**Next:** May 11, P125 — Credential ladder: certifications, cost, and what each actually proves. Graded as participation. **May 12: career paths.** **May 13: Session 7 debrief.** **May 14: portfolio build day 1** — the capstone writeup, which is the first of the three build days and the one that most students underestimate.
 
 ## TURN IN —
 

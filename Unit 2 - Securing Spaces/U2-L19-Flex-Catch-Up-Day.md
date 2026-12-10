@@ -1,6 +1,6 @@
 # U2 L19: Flex / Consolidation Day (TECH DAY)
 
-> **Schedule change.** This slot originally held the Unit 2 Test. The test has been **moved to Friday, Nov 13 (L28)** so that the Nov 9–12 review block sits *before* the test rather than after it. There is no test today.
+> **Schedule change.** This slot originally held the Unit 2 Test. The test has been **moved to Nov 13 (L28)** so that the Nov 9–12 review block sits *before* the test rather than after it. There is no test today.
 
 **⚡ HW Quiz (8 min):** 8 MCQ from the Unit 2 study guide objective list — one per learning objective, hardest items from the mini-project and the FRQ packet.
 

@@ -59,7 +59,7 @@ Worked example of the shape of the answer: if the artifact is a firewall rule se
 
 **Cold five-minute check.** On a slip, from memory, no discussion: define the three or four terms most central to topic 2, name the artifact type you would expect an exam to show you for this topic, and name one thing you would look for in it. Nothing else. This is the artifact for tomorrow's tool day.
 
-**Next:** Thu Apr 29, P118 — **Command-line and tool fluency check.** Hands-on. This is not a review day, it is a *skill check*, and it is graded differently from the rest of the block.
+**Next:** Apr 29, P118 — **Command-line and tool fluency check.** Hands-on. This is not a review day, it is a *skill check*, and it is graded differently from the rest of the block.
 
 ## TURN IN —
 

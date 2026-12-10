@@ -9,7 +9,7 @@
 
 **No laptops for the talk itself.** The writing may already exist; the lesson is about the *delivery*, and delivery is a physical skill that cannot be practised on a screen.
 
-**You present on Friday May 28 for five minutes.** That is eleven days from now, and it is the single most visible moment of the year. Today is where it gets built.
+**You present on May 28 for five minutes.** That is eleven days from now, and it is the single most visible moment of the year. Today is where it gets built.
 
 ---
 
@@ -94,7 +94,7 @@ You present the whole portfolio for five minutes on May 28. Sketch it now, in fo
 
 Collect the one-page outlines with the three anticipated questions written on them.
 
-**Next: Tue May 18, P130 — Ethics and the law: PIPL, and where it differs from the US.** Comparison notes, and the framing matters more than the content. **Wed May 19: Session 8 debrief, OWASP Juice Shop.** **Then May 20–25 is thesis week — no school, nothing scheduled.** Build day 2 is Wednesday May 26.
+**Next: May 18, P130 — Ethics and the law: PIPL, and where it differs from the US.** Comparison notes, and the framing matters more than the content. **May 19: Session 8 debrief, OWASP Juice Shop.** **Then May 20–25 is thesis week — no school, nothing scheduled.** Build day 2 is May 26.
 
 ## TURN IN —
 

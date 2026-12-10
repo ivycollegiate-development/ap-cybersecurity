@@ -67,7 +67,7 @@ Realistic answers, all acceptable if you can defend them: a device with a manage
 
 Gather the slips. **Saturday is Session 5 — password cracking fundamentals.** That session runs as it is scheduled; nothing changes.
 
-**Next:** Mon Apr 26, P115 — **Round-2 results day.** This is the highest-value day in the entire block. You sat the second practice exam on Friday Apr 16 (P110). On Monday we finally open those results, and we ask the question that decides your last three weeks: *did the targeted work actually move the weak items?* Bring your own round-2 self-score.
+**Next:** Apr 26, P115 — **Round-2 results day.** This is the highest-value day in the entire block. You sat the second practice exam on Apr 16 (P110). On Monday we finally open those results, and we ask the question that decides your last three weeks: *did the targeted work actually move the weak items?* Bring your own round-2 self-score.
 
 ## TURN IN —
 

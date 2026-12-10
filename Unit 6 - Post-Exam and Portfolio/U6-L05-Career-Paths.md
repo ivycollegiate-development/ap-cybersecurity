@@ -101,7 +101,7 @@ Points worth your own research and thought, and worth putting in a portfolio:
 
 Collect the memos. Read them again on Friday during portfolio build day 1, because you will know more by then and the memo will want a revision.
 
-**Next: Thu May 13, P127 — Session 7 debrief: the log analysis sprint.** **Saturday May 15 is the CTF session itself**; the writeup is Monday May 19's topic and this is where you prepare the material for it. **Friday May 14 is portfolio build day 1** — the capstone writeup, and the first of the three build days. Build days need working time, so Thursday's debrief is the one to keep tight.
+**Next: May 13, P127 — Session 7 debrief: the log analysis sprint.** **May 15 is the CTF session itself**; the writeup is May 19's topic and this is where you prepare the material for it. **May 14 is portfolio build day 1** — the capstone writeup, and the first of the three build days. Build days need working time, so Thursday's debrief is the one to keep tight.
 
 ## TURN IN —
 

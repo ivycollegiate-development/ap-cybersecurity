@@ -1,6 +1,6 @@
 # AP Cybersecurity — Unit 2 Test: Securing Spaces
 
-**Ivy Collegiate Academy · Friday, November 13, 2026 · 45 minutes · 30 points**
+**Ivy Collegiate Academy · November 13, 2026 · 45 minutes · 30 points**
 
 **Name:** ____________________________  **Class:** __________  **Score:** ______ / 30
 

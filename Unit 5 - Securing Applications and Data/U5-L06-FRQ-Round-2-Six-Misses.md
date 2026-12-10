@@ -68,7 +68,7 @@ The Taiwan-specific part of (d) that the rubric cares about: under PIPL the obli
 
 ## CLOSE (3 min)
 
-**Next:** Wed Apr 28, P117 — Targeted review, **second-weakest topic**. Bring your histogram and your two worst tags; we will re-teach against the misses you personally made, not the ones the class made.
+**Next:** Apr 28, P117 — Targeted review, **second-weakest topic**. Bring your histogram and your two worst tags; we will re-teach against the misses you personally made, not the ones the class made.
 
 ## TURN IN —
 

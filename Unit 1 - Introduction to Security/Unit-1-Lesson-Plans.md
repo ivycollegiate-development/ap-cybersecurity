@@ -36,7 +36,7 @@
 | U1 L17 | Sep 24 | Thu | Tech | 1.5 AI Defense Lab + Scenario 1E |
 | U1 L18 | Sep 28 | Mon | Tech | Unit 1 Review & Test |
 
-*Sep 24 Thu = Mid-Autumn Festival (holiday) — school holds class anyway: U1 L17 lab runs Thu Sep 24. Fri Sep 25 = attestation catch-up + Unit 1 test review. Unit 1 test stays Mon Sep 28.*
+*Sep 24 Thu = Mid-Autumn Festival (holiday) — school holds class anyway: U1 L17 lab runs Sep 24. Sep 25 = attestation catch-up + Unit 1 test review. Unit 1 test stays Sep 28.*
 
 ---
 
@@ -486,7 +486,7 @@
 **Work Time:** Students work on:
 - U1 L16/U1 L17 prep: read the AI defense one-pager + CED excerpt on 1.5
 - Catch up on AI phishing Issues (U1 L14)
-- Study for Unit 1 test (U1 L18 is Monday Sep 28 — 6 days away)
+- Study for Unit 1 test (U1 L18 is Sep 28 — 6 days away)
 - Vocab flashcards: set 3 (LLM, voice cloning, deepfake, adversarial AI, AI augmentation, anomaly detection)
 - Review weakest topic: check your ⚡ quiz scores so far — which concept needs more work?
 
@@ -539,7 +539,7 @@
   - "You'll fork a repo with vulnerable Python/JS code and use an AI tool to find the bugs — just like we demoed."
   - Walk through the `apcyber-u1-vulnerable-code-lab` repo structure
   - Ensure all students can launch Codespaces (verify before Friday to avoid day-of setup issues)
-4. **Unit 1 Wrap-Up:** Quick review of all 5 topics. Answer questions. "U1 L17 lab completes the unit. U1 L18 is the test — Monday Sep 28."
+4. **Unit 1 Wrap-Up:** Quick review of all 5 topics. Answer questions. "U1 L17 lab completes the unit. U1 L18 is the test — Sep 28."
 
 **Homework (due 20:30):** Review all ⚡ quiz results — identify your weakest LO. Write 3 questions you want answered before the test. Prepare for Friday's lab: read the lab worksheet.
 
@@ -547,7 +547,7 @@
 
 ## U1 L17: AI Defense Lab + Scenario 1E (TECH DAY)
 
-*Rescheduled: holiday-class Thu Sep 24; Fri Sep 25 = attestation catch-up + test review.*
+*Rescheduled: holiday-class Sep 24; Sep 25 = attestation catch-up + test review.*
 
 **⚡ HW Quiz:** Quick-check on lab prep + weakest-LO identification.
 

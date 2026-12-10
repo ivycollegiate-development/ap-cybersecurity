@@ -7,7 +7,7 @@
 
 **Materials:** Your exam (bluebook, if still accessible), your three-line card from May 4, your error ledger, your two sweep triages, a clean sheet
 
-**The exam is over. The AP Cybersecurity exam was Wednesday May 5 at 8:00 AM.** From today, this course has no new CED content and no more exam-category assessments. The remaining **thirteen days, May 6 – May 28**, are for the work that actually matters for the next seven years of your life: things you can show someone.
+**The exam is over. The AP Cybersecurity exam was May 5 at 8:00 AM.** From today, this course has no new CED content and no more exam-category assessments. The remaining **thirteen days, May 6 – May 28**, are for the work that actually matters for the next seven years of your life: things you can show someone.
 
 **Today is not a victory lap and it is not a therapy session.** It is a structured debrief, and the structure matters more than the feelings: an unexamined exam teaches you nothing, and a properly examined one produces a written artifact that goes in your portfolio.
 
@@ -96,7 +96,7 @@ The block, so you can see the shape of it:
 
 **Notice the deliberate gap.** May 20–25 is thesis week, and the block picks straight back up on **May 26** with a two-day polish sprint and then presentations. **L11 on May 26 assumes you used that week.** Bring it into the plan, not into the panic.
 
-**Also note:** **Saturday May 8, May 15, and May 22 are the CTF sessions**, already scheduled. Sessions 6, 7, and 8 are network forensics, log analysis, and OWASP Juice Shop. The weekdays after each are where you turn a Saturday into something you can talk about in an interview. That is tomorrow's lesson.
+**Also note:** **May 8, May 15, and May 22 are the CTF sessions**, already scheduled. Sessions 6, 7, and 8 are network forensics, log analysis, and OWASP Juice Shop. The weekdays after each are where you turn a Saturday into something you can talk about in an interview. That is tomorrow's lesson.
 
 ## 🇹🇼 TAIWAN CONTEXT
 
@@ -112,7 +112,7 @@ Push it further, because the answer is the point: **name the detection source, n
 
 Hand in the three-things artifact. It becomes page one of your portfolio — not because it is impressive, but because a document that opens with honest self-assessment and a named change is the document that gets read to the end.
 
-**Next: Fri May 7, P123 — Session 6 debrief: network forensics.** **Saturday May 8 is the CTF session itself** (Session 6, Wireshark pcap challenge) — the pcap work happens tomorrow, and the writeup is Monday. Bring the Saturday session's notes and your own questions.
+**Next: May 7, P123 — Session 6 debrief: network forensics.** **May 8 is the CTF session itself** (Session 6, Wireshark pcap challenge) — the pcap work happens tomorrow, and the writeup is Monday. Bring the Saturday session's notes and your own questions.
 
 ## TURN IN —
 

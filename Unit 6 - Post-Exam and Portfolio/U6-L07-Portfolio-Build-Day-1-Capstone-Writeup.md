@@ -15,10 +15,10 @@
 
 | Day | Date | Build target |
 |-----|------|--------------|
-| **Build 1** | **Fri May 14** | **Capstone writeup — working draft** |
-| Build 2 | Wed May 26 | Polish, README, screenshots — near-final |
-| Peer review | Thu May 27 | Reviewed and revised |
-| **Present** | **Fri May 28** | 5-minute portfolio presentation |
+| **Build 1** | **May 14** | **Capstone writeup — working draft** |
+| Build 2 | May 26 | Polish, README, screenshots — near-final |
+| Peer review | May 27 | Reviewed and revised |
+| **Present** | **May 28** | 5-minute portfolio presentation |
 
 **Note the gap: May 20–25 is thesis week and there is no school.** That is deliberate. It means this Friday and then May 26 are the two working days you have, and the thesis week is yours to use or to waste. **Plan accordingly — if the capstone needs four hours and you only have two, find that out today, not on May 26.**
 
@@ -117,7 +117,7 @@ This is the whole method of technical writing compressed into one move. A reader
 
 Commit the draft, even if it is rough. **A committed rough draft on May 14 is worth more than a perfect draft in your head on May 26.**
 
-**Next: Mon May 17, P129 — Talking about your own work: the 3-minute technical talk.** You will present on May 28, and the gap between a written piece and a spoken one is the whole lesson. **Wed May 18: ethics and law, PIPL versus the US.** **Thu May 19: Session 8 debrief, OWASP Juice Shop.** Then thesis week, then build day 2 on May 26.
+**Next: May 17, P129 — Talking about your own work: the 3-minute technical talk.** You will present on May 28, and the gap between a written piece and a spoken one is the whole lesson. **May 18: ethics and law, PIPL versus the US.** **May 19: Session 8 debrief, OWASP Juice Shop.** Then thesis week, then build day 2 on May 26.
 
 ## TURN IN —
 

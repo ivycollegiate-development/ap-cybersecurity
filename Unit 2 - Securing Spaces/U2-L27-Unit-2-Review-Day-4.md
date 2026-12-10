@@ -28,7 +28,7 @@
 4. **Study guide finalization (6 min):** Hands on your guide. By the end of today it is complete: every CED objective in 2.1 through 2.4, one sentence in your own words, one real example each. If your guide has a section written in the teacher's phrasing, rewrite that section today — you will not have your book Friday.
 
 5. **Test logistics (4 min):**
-   - **Friday, Nov 13 — Unit 2 Test.** Paper. No computers.
+   - **Nov 13 — Unit 2 Test.** Paper. No computers.
    - **20 MCQ plus 1 FRQ, 45 minutes.** Section I is 20 MCQ in 30 minutes (about 1 minute 30 seconds each); Section II is the FRQ in 15 minutes — do not spend two full minutes on every MCQ and arrive with no time to write.
    - **MCQ coverage:** 2.1 attack phases, 2.1 risk assessment, 2.1 risk treatment, 2.2 physical vulnerabilities, 2.3 physical protections, 2.4 detection methods. Study guide sections map onto it directly.
    - **You will be given** one blank scratch sheet and a pencil. No notes, no study guide, no phone, no watch alarms.

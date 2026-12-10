@@ -8,7 +8,7 @@
 **Tech Days:** Mon/Wed/Fri — full internet + GitHub + VPS workspace
 **Paper Days:** Tue/Thu — no computers; substantive unit-specific activities
 
-**Compression note:** Unit 2's test (Nov 13) consumed the week of Nov 9-13, so Unit 3 starts Nov 16. Compressed from the APSI 25-period plan; 0 flex retained, vocabulary drill merged into the FRQ day (U3 L7), current event merged into the synthesis day (U3 L19). **Revision 2026-12-02:** U3 L11 was split across two days (Day 1 Nov 30, Day 2 Dec 2) after the segmentation build ran long; every downstream date moved one teaching day and the standalone Review Day 3 (FRQ practice) was absorbed into Review Day 2 on Dec 9. The unit test stayed on Fri Dec 11 at that point. **Revision 2026-12-07:** Fri Dec 11 became a review day by decision, so a reinstated Review Day 3 (full-length practice test) now holds Dec 11, the unit test moved to Mon Dec 14, and the scanning detection lab moved to Dec 15. 4.1 What Counts as a Computing Device moved off Dec 15 to Jan 4 so the Winter Break audit's 4.1-4.2 pre-read lands before the lesson; the Stuxnet case study stays on Dec 16. Firewall instruction now precedes the firewall lab (Dec 4 → Dec 7). 4 GitHub labs retained.
+**Compression note:** Unit 2's test (Nov 13) consumed the week of Nov 9-13, so Unit 3 starts Nov 16. Compressed from the APSI 25-period plan; 0 flex retained, vocabulary drill merged into the FRQ day (U3 L7), current event merged into the synthesis day (U3 L19). **Revision 2026-12-02:** U3 L11 was split across two days (Day 1 Nov 30, Day 2 Dec 2) after the segmentation build ran long; every downstream date moved one teaching day and the standalone Review Day 3 (FRQ practice) was absorbed into Review Day 2 on Dec 9. The unit test stayed on Dec 11 at that point. **Revision 2026-12-07:** Dec 11 became a review day by decision, so a reinstated Review Day 3 (full-length practice test) now holds Dec 11, the unit test moved to Dec 14, and the scanning detection lab moved to Dec 15. 4.1 What Counts as a Computing Device moved off Dec 15 to Jan 4 so the Winter Break audit's 4.1-4.2 pre-read lands before the lesson; the Stuxnet case study stays on Dec 16. Firewall instruction now precedes the firewall lab (Dec 4 → Dec 7). 4 GitHub labs retained.
 
 **⚡ Graded HW Quiz Convention:** Every class period opens with a 5-10 min graded quiz on the previous night's homework (homework assigned in class, due 11:59 PM the night it is assigned; Friday-assigned homework due Sun 11:59 PM). Paper days = paper quiz; tech days = quick MCQ. Part of Quizzes/Assessments 25%. Test days skip the quiz (test replaces it).
 
@@ -129,7 +129,7 @@
 4. **Discussion (5 min):** "If our school's Wi-Fi is encrypted, can someone in the parking lot still see your traffic?"
 5. **Case study (5 min):** Revisit the Delta flight evil twin incident (Unit 1 U3 L9, Aug 2026). Map it onto today's terms: deauth → rogue AP ("Delta WiFi Fast") → fake captive portal → credential harvest. Which audit check in the lab would catch each step?
 
-**Homework (due Sun 11:59 PM — Monday quiz):** Complete pre-lab predictions. Vocab flashcard set 2 (wireless terms).
+**Homework (due 11:59 PM — quiz next class):** Complete pre-lab predictions. Vocab flashcard set 2 (wireless terms).
 
 ---
 
@@ -144,7 +144,7 @@
 2. **Lab (25 min):** Complete the audit scenarios in the repo: (a) identify which networks are vulnerable and why, (b) detect the evil twin / rogue AP (the same attack pattern as the Delta flight incident from Unit 1 U3 L9), (c) score each finding (likelihood × impact), (d) write remediation for the top 3.
 3. **Peer-share (10 min):** Compare findings with a classmate — what did they catch that you missed? Submit findings via Google Classroom.
 
-**Homework (due Sun 11:59 PM — Monday quiz):** Finish any incomplete lab steps. Read CED excerpt on 3.1 risk assessment (1 page).
+**Homework (due 11:59 PM — quiz next class):** Finish any incomplete lab steps. Read CED excerpt on 3.1 risk assessment (1 page).
 
 ---
 
@@ -231,7 +231,7 @@
 2. **Lab (25 min):** (a) create VLAN 10 (Staff) and VLAN 20 (Students), (b) place web server + email server in a DMZ, (c) verify same-VLAN traffic flows, cross-VLAN blocked, (d) add inter-VLAN routing through the firewall, (e) block guest VLAN from reaching the internal file server. Capture screenshots as evidence.
 3. **Peer-share (10 min):** Compare designs. Submit both files via Google Classroom.
 
-**Homework (due Sun 11:59 PM — Monday quiz):** Finish lab. "What happens to broadcast traffic when you segment? Why protect IoT in their own VLAN?"
+**Homework (due 11:59 PM — quiz next class):** Finish lab. "What happens to broadcast traffic when you segment? Why protect IoT in their own VLAN?"
 
 ---
 
@@ -326,7 +326,7 @@
 4. **Re-rank the risk (10 min):** Re-score the small-business risk register from U3 L3 on the likelihood/impact grid with everything learned since; justify each move.
 5. **Reteach + study plan (10 min):** On-the-spot reteach of the top-3 misses; each student writes the two objectives they will drill before the test.
 
-**Homework (due 11:59 PM):** Study guide section for your weakest 3.1 objective. Unit 3 test is Mon Dec 14.
+**Homework (due 11:59 PM):** Study guide section for your weakest 3.1 objective. Unit 3 test is Dec 14.
 
 ---
 

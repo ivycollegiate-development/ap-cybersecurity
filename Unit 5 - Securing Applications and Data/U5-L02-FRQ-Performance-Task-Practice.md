@@ -78,7 +78,7 @@ Nobody needs to memorise a statute to answer a performance task. What you need i
 
 Tomorrow is the first targeted day — built around weak topic 1, which is on the re-teach board from Monday. Bring the line you wrote about what you lost and why.
 
-**Next:** Thu Apr 22, P113 — Targeted review, weak topic 1, part 1. Bring every Unit note for that topic and your Unit 1–5 study guides. This is a content day, not a writing day.
+**Next:** Apr 22, P113 — Targeted review, weak topic 1, part 1. Bring every Unit note for that topic and your Unit 1–5 study guides. This is a content day, not a writing day.
 
 ## TURN IN —
 

@@ -31,7 +31,7 @@
 
 3. **Report & tuning (7 min):** Write `IDS_REPORT.md` with: rule logic, false positive analysis, tuning notes for each rule.
 
-**Homework (due Sun 11:59 PM — Monday Jan 25 quiz):** Finish lab. Pre-read 4.4 Detecting Attacks.
+**Homework (due Sun 11:59 PM — Jan 25 quiz):** Finish lab. Pre-read 4.4 Detecting Attacks.
 
 **Differentiation / ELL support:** Paper fallback (`paper-fallback.md`) provides rule-writing exercises with XML templates. Students fill in PCRE2 patterns and MITRE IDs without running Wazuh.
 

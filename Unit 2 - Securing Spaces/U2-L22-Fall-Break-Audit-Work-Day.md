@@ -31,13 +31,13 @@
 3. **Study Guide Progress (10 min):** Students continue Unit 2 study guide Section 1 (every objective code + first control for home site). Teacher spot-checks for completeness.
 
 4. **Final Reminders (5 min):**
-   - **Due:** Monday, Nov 9 — brought physically to class. Graded HW quiz at start of day.
+   - **Due:** Nov 9 — brought physically to class. Graded HW quiz at start of day.
    - **Length:** 2–4 pages, hand-written. One page minimum per addendum.
    - **Bring:** Audit checklist + two-sentence answer to each Taiwan addendum.
    - **Grading:** Reasoning, not the building.
-   - Nov 9–12: four review days driven by class audit findings. Test Friday, Nov 13.
+   - Nov 9–12: four review days driven by class audit findings. Test Nov 13.
 
-**Homework (due Mon Nov 9, brought to class — graded HW quiz that day):**
+**Homework (due Nov 9, brought to class — graded HW quiz that day):**
 - Complete the Fall Break physical security audit, 2–4 pages, by hand. Both Taiwan addenda included.
 - Study Guide Section 1 complete.
 - Read first CED excerpt of Unit 3 (Securing Networks) — quiet read only.

@@ -71,7 +71,7 @@ Read your own sheet. Build the triage in three lines:
 
 ## CLOSE (5 min)
 
-**Next:** Mon May 3, P120 — Full topic sweep, part 2, Units 4–5, and the same rules. Then Tue May 4 is the final review and exam logistics, and **Wednesday May 5 at 8:00 AM is the exam.**
+**Next:** May 3, P120 — Full topic sweep, part 2, Units 4–5, and the same rules. Then May 4 is the final review and exam logistics, and **May 5 at 8:00 AM is the exam.**
 
 Hand in the sweep sheet and the triage.
 

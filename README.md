@@ -80,7 +80,7 @@ answer-key GDocs, "Detailed Lesson Plans" review gdocs.
 
 - **CED** (official): `ap-cybersecurity-course-and-exam-description.pdf` (192 pages)
 - **APSI Pacing Guides:** Desktop/APSI/ (authoritative period-by-period structure)
-- **ICA Calendar:** Term 1 Aug 31, Fall Break Oct 30, Term 2 Nov 9, Winter Break Dec 18, Term 3 Jan 4, CNY Feb 3-14, Spring Break Apr 2, Review Apr 12, AP exam Wed May 5, 2027
+- **ICA Calendar:** Term 1 Aug 31, Fall Break Oct 30, Term 2 Nov 9, Winter Break Dec 18, Term 3 Jan 4, CNY Feb 3-14, Spring Break Apr 2, Review Apr 12, AP exam May 5, 2027
 
 ## GitHub
 

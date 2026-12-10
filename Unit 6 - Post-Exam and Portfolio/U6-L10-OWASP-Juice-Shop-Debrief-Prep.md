@@ -9,7 +9,7 @@
 
 **📄 PAPER DAY. Prep day, not the debrief.**
 
-**Saturday May 22 is CTF Session 8 — OWASP Juice Shop.** It runs as scheduled. The debrief *writeup* is part of build day 2 on May 26, and **the template is today.**
+**May 22 is CTF Session 8 — OWASP Juice Shop.** It runs as scheduled. The debrief *writeup* is part of build day 2 on May 26, and **the template is today.**
 
 **You have done Juice Shop once before, in Unit 5** — SQL injection and XSS against a deliberately vulnerable application, the lab from Lesson 5.4 of the unit plan. **You know more now than you did in February.** That is the entire point of running it again as a CTF session, and it is worth understanding why before Saturday.
 
@@ -85,7 +85,7 @@ What does the application do? Enumerate the features, the roles, the inputs, the
 
 Hand in the seven-step web method card and the eight writeup headings.
 
-**Next: May 20–25 is thesis week. There is no school and nothing is scheduled.** The next class is **Wednesday May 26, P132 — portfolio build day 2: polish, README, screenshots, near-final.**
+**Next: May 20–25 is thesis week. There is no school and nothing is scheduled.** The next class is **May 26, P132 — portfolio build day 2: polish, README, screenshots, near-final.**
 
 **Use the week deliberately.** You have the capstone draft from May 14, this template, and one week with no classes in this course. The realistic plan is that you finish the writing during the week and use May 26 for polish — or you write nothing this week and spend May 26 building from near-zero. **Both are legitimate. Only one of them is comfortable, and you know today which one you are choosing.**
 

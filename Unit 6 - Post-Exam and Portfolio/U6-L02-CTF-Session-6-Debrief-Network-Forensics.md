@@ -9,7 +9,7 @@
 
 **Two days ago the AP exam happened. That part of the year is over.** What is not over is the Saturday work, and this is the first of four debriefs in three weeks.
 
-**Saturday May 8 was CTF Session 6 — Wireshark forensics.** Wait: that is *tomorrow*. Say that again, because it changes today entirely.
+**May 8 was CTF Session 6 — Wireshark forensics.** Wait: that is *tomorrow*. Say that again, because it changes today entirely.
 
 **Today is the prep, not the debrief.** The session runs tomorrow. **The artifact — the pcap writeup — is the deliverable, and it is the most directly portable piece of work in your entire portfolio.** A Wireshark analysis is a document an interviewer can read and understand in ninety seconds, and it demonstrates the exact skill the Credential Ladder keeps pointing at: taking raw evidence and producing a defensible narrative.
 
@@ -142,7 +142,7 @@ Answer it structurally, not by guessing at content:
 
 Hand in the nine-phase method card and the nine writeup headings.
 
-**Next: Sat May 8 — CTF Session 6, Wireshark forensics.** The capture is yours tomorrow. **Mon May 10, P124 — portfolio assembly**, and today is the direct lead-in to that, because the PCAP writeup is the first thing going into the portfolio structure.
+**Next: May 8 — CTF Session 6, Wireshark forensics.** The capture is yours tomorrow. **May 10, P124 — portfolio assembly**, and today is the direct lead-in to that, because the PCAP writeup is the first thing going into the portfolio structure.
 
 ## TURN IN —
 

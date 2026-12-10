@@ -18,7 +18,7 @@ By the end of this lesson, students will be able to:
 
 ## Prerequisites
 
-- CTF Session 6 completed (Saturday May 8 or prior)
+- CTF Session 6 completed (May 8 or prior)
 - Wireshark/tshark installed (Codespaces or local)
 - Session 6 PCAP file: `ctf-session6.pcap` (distributed via Classroom)
 

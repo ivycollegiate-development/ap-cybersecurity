@@ -9,7 +9,7 @@
 
 **Graded as: Final Projects.** 🔨 **BUILD DAY 2 OF 3.**
 
-**First day back after thesis week (May 20–25).** That week was deliberate, and it is now over. Two build days remain: today, and tomorrow's peer review and revision. **Friday May 28 you present.**
+**First day back after thesis week (May 20–25).** That week was deliberate, and it is now over. Two build days remain: today, and tomorrow's peer review and revision. **May 28 you present.**
 
 **Today's target, and it is specific: a near-final portfolio.** Tomorrow is for feedback and revision. If today ends with a draft rather than a near-final, tomorrow's peer review has nothing to bite into, and the revision window collapses.
 
@@ -106,7 +106,7 @@ Collect the near-final portfolios. **Tomorrow: peer review and revision.** Bring
 
 **And the honest warning, because two days is short:** a portfolio that is not near-final tonight cannot be made near-final by tomorrow's review, because review produces revisions, not first drafts. **If you are behind, cut scope now — three good pieces beat five unfinished ones** — and I would far rather help you sharpen three than rescue five.
 
-**Next: Thu May 27, P133 — portfolio peer review and revision.** Bring the near-final portfolio, your README, and your three-minute talk. **Then Fri May 28, P134 — presentations and course close.**
+**Next: May 27, P133 — portfolio peer review and revision.** Bring the near-final portfolio, your README, and your three-minute talk. **Then May 28, P134 — presentations and course close.**
 
 ## TURN IN —
 

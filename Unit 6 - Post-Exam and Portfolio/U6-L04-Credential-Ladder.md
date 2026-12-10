@@ -103,7 +103,7 @@ Things worth surfacing, and worth your own research rather than my assertion:
 
 Hand in the decision matrix with sources.
 
-**Next: Wed May 12, P126 — career paths.** The five lanes in detail: what the work is day to day, what a first year looks like, what the honest downside is, and what the path from where you are now actually looks like. Bring your matrix and your through-line sentence.
+**Next: May 12, P126 — career paths.** The five lanes in detail: what the work is day to day, what a first year looks like, what the honest downside is, and what the path from where you are now actually looks like. Bring your matrix and your through-line sentence.
 
 ## TURN IN —
 

@@ -9,9 +9,9 @@
 
 **📄 PAPER DAY. This is a preparation day, and the distinction matters.**
 
-**Saturday May 15 is CTF Session 7 — the log analysis sprint.** The session runs; nothing about it changes. But the writeup — the artifact that goes in your portfolio and that you will talk about on May 28 — is produced **after** the session, and it is produced better if you know now what a strong writeup of a log analysis actually contains.
+**May 15 is CTF Session 7 — the log analysis sprint.** The session runs; nothing about it changes. But the writeup — the artifact that goes in your portfolio and that you will talk about on May 28 — is produced **after** the session, and it is produced better if you know now what a strong writeup of a log analysis actually contains.
 
-**So today is not the debrief. Today is the template.** On Monday May 19 you will write the real one, with real findings from a session that has not happened yet.
+**So today is not the debrief. Today is the template.** On May 19 you will write the real one, with real findings from a session that has not happened yet.
 
 ---
 
@@ -92,7 +92,7 @@ Think it through properly, because this is a real professional skill — knowing
 
 Hand in the six-step method card with the eight writeup headings. **This is the template. On Monday you fill it in.**
 
-**Next: Fri May 14, P128 — portfolio build day 1, the capstone writeup.** The first of three build days and the one with a real deadline attached. Bring the method card and your career memo; both will inform the capstone writeup.
+**Next: May 14, P128 — portfolio build day 1, the capstone writeup.** The first of three build days and the one with a real deadline attached. Bring the method card and your career memo; both will inform the capstone writeup.
 
 ## TURN IN —
 

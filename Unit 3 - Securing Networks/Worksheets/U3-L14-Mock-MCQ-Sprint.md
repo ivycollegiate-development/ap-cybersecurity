@@ -143,9 +143,9 @@ D. All of the above
 
 | Day | Action | Resources |
 |-----|--------|-----------|
-| Fri Dec 4 | | |
-| Mon Dec 7 | | |
-| Tue Dec 8 | | |
+| Dec 4 | | |
+| Dec 7 | | |
+| Dec 8 | | |
 
 ---
 

@@ -1,4 +1,4 @@
-AP Cybersecurity — Unit 1 · Period 4 (Tue, Sep 8)  Name: ______________  Date: ______________
+AP Cybersecurity — Unit 1 · Period 4 (Sep 8)  Name: ______________  Date: ______________
 
 # Phishing Lab Review
 

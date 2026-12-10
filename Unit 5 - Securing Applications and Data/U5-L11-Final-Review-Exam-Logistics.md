@@ -7,7 +7,7 @@
 
 **Materials:** Your two behaviour cards, your worst-cell note from Monday, the final confidence round question set, the logistics sheet
 
-**The last period before the exam. Wednesday, May 5, 8:00 AM.** Nothing new today. Nothing you have not already practised. This day exists for two jobs: making sure you carry the right two or three things into the room, and making sure nothing logistical surprises you at 7:45 AM.
+**The last period before the exam. May 5, 8:00 AM.** Nothing new today. Nothing you have not already practised. This day exists for two jobs: making sure you carry the right two or three things into the room, and making sure nothing logistical surprises you at 7:45 AM.
 
 ---
 
@@ -55,7 +55,7 @@ Every scenario item this course has ever asked fits one of four frames. Knowing 
 
 ## PART 4 — LOGISTICS (10 min)
 
-**Time and place.** AP Cybersecurity exam, **Wednesday May 5, 2027, 8:00 AM.** Arrive by **7:40** — early, not on time, because a room you are not yet in is a problem you do need. If you are running late or something has gone wrong, tell me or tell the front office **the moment you know**, not at 7:55.
+**Time and place.** AP Cybersecurity exam, **May 5, 2027, 8:00 AM.** Arrive by **7:40** — early, not on time, because a room you are not yet in is a problem you do need. If you are running late or something has gone wrong, tell me or tell the front office **the moment you know**, not at 7:55.
 
 **Bring:**
 - ☐ Photo ID, as required for the exam room
@@ -76,17 +76,17 @@ Every scenario item this course has ever asked fits one of four frames. Knowing 
 - ☐ Read the item, then answer. Every time, including the easy ones.
 - ☐ Flag and move if stuck. Never lose a whole item to ninety wasted seconds.
 
-**Housekeeping for the rest of the year — this matters, so listen.** The exam is over on Wednesday, and then this course continues. **The post-exam block is May 6 through May 28 — thirteen school days, and the last block of the year.** From Thursday May 6 the work changes completely: no new CED content, no exam review, no more graded assessments in the exam categories. What replaces it is portfolio and career work — real deliverables you can show an employer or put on a college application, built on the writeups you have already produced in the Saturday CTF sessions. It is assessed as portfolio work and participation, and Thursday May 6 is the exam debrief. **You are not finished on Wednesday. Wednesday is the middle.**
+**Housekeeping for the rest of the year — this matters, so listen.** The exam is over on Wednesday, and then this course continues. **The post-exam block is May 6 through May 28 — thirteen school days, and the last block of the year.** From May 6 the work changes completely: no new CED content, no exam review, no more graded assessments in the exam categories. What replaces it is portfolio and career work — real deliverables you can show an employer or put on a college application, built on the writeups you have already produced in the Saturday CTF sessions. It is assessed as portfolio work and participation, and May 6 is the exam debrief. **You are not finished on Wednesday. Wednesday is the middle.**
 
-**And one more date, so nobody is surprised:** the final portfolio presentations are **Friday May 28.** Plan for it now.
+**And one more date, so nobody is surprised:** the final portfolio presentations are **May 28.** Plan for it now.
 
 ## CLOSE (3 min)
 
 Cards face down on the desk. Books packed. Sit still for a minute before you go.
 
-**Next: Wednesday May 5, 8:00 AM — the AP Cybersecurity exam.** Nothing else happens in this course that week.
+**Next: May 5, 8:00 AM — the AP Cybersecurity exam.** Nothing else happens in this course that week.
 
-**Then: Thursday May 6, P122 — exam debrief.** Bring the exam out of your head and onto paper: three things you would drill differently, in writing. First day of the final block.
+**Then: May 6, P122 — exam debrief.** Bring the exam out of your head and onto paper: three things you would drill differently, in writing. First day of the final block.
 
 ## TURN IN —
 

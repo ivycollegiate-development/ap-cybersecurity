@@ -13,7 +13,7 @@
 **What happened:** On **November 20–21, 2026**, the FBI disclosed a breach of the **National Crime Information Center (NCIC)** — the national law-enforcement database that holds **warrants, fugitives, missing persons, criminal histories, stolen property, and protective orders**. The NCIC is the "lifeline between federal, state, and local law enforcement" used at every traffic stop and street encounter.
 
 **Key timeline (per France 24, Nov 21):**
-- **Thursday Nov 19:** FBI discovers the breach
+- **Nov 19:** FBI discovers the breach
 - **Same day, hours before disclosure:** FBI Director Cash Patel appears on Fox News touting "Operation Winter Shield" (a month-old campaign urging companies to update systems) and crediting the second Trump administration for "making up for lost time" on critical infrastructure protection
 - **Nov 20–21:** Breach becomes public; President Trump briefed, calls it "not good"
 

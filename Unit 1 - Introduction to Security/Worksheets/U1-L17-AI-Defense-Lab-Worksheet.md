@@ -1,4 +1,4 @@
-AP Cybersecurity — Unit 1 · Period 14 (Fri, Sep 25)   Name: ______________   Date: ______________
+AP Cybersecurity — Unit 1 · Period 14 (Sep 25)   Name: ______________   Date: ______________
 
 # AI Defense Lab — Vulnerable Code Review
 

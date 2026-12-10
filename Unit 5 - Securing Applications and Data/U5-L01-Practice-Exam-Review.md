@@ -85,7 +85,7 @@ Brief: pick the most recent TWNCERT or iThome advisory you have saved from this 
 
 Put the remediation card in the front of your folder — it is the first thing you take out tomorrow. Put your practice exam away; you do not need it again.
 
-**Next:** Tue Apr 20, P112 — FRQ / performance task practice, timed. Bring your remediation card and a pencil. Bring nothing else; you will not need notes, because from today onward you are being timed.
+**Next:** Apr 20, P112 — FRQ / performance task practice, timed. Bring your remediation card and a pencil. Bring nothing else; you will not need notes, because from today onward you are being timed.
 
 ## TURN IN —
 

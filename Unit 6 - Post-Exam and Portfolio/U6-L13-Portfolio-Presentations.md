@@ -56,7 +56,7 @@ Today is not an audition. **You are presenting work you did, and the room alread
 
 **You now have something nine months ago you did not have.** A public body of work with history behind it, a written record of how you think, a method you can hand to someone else, and a demonstrated ability to take a piece of technical work and make a stranger understand it. **That last one is the rare one, and it is the one that determines how much of your work ever gets read.**
 
-**And here is the honest part, which belongs at the end of a year like this one.** The strongest thing in this room was never the exam. The strongest thing was Saturday May 1, when you cracked a hash you did not know how to crack, and wrote up the attempt that failed as carefully as the one that worked. **That is the professional habit, and it is worth more than the score.**
+**And here is the honest part, which belongs at the end of a year like this one.** The strongest thing in this room was never the exam. The strongest thing was May 1, when you cracked a hash you did not know how to crack, and wrote up the attempt that failed as carefully as the one that worked. **That is the professional habit, and it is worth more than the score.**
 
 **Three things to carry, and they are not course content:**
 1. **Name the limit of what you know.** Say it before someone else finds it. It is always better coming from you.

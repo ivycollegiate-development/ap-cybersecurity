@@ -63,7 +63,7 @@ Because the topic is chosen from *your* data, the practical version of this ques
 
 ## CLOSE (3 min)
 
-**Next:** Fri Apr 23, P114 — Targeted review, weak topic 1, part 2. This is where we **close the gap list from today**, cold, on paper. Bring the map sheet and the gap list. Bring nothing else — if you need your Unit notes tomorrow, the gap list failed to do its job.
+**Next:** Apr 23, P114 — Targeted review, weak topic 1, part 2. This is where we **close the gap list from today**, cold, on paper. Bring the map sheet and the gap list. Bring nothing else — if you need your Unit notes tomorrow, the gap list failed to do its job.
 
 ## TURN IN —
 

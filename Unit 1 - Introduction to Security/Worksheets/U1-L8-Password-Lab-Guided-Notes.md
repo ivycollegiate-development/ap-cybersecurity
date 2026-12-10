@@ -1,4 +1,4 @@
-AP Cybersecurity — Unit 1 · Period 6 (Fri, Sep 11)  Name: ______________  Date: ______________
+AP Cybersecurity — Unit 1 · Period 6 (Sep 11)  Name: ______________  Date: ______________
 
 # Password Strength Lab — Guided Notes
 

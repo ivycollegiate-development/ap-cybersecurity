@@ -1,6 +1,6 @@
 # Unit 2 — Securing Spaces: Detailed Lesson Plans
 
-**Time Allotment:** 29 periods, Sep 29 - Nov 13 (Unit 2 Test on Fri Nov 13)  
+**Time Allotment:** 29 periods, Sep 29 - Nov 13 (Unit 2 Test on Nov 13)  
 **CED Topics:** 2.1–2.4 (Phases of a Cyberattack, Risk Assessment, Defense in Depth, Physical Security)  
 **Course Skills:** Analyze Risk (Skill 1), Mitigate Risk (Skill 2), Detect Attacks (Skill 3), Collaborate (Skill 4)  
 **Labs:** 3 GitHub labs (risk register, physical audit, badge log analysis) + 1 mini-project + 1 paper break assignment  
@@ -407,7 +407,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 **Assessment:** In-progress audit check-ins (formative). Study Guide Section 1 progress.
 
-**Homework (due Mon Nov 9, brought to class — graded HW quiz):** Complete Fall Break physical security audit (2–4 pages, by hand). Both Taiwan addenda included. Study Guide Section 1 complete. Read first CED excerpt of Unit 3 (Securing Networks) — quiet read only.
+**Homework (due Nov 9, brought to class — graded HW quiz):** Complete Fall Break physical security audit (2–4 pages, by hand). Both Taiwan addenda included. Study Guide Section 1 complete. Read first CED excerpt of Unit 3 (Securing Networks) — quiet read only.
 
 ---
 
@@ -480,7 +480,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 1. **⚡ Graded HW quiz** (5-10 min, paper).
 2. **Targeted weak-area review** driven by the Nov 11 sprint results.
 3. **Open Q&A** — the last chance to ask anything before the test.
-4. **Study guide finalization** and test logistics (Friday Nov 13, 20 MCQ + 1 FRQ, paper-based).
+4. **Study guide finalization** and test logistics (Nov 13, 20 MCQ + 1 FRQ, paper-based).
 
 **Assessment:** Graded HW quiz; study guide complete.
 
