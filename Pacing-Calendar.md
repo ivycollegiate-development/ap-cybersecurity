@@ -287,6 +287,26 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 | — | May 31 - Jun 3 | | No school final exam (AP exam was May 5) |
 | — | Jun 3 | | Summer Break dismiss @1pm |
 
+### Optional enrichment — AP with Legacy+ Service (service-learning project) — NOT ADOPTED
+
+Recorded as an available option, not scheduled. Source: https://apwithservice.org/resources.html
+(formerly AP with WE Service, now run by Education+ / Legacy+ — an independent AP partner, not College Board)
+
+**What it is.** A free service-learning sequence: students design and run a project that applies course content to a community issue, scored against the program's Recognition Rubric. Teaching modules exist for ~10 established AP courses; **there is no AP Cybersecurity module**. The usable pieces here are the course-agnostic ones:
+
+- *AP with Legacy+ Service for ALL* — core module, designed to run standalone in any AP course
+- *Recognition Rubric* — ready-made scoring for the project deliverable
+- *Service Topics* + *Project Examples & Virtual Alternatives* — idea bank, includes remote/blended versions
+- *4-week pacing guide* — fits the P122–P134 post-exam block (May 6–28) almost exactly
+
+**Credential caveat (2026-27 onward).** No service-learning designation on AP score reports and no AP Digital Portfolio score submission. Students who meet the recognition requirements earn an Education+ certificate only. Do not describe this to students as AP recognition.
+
+**Where it would fit.** Post-exam block as an alternative framing for one portfolio piece (U6-L03 / U6-L07), not as a new unit — 13 periods is available and the 4-week guide consumes ~8. Three students is close to the right size for a single project team.
+
+**Candidate projects (cyber-specific).** Phishing / digital-safety workshop for a senior centre; password-manager + 2FA setup clinic for a local NGO; home-router and backup hygiene audit for a small business; secure-erase e-waste drive.
+
+**Open question if adopted:** whether the project displaces the capstone writeup or sits beside it as a fourth artifact. Do not decide this in the calendar — it is a course-design call.
+
 ---
 
 ## Assessment Map (formative & summative)

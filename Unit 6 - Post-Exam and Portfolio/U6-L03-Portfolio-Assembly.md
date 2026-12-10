@@ -113,3 +113,12 @@ Hand in the one-page structure. **Tomorrow: the credential ladder** — what eac
 
 1. **One-page portfolio structure**, with the through-line sentence, three featured pieces with justification, the full archive list with strength ratings, the weakest artifact and its one specific fix, and the hosting decision.
 2. **The inventory table**, complete. Every row filled, including the "what it proves" column and the honest strength rating. This is the raw material for the rest of the block and I will reference it on every subsequent lesson.
+
+## 👤 TEACHER NOTE — OPTIONAL SERVICE-LEARNING ARTIFACT (not adopted)
+
+If a service project is ever added to this block, this is the lesson where it would be introduced, because this is where the featured-pieces decision gets made.
+
+Free option on file: **AP with Legacy+ Service** (Education+ / Legacy+, formerly AP with WE Service). Course-agnostic core module + Recognition Rubric + a 4-week pacing guide that fits P122–P134. No AP Cybersecurity module exists; no AP score-report designation or Digital Portfolio submission as of 2026-27 — Education+ certificate only. A completed project would enter the portfolio as one of the three featured pieces, scored against the program rubric instead of the capstone criteria.
+
+Details and candidate projects: `Pacing-Calendar.md` → Post-AP Activities → "Optional enrichment".
+
