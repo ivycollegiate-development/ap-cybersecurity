@@ -1,7 +1,7 @@
 # U6-L08: The Three-Minute Technical Talk
 
 **AP Cybersecurity — ICA 2026-27**  
-**Date**: May 17, 2027 (Mon) | **Period**: 129 | **Duration**: 50 min  
+**Date**: May 17, 2027 | **Period**: 129 | **Duration**: 50 min  
 **Type**: Communication Skills | **Format**: Workshop + Practice
 
 ---

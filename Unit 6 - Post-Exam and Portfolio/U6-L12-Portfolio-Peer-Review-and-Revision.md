@@ -1,6 +1,5 @@
-# U6 L12: Portfolio Peer Review and Revision (May 27, Thu — P133)
+# U6 L12: Portfolio Peer Review and Revision (P133)
 
-**Date:** Thu May 27, 2027
 **Unit:** 6 — Post-Exam and Portfolio
 **Period:** P133
 **Gradebook category:** Participation

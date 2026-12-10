@@ -1,6 +1,6 @@
 # U3 L19: Synthesis + Current Event — Build Your Own Network Defense Plan
 
-**Date:** Dec 10 (Thu) — PAPER DAY
+**PAPER DAY**
 **Synthesizes:** 3.1–3.5 | **Current Event:** Teacher-selected recent incident (printed)
 
 ---

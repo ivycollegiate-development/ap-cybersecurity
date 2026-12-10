@@ -1,6 +1,6 @@
 # U3 L2: Equifax Breach — Network Attack Path Worksheet
 
-**Date:** Nov 17 (Tue) — PAPER DAY
+**PAPER DAY**
 **Unit 3 Topic:** 3.1 Network Vulnerabilities — Case Study
 
 ---

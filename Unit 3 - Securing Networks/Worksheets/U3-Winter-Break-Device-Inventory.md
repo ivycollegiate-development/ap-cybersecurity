@@ -1,8 +1,8 @@
 # Winter Break Assignment: Unit 4 Device Inventory + Pre-Read
 
-**Assigned:** Dec 15 (Tue) — U3 L20
-**Due:** Jan 4 (Mon) — First class after Winter Break
-**Quiz:** Jan 5 (Tue) — ⚡ Quiz on Winter Break assignment
+**Assigned:** Dec 15 — U3 L20
+**Due:** Jan 4 — First class after Winter Break
+**Quiz:** Jan 5 — ⚡ Quiz on Winter Break assignment
 
 ---
 

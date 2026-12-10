@@ -1,4 +1,4 @@
-# U2 L4: Flex / Catch-Up Day (Oct 5, Mon — TECH DAY)
+# U2 L4: Flex / Catch-Up Day (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 4 MCQ on defense in depth (layers, functions, why one strong control is not enough).
 

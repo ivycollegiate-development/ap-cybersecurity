@@ -1,4 +1,4 @@
-# U2 L11: Video Surveillance and Access Logs (Oct 14, Wed — TECH DAY)
+# U2 L11: Video Surveillance and Access Logs (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ from CED 2.3–2.4: preventive vs. detective controls, and what a badge log records that a camera does not.
 

@@ -1,6 +1,5 @@
-# U6 L11: Portfolio Build Day 2 — Polish, README, Screenshots (May 26, Wed — P132)
+# U6 L11: Portfolio Build Day 2 — Polish, README, Screenshots (P132)
 
-**Date:** Wed May 26, 2027
 **Unit:** 6 — Post-Exam and Portfolio
 **Period:** P132
 **Gradebook category:** Participation

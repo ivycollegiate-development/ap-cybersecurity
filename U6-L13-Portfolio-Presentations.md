@@ -1,7 +1,7 @@
 # U6-L13: Portfolio Presentations — Capstone Showcase
 
 **AP Cybersecurity — ICA 2026-27**  
-**Date**: May 28, 2027 (Fri) | **Period**: 134 | **Duration**: 50 min  
+**Date**: May 28, 2027 | **Period**: 134 | **Duration**: 50 min  
 **Type**: Summative Presentation | **Format**: 3-min Talks + Q&A
 
 ---

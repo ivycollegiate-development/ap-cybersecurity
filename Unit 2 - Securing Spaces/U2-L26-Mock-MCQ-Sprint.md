@@ -1,4 +1,4 @@
-# U2 L26: Mock MCQ Sprint (Nov 11, Wed — PAPER DAY)
+# U2 L26: Mock MCQ Sprint (PAPER DAY)
 
 **⚡ HW Quiz (5 min):** Peer-grading setup — collect the 6-question practice sets students wrote for homework. You will be using them to grade each other in about 25 minutes, so bring them.
 

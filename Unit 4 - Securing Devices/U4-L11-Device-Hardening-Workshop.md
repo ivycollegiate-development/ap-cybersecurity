@@ -1,4 +1,4 @@
-# U4 L11: GITHUB LAB — Device Hardening Workshop (Jan 15, Fri — TECH DAY)
+# U4 L11: GITHUB LAB — Device Hardening Workshop (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on least privilege, attack surface reduction, patch management.
 

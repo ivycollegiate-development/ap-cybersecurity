@@ -1,6 +1,5 @@
-# U5 L06: FRQ Round 2 — The Six Most Common Scoring Misses (Apr 27, Tue — P116)
+# U5 L06: FRQ Round 2 — The Six Most Common Scoring Misses (P116)
 
-**Date:** Tue Apr 27, 2027
 **Unit:** 5 — Securing Applications and Data (AP Exam Review stretch)
 **Period:** P116
 **Gradebook category:** Unit Tests

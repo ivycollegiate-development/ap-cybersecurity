@@ -1,6 +1,5 @@
-# U6 L04: Credential Ladder — What Each Certification Costs and Proves (May 11, Tue — P125)
+# U6 L04: Credential Ladder — What Each Certification Costs and Proves (P125)
 
-**Date:** Tue May 11, 2027
 **Unit:** 6 — Post-Exam and Portfolio
 **Period:** P125
 **Gradebook category:** Participation

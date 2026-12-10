@@ -76,7 +76,7 @@
 
 ---
 
-## U2 L1: Phases of a Cyberattack (Sep 30, Wed — TECH DAY)
+## U2 L1: Phases of a Cyberattack (TECH DAY)
 
 **Period:** 11  |  **LOs:** 1.A
 
@@ -90,7 +90,7 @@
 
 ---
 
-## U2 L2: Risk Assessment (Oct 1, Thu — PAPER DAY)
+## U2 L2: Risk Assessment (PAPER DAY)
 
 **Period:** 12  |  **LOs:** 1.C, 1.D
 
@@ -104,7 +104,7 @@
 
 ---
 
-## U2 L3: Defense in Depth (Oct 2, Fri — TECH DAY)
+## U2 L3: Defense in Depth (TECH DAY)
 
 **Period:** 13  |  **LOs:** 2.B
 
@@ -118,7 +118,7 @@
 
 ---
 
-## U2 L4: Flex / Catch-Up Day (Oct 5, Mon — TECH DAY)
+## U2 L4: Flex / Catch-Up Day (TECH DAY)
 
 **Period:** 14  |  **LOs:** Review
 
@@ -129,7 +129,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L5: Risk Management Options (Oct 6, Tue — PAPER DAY)
+## U2 L5: Risk Management Options (PAPER DAY)
 
 **Period:** 15  |  **LOs:** 1.C, 2.C
 
@@ -143,7 +143,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L6: Risk Register Lab (Oct 7, Wed — TECH DAY)
+## U2 L6: Risk Register Lab (TECH DAY)
 
 **Period:** 16  |  **LOs:** 1.D, 2.C, 4.A
 
@@ -158,7 +158,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L7: Physical Vulnerabilities and Attacks (Oct 8, Thu — PAPER DAY)
+## U2 L7: Physical Vulnerabilities and Attacks (PAPER DAY)
 
 **Period:** 17  |  **LOs:** 1.A, 1.B
 
@@ -172,7 +172,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L8: Physical Attack Case Studies (Oct 9, Fri — TECH DAY)
+## U2 L8: Physical Attack Case Studies (TECH DAY)
 
 **Period:** 18  |  **LOs:** 1.A, 1.B
 
@@ -186,7 +186,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L9: Protecting Physical Spaces (Oct 12, Mon — TECH DAY)
+## U2 L9: Protecting Physical Spaces (TECH DAY)
 
 **Period:** 19  |  **LOs:** 2.A, 2.B
 
@@ -200,7 +200,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L10: Physical Security Audit Lab (Oct 13, Tue — PAPER DAY)
+## U2 L10: Physical Security Audit Lab (PAPER DAY)
 
 **Period:** 20  |  **LOs:** 2.A, 2.D, 4.B
 
@@ -216,7 +216,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L11: Video Surveillance & Access Logs (Oct 14, Wed — TECH DAY)
+## U2 L11: Video Surveillance & Access Logs (TECH DAY)
 
 **Period:** 21  |  **LOs:** 2.A, 2.B
 
@@ -230,7 +230,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L12: Detecting Physical Attacks — Insider Threat Case Study (Oct 15, Thu — PAPER DAY)
+## U2 L12: Detecting Physical Attacks — Insider Threat Case Study (PAPER DAY)
 
 **Period:** 22  |  **LOs:** 3.A, 3.B
 
@@ -250,7 +250,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L13: Badge Log Analysis Lab (Oct 16, Fri — TECH DAY)
+## U2 L13: Badge Log Analysis Lab (TECH DAY)
 
 **Period:** 23  |  **LOs:** 3.C, 3.D, 4.D
 
@@ -265,7 +265,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L14: Video & Log Correlation (Oct 19, Mon — TECH DAY)
+## U2 L14: Video & Log Correlation (TECH DAY)
 
 **Period:** 24  |  **LOs:** 3.D
 
@@ -279,7 +279,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L15: Mini-Project — Design (Oct 20, Tue — TECH DAY)
+## U2 L15: Mini-Project — Design (TECH DAY)
 
 **Period:** 25  |  **LOs:** 2.B, 4.A, 4.B, 4.D
 
@@ -297,7 +297,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L16: Mini-Project — Peer Review (Oct 21, Wed — TECH DAY)
+## U2 L16: Mini-Project — Peer Review (TECH DAY)
 
 **Period:** 26  |  **LOs:** 2.B, 4.A, 4.B, 4.D
 
@@ -311,7 +311,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L17: Mini-Project — Presentations (Oct 22, Thu — TECH DAY)
+## U2 L17: Mini-Project — Presentations (TECH DAY)
 
 **Period:** 27  |  **LOs:** 2.B, 4.A, 4.B, 4.D
 
@@ -325,7 +325,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L18: Unit 2 Review (Oct 23, Fri — TECH DAY)
+## U2 L18: Unit 2 Review (TECH DAY)
 
 **Period:** 28  |  **LOs:** All Unit 2
 
@@ -336,7 +336,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L19: Flex / Catch-Up + Review Day (Oct 26, Mon — TECH DAY)
+## U2 L19: Flex / Catch-Up + Review Day (TECH DAY)
 
 **Period:** 20  |  **LOs:** All Unit 2 (consolidation)
 
@@ -350,7 +350,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L20: Mock MCQ Sprint: Unit 2 (Oct 27, Tue — PAPER DAY)
+## U2 L20: Mock MCQ Sprint: Unit 2 (PAPER DAY)
 
 **Period:** 21  |  **LOs:** 2.1-2.4
 
@@ -364,7 +364,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L21: Home Physical Security Synthesis + Audit Launch (Oct 28, Wed — PAPER DAY)
+## U2 L21: Home Physical Security Synthesis + Audit Launch (PAPER DAY)
 
 **Period:** 22  |  **LOs:** 2.1.A–F, 2.2.A–C, 2.3.A–C, 2.4.A–C (all Unit 2)
 
@@ -393,7 +393,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L22: Fall Break Audit Work Day (Oct 29, Thu — PAPER DAY)
+## U2 L22: Fall Break Audit Work Day (PAPER DAY)
 
 **Period:** 23  |  **LOs:** 2.2.A, 2.2.C, 2.3.A, 2.3.C, 2.4.A (applied)
 
@@ -411,7 +411,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L23: Flex / Catch-Up Day (Oct 30, Fri — HALF DAY, DISMISS 12:30)
+## U2 L23: Flex / Catch-Up Day (HALF DAY, DISMISS 12:30)
 
 **Period:** 24  |  **LOs:** None — buffer
 
@@ -431,7 +431,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L24: Unit 2 Review Day 1 (Nov 9, Mon — PAPER DAY)
+## U2 L24: Unit 2 Review Day 1 (PAPER DAY)
 
 **Period:** 25  |  **LOs:** 2.1, 2.2
 
@@ -445,7 +445,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L25: Unit 2 Review Day 2 (Nov 10, Tue — PAPER DAY)
+## U2 L25: Unit 2 Review Day 2 (PAPER DAY)
 
 **Period:** 26  |  **LOs:** all Unit 2, weighted to quiz misses
 
@@ -458,7 +458,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L26: Mock MCQ Sprint: Unit 2 (Nov 11, Wed — PAPER DAY)
+## U2 L26: Mock MCQ Sprint: Unit 2 (PAPER DAY)
 
 **Period:** 27  |  **LOs:** 2.1-2.4
 
@@ -472,7 +472,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L27: Unit 2 Review Day 4 (Nov 12, Thu — PAPER DAY)
+## U2 L27: Unit 2 Review Day 4 (PAPER DAY)
 
 **Period:** 28  |  **LOs:** all Unit 2
 
@@ -486,7 +486,7 @@ Work time to catch up on any unfinished lab work, vocabulary, or pre-reading. Te
 
 ---
 
-## U2 L28: Unit 2 Test (Nov 13, Fri — TEST DAY)
+## U2 L28: Unit 2 Test (TEST DAY)
 
 **Period:** 29  |  **LOs:** 2.1-2.4
 

@@ -1,7 +1,7 @@
 # U6-L07: Portfolio Build Day 1 — Capstone Writeup
 
 **AP Cybersecurity — ICA 2026-27**  
-**Date**: May 14, 2027 (Fri) | **Period**: 128 | **Duration**: 50 min  
+**Date**: May 14, 2027 | **Period**: 128 | **Duration**: 50 min  
 **Type**: Portfolio Build | **Format**: Supported Work Session
 
 ---

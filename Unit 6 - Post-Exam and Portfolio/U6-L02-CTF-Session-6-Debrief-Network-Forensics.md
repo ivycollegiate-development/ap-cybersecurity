@@ -1,6 +1,5 @@
-# U6 L02: CTF Session 6 Debrief — Network Forensics from the PCAP (May 7, Fri — P123)
+# U6 L02: CTF Session 6 Debrief — Network Forensics from the PCAP (P123)
 
-**Date:** Fri May 7, 2027
 **Unit:** 6 — Post-Exam and Portfolio
 **Period:** P123
 **Gradebook category:** Participation

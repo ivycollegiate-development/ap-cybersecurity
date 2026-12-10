@@ -1,4 +1,4 @@
-# U2 L9: Protecting Physical Spaces (Oct 12, Mon — TECH DAY)
+# U2 L9: Protecting Physical Spaces (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 4 MCQ on the case studies — identify the vulnerability and the control that would have stopped each.
 

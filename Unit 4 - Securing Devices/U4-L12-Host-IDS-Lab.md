@@ -1,4 +1,4 @@
-# U4 L12: GITHUB LAB — Host IDS (Wazuh Rule Writing) (Jan 22, Fri — TECH DAY)
+# U4 L12: GITHUB LAB — Host IDS (Wazuh Rule Writing) (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on HIDS vs NIDS, log sources, false positive reduction.
 

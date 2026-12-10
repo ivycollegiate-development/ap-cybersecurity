@@ -1,6 +1,5 @@
-# U5 L08: Command-Line and Tool Fluency Check (Apr 29, Thu — P118)
+# U5 L08: Command-Line and Tool Fluency Check (P118)
 
-**Date:** Thu Apr 29, 2027
 **Unit:** 5 — Securing Applications and Data (AP Exam Review stretch)
 **Period:** P118
 **Gradebook category:** Unit Tests

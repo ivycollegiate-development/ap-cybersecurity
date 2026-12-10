@@ -1,4 +1,4 @@
-# U2 L28: Unit 2 Test (Nov 13, Fri — TEST DAY)
+# U2 L28: Unit 2 Test (TEST DAY)
 
 **No HW quiz today.** The test is the whole period.
 

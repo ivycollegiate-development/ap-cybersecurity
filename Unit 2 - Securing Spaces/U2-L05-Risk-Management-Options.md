@@ -1,4 +1,4 @@
-# U2 L5: Risk Management Options (Oct 6, Tue — PAPER DAY)
+# U2 L5: Risk Management Options (PAPER DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on defense in depth functions, plus 1 on residual risk from your own matrix.
 

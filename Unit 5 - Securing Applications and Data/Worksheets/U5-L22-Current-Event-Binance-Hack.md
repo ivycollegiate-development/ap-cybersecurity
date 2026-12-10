@@ -1,7 +1,7 @@
-# Current Event Analysis — Option B: Binance Hack (Oct 2026)
+# Current Event Analysis — Option B: Binance Hack (26)
 ## $6.3B Exploit — DevOps Compromise, DeFi Laundering, and the Freezable/Unfreezable Dilemma
 
-**Unit:** 5 | **Date:** Mar 16 (Tue) | **Period:** P22
+**Unit:** 5 | **Date:** Mar 16 | **Period:** P22
 **Time:** 45 minutes (full paper day)
 **CED Topics:** 5.1, 5.2, 5.5, 5.6 + 1.4, 1.5, 3.1, 4.1
 

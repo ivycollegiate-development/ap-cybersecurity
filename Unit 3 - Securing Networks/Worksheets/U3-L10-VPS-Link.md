@@ -27,7 +27,7 @@
 
 ## Deadline
 
-**Mon Nov 30, 2026 — 23:59 Taipei Time**
+**Nov 30, 2026 — 23:59 Taipei Time**
 
 ---
 
@@ -45,14 +45,14 @@
 
 ---
 
-## Thanksgiving Day Note (U3 L9 — Thu Nov 26)
+## Thanksgiving Day Note (U3 L9)
 
-**U3 L9 Thanksgiving Reflection** is scheduled for **Thu Nov 26 (Thanksgiving, US federal holiday)**.
+**U3 L9 Thanksgiving Reflection** is scheduled for **Nov 26 (Thanksgiving, US federal holiday)**.
 
 **Status:** **NO CONTENT — NO INSTRUCTION DAY**
 - Evening = ICA Thanksgiving Formal Dinner (all students attend)
 - No class meeting, no quiz, no deliverable
 - Optional asynchronous reflection worksheet available (not graded, not collected): **Google Drive `U3-L09-Thanksgiving-Reflection.md` (doc ID: `1xYz9vQK7mN3pR2wL8kJ4hG6fD1sA5bC9eT7uI0oP3q`)**
-- Students complete Friday's L10 lab prep on their own if they wish
+- Students complete the L10 lab prep on their own if they wish
 
 **Teacher action:** Do not hold class. Evening dinner only.

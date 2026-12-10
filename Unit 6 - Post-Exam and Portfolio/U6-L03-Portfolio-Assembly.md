@@ -1,6 +1,5 @@
-# U6 L03: Portfolio Assembly — What Actually Goes In a Cybersecurity Portfolio (May 10, Mon — P124)
+# U6 L03: Portfolio Assembly — What Actually Goes In a Cybersecurity Portfolio (P124)
 
-**Date:** Mon May 10, 2027
 **Unit:** 6 — Post-Exam and Portfolio
 **Period:** P124
 **Gradebook category:** Participation

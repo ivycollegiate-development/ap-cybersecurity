@@ -1,4 +1,4 @@
-# 4.1 Device Vulnerabilities — What Counts as a Computing Device (Jan 4, Mon — return day, TECH DAY)
+# 4.1 Device Vulnerabilities — What Counts as a Computing Device (return day, TECH DAY)
 
 **First day back.** Sixteen days off — the longest gap of the year. Expect a warm-up period; use it deliberately rather than pretending the break did not happen. This is also **the 4.1 lesson**, not a flex day: the Winter Break audit was built as its pre-read (CED 4.1–4.2, Part 3), so today consolidates homework the room has already done.
 
@@ -21,7 +21,7 @@
 
 3. **4.1 Direct instruction — what counts as a computing device (18 min):** Pick up straight from Dec 16. Stuxnet already gave them one answer — a centrifuge controller is a computing device — so start by asking for the general test, then give it: anything with a processor executing code it was not physically built only to do, which brings in phones, routers, smart TVs, cars, medical implants, and the building's own card readers. Guided notes cover the device attack surface (what is exposed, what an attacker can reach without credentials, what is physically reachable) and name the vulnerability classes the audit already made them write down. **Every concept here is one they met in their own audit — point back at it explicitly rather than teaching it cold.**
 
-4. **Close the loop on Stuxnet (5 min):** One prompt, answered cold from memory, no notes: *what made Stuxnet different from every piece of malware before it?* Then map the answer onto today's taxonomy — which device, which surface, which vulnerability class, which control would have caught it. The misses tell you what Wednesday's vocabulary drill has to re-cover; note them on the tracker rather than re-teaching the room.
+4. **Close the loop on Stuxnet (5 min):** One prompt, answered cold from memory, no notes: *what made Stuxnet different from every piece of malware before it?* Then map the answer onto today's taxonomy — which device, which surface, which vulnerability class, which control would have caught it. The misses tell you what the vocabulary drill has to re-cover; note them on the tracker rather than re-teaching the room.
 
 5. **Close-out (4 min):** Anything still open goes on the tracker and gets first claim tomorrow. Remind the room that the **Unit 4 test is Friday, Jan 29** — so 4.2 authentication, 4.3 hardening, and 4.4 detection all have to be picked up in the two weeks after midterms, not the week before.
 

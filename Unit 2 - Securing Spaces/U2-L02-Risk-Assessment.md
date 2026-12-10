@@ -1,4 +1,4 @@
-# U2 L2: Risk Assessment (Oct 1, Thu — PAPER DAY)
+# U2 L2: Risk Assessment (PAPER DAY)
 
 **⚡ HW Quiz (10 min):** Written quiz on the Unit 2 vocabulary worksheet (phases, vocabulary, CIA triad).
 

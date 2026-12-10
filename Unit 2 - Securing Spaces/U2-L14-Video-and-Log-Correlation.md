@@ -1,4 +1,4 @@
-# U2 L14: Video and Log Correlation (Oct 19, Mon — TECH DAY)
+# U2 L14: Video and Log Correlation (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on access log monitoring and alerting thresholds from the lab.
 

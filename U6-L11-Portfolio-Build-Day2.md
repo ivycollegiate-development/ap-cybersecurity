@@ -1,7 +1,7 @@
 # U6-L11: Portfolio Build Day 2 — Polish, README, Final Artifacts
 
 **AP Cybersecurity — ICA 2026-27**  
-**Date**: May 26, 2027 (Wed) | **Period**: 132 | **Duration**: 50 min  
+**Date**: May 26, 2027 | **Period**: 132 | **Duration**: 50 min  
 **Type**: Portfolio Build | **Format**: Supported Work Session + Peer Review Prep
 
 ---

@@ -1,12 +1,12 @@
 # U3 L4: Pre-Lab — Wireless Security Audit Prep Worksheet
 
-**Date:** Nov 19 (Thu) — PAPER DAY
-**Prepares for:** U3 L5 GitHub Lab: Wireless Security Audit (Nov 20, Fri)
+**PAPER DAY**
+**Prepares for:** U3 L5 GitHub Lab: Wireless Security Audit (Nov 20)
 
 ---
 
 ## Instructions
-Read Friday's lab handout: **Wireless Security Audit Lab** (repo: `ivycollegiate-development/apcyber-u3-wireless-security-audit-lab`). Complete this worksheet before Friday's lab. Submit at end of class.
+Read the lab handout: **Wireless Security Audit Lab** (repo: `ivycollegiate-development/apcyber-u3-wireless-security-audit-lab`). Complete this worksheet before the lab. Submit at end of class.
 
 ---
 
@@ -41,7 +41,7 @@ Read Friday's lab handout: **Wireless Security Audit Lab** (repo: `ivycollegiate
 
 ## Section 3: Vocabulary Drill — Notecard Speed Round (10 min)
 
-**Define each term in your own words. You'll use these in Friday's lab.**
+**Define each term in your own words. You'll use these in the lab.**
 
 | Term | Definition | Why It Matters for the Lab |
 |------|------------|----------------------------|
@@ -68,9 +68,9 @@ Read Friday's lab handout: **Wireless Security Audit Lab** (repo: `ivycollegiate
 
 ## Section 5: Delta Flight Evil Twin Case Study Mapping (5 min)
 
-**Recall the Delta flight evil twin incident (Unit 1 U3 L9, Aug 2026). Map each step to Friday's audit checks.**
+**Recall the Delta flight evil twin incident (Unit 1 U3 L9, Aug 2026). Map each step to the audit checks.**
 
-| Attack Step | What Happened | Which Audit Check in Friday's Lab Would Catch This? |
+| Attack Step | What Happened | Which Audit Check in the Lab Would Catch This? |
 |-------------|---------------|-----------------------------------------------------|
 | 1. Deauth | | |
 | 2. Rogue AP ("Delta WiFi Fast") | | |
@@ -79,7 +79,7 @@ Read Friday's lab handout: **Wireless Security Audit Lab** (repo: `ivycollegiate
 
 ---
 
-## Homework (Due Sun 11:59 PM — Monday Quiz)
+## Homework (Due 11:59 PM — Quiz next class)
 
 1. Complete any unfinished predictions above.
 2. **Vocab Flashcard Set 2** — create physical or digital flashcards for all 10 terms in Section 3.

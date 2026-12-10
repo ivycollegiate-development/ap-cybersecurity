@@ -1,4 +1,4 @@
-# U2 L1: Phases of a Cyberattack (Sep 30, Wed — TECH DAY)
+# U2 L1: Phases of a Cyberattack (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on Unit 1 wrap-up (CIA triad, risk concepts, lessons from U1 labs).
 

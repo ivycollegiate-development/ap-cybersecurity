@@ -58,8 +58,8 @@ No new content today. No class session. This worksheet is provided **only as an 
 
 **None — enjoy the evening.**
 
-**Reminder:** Friday (Nov 27) is **U3 L10 GitHub Lab: Network Segmentation Sim**. Bring your charged Chromebook. Pre-read VLAN basics if you haven't already.
+**Reminder:** Nov 27 is **U3 L10 GitHub Lab: Network Segmentation Sim**. Bring your charged Chromebook. Pre-read VLAN basics if you haven't already.
 
-**Weekend HW (Due Sun 11:59 PM — Monday Quiz):**
+**Weekend HW (Due 11:59 PM — Quiz next class):**
 - Finish any incomplete lab steps from U3 L5 (Wireless Audit) if needed
-- Vocab Flashcard Set 3 (wireless terms) — review for Monday's quiz
+- Vocab Flashcard Set 3 (wireless terms) — review for the quiz

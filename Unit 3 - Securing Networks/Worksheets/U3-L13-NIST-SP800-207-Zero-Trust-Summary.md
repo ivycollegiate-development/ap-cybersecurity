@@ -1,6 +1,6 @@
 # NIST SP 800-207: Zero Trust Architecture — Summary Handout
 
-**Date:** Dec 3 (Thu) — PAPER DAY  
+**PAPER DAY**
 **Unit 3 Topic:** 3.3 Network Segmentation — Zero Trust Architecture
 
 ---

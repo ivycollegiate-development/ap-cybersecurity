@@ -1,7 +1,7 @@
 # U6-L06: Log Analysis Debrief Prep
 
 **AP Cybersecurity — ICA 2026-27**  
-**Date**: May 13, 2027 (Thu) | **Period**: 127 | **Duration**: 50 min  
+**Date**: May 13, 2027 | **Period**: 127 | **Duration**: 50 min  
 **Type**: Skill Reinforcement | **Format**: Lab + Portfolio Artifact Creation
 
 ---

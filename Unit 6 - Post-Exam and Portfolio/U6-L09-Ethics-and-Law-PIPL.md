@@ -1,6 +1,5 @@
-# U6 L09: Ethics and the Law — PIPL, and Where It Differs (May 18, Tue — P130)
+# U6 L09: Ethics and the Law — PIPL, and Where It Differs (P130)
 
-**Date:** Tue May 18, 2027
 **Unit:** 6 — Post-Exam and Portfolio
 **Period:** P130
 **Gradebook category:** Participation

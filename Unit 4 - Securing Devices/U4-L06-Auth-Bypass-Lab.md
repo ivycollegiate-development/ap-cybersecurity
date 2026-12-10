@@ -1,4 +1,4 @@
-# U4 L6: GITHUB LAB — Authentication Bypass Lab (Jan 8, Fri — TECH DAY)
+# U4 L6: GITHUB LAB — Authentication Bypass Lab (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on authentication factors, password storage, MFA bypass.
 

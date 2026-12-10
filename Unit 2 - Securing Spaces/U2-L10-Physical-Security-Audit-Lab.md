@@ -1,4 +1,4 @@
-# U2 L10: Physical Security Audit Lab (Oct 13, Tue — PAPER DAY)
+# U2 L10: Physical Security Audit Lab (PAPER DAY)
 
 **⚡ HW Quiz (5 min):** 4 MCQ on 2.3 protecting physical spaces (lock types and where each fails, badge reader vs. keypad, what CCTV can and cannot tell you).
 

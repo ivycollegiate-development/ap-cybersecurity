@@ -1,6 +1,5 @@
 # U2 L11 — Homework Quiz: Video Surveillance & Access Logs
 
-**Date:** Oct 14, 2026 (Wed)  
 **Time:** 5 min  
 **Format:** 3 MCQ — paper (paper day quiz convention)
 

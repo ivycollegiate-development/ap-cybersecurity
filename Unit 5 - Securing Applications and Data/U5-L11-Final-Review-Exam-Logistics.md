@@ -1,6 +1,5 @@
-# U5 L11: Final Review and Exam Logistics (May 4, Tue — P121)
+# U5 L11: Final Review and Exam Logistics (P121)
 
-**Date:** Tue May 4, 2027
 **Unit:** 5 — Securing Applications and Data (AP Exam Review stretch)
 **Period:** P121
 **Gradebook category:** Unit Tests

@@ -1,6 +1,6 @@
 # Firewall Rule Examples — Handout
 
-**Date:** Dec 4 (Fri) — TECH DAY  
+**TECH DAY**
 **Unit 3 Topic:** 3.4 Firewalls — Types, Rule Sets, Configurations
 
 ---

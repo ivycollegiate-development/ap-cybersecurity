@@ -1,4 +1,4 @@
-# U2 L7: Physical Vulnerabilities and Attacks (Oct 8, Thu — PAPER DAY)
+# U2 L7: Physical Vulnerabilities and Attacks (PAPER DAY)
 
 **⚡ HW Quiz (5 min):** 4 MCQ on the risk register columns and residual risk.
 

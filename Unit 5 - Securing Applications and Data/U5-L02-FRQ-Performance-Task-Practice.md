@@ -1,6 +1,5 @@
-# U5 L02: FRQ / Performance Task Practice, Timed (Apr 20, Tue — P112)
+# U5 L02: FRQ / Performance Task Practice, Timed (P112)
 
-**Date:** Tue Apr 20, 2027
 **Unit:** 5 — Securing Applications and Data (AP Exam Review stretch)
 **Period:** P112
 **Gradebook category:** Unit Tests

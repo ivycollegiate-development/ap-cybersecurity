@@ -1,6 +1,5 @@
-# U5 L04: Targeted Review — Weak Topic 1, Part 2 (Apr 23, Fri — P114)
+# U5 L04: Targeted Review — Weak Topic 1, Part 2 (P114)
 
-**Date:** Fri Apr 23, 2027
 **Unit:** 5 — Securing Applications and Data (AP Exam Review stretch)
 **Period:** P114
 **Gradebook category:** Unit Tests

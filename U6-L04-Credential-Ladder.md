@@ -1,7 +1,7 @@
 # U6-L04: Credential Ladder — Certs, Degrees, and What Employers Really Ask
 
 **AP Cybersecurity — ICA 2026-27**  
-**Date**: May 11, 2027 (Tue) | **Period**: 125 | **Duration**: 50 min  
+**Date**: May 11, 2027 | **Period**: 125 | **Duration**: 50 min  
 **Type**: Career Research | **Format**: Jigsaw + Personal Plan
 
 ---

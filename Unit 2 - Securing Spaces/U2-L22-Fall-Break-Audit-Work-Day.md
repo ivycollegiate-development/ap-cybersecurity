@@ -1,4 +1,4 @@
-# U2 L22: Fall Break Audit Work Day (Oct 29 — PAPER DAY)
+# U2 L22: Fall Break Audit Work Day (PAPER DAY)
 
 **⚡ HW Quiz (5 min):** 5 MCQ on the Unit 2 synthesis program (Oct 28) — which control layer closes a given physical gap, and the difference between a detective and a corrective control.
 

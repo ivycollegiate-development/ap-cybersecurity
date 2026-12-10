@@ -1,4 +1,4 @@
-# U2 L13: Badge Log Analysis Lab (Oct 16, Fri — TECH DAY)
+# U2 L13: Badge Log Analysis Lab (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 4 MCQ on alerting thresholds and what each log source does and does not prove.
 

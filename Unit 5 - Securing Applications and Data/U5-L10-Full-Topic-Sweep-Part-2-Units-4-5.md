@@ -1,6 +1,5 @@
-# U5 L10: Full Topic Sweep, Part 2 — Units 4–5 (May 3, Mon — P120)
+# U5 L10: Full Topic Sweep, Part 2 — Units 4–5 (P120)
 
-**Date:** Mon May 3, 2027
 **Unit:** 5 — Securing Applications and Data (AP Exam Review stretch)
 **Period:** P120
 **Gradebook category:** Unit Tests

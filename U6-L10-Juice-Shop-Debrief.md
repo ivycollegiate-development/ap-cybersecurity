@@ -1,7 +1,7 @@
 # U6-L10: OWASP Juice Shop Debrief Prep
 
 **AP Cybersecurity — ICA 2026-27**  
-**Date**: May 19, 2027 (Wed) | **Period**: 131 | **Duration**: 50 min  
+**Date**: May 19, 2027 | **Period**: 131 | **Duration**: 50 min  
 **Type**: Skill Reinforcement | **Format**: Lab Walkthrough + Portfolio Artifact
 
 ---

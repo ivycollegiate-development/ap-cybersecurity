@@ -1,6 +1,5 @@
-# U6 L13: Portfolio Presentations (May 28, Fri — P134)
+# U6 L13: Portfolio Presentations (P134)
 
-**Date:** Fri May 28, 2027
 **Unit:** 6 — Post-Exam and Portfolio
 **Period:** P134
 **Gradebook category:** Participation

@@ -1,4 +1,4 @@
-# U2 L20: Mock MCQ Sprint — Unit 2 (Oct 27, Tue — PAPER DAY)
+# U2 L20: Mock MCQ Sprint — Unit 2 (PAPER DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on your own study guide — the objectives you flagged as unowned on Monday.
 

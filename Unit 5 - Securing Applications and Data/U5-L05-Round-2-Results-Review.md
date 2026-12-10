@@ -1,6 +1,5 @@
-# U5 L05: Round-2 Results — Did the Targeted Work Move the Items? (Apr 26, Mon — P115)
+# U5 L05: Round-2 Results — Did the Targeted Work Move the Items? (P115)
 
-**Date:** Mon Apr 26, 2027
 **Unit:** 5 — Securing Applications and Data (AP Exam Review stretch)
 **Period:** P115
 **Gradebook category:** Unit Tests

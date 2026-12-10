@@ -1,4 +1,4 @@
-# U2 L3: Defense in Depth (Oct 2, Fri — TECH DAY)
+# U2 L3: Defense in Depth (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on risk assessment (likelihood vs impact, inherent vs residual, qualitative vs quantitative).
 

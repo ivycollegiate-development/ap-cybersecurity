@@ -1,6 +1,6 @@
 # U3 L13: Zero Trust Architecture — Scorecard Worksheet
 
-**Date:** Dec 3 (Thu) — PAPER DAY
+**PAPER DAY**
 **Topic:** 3.3 Network Segmentation — Zero Trust Architecture
 
 ---

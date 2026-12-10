@@ -40,9 +40,9 @@
 
 ---
 
-## U1 L1: Course Intro + GitHub Setup (Sep 2, Wed — TECH DAY)
+## U1 L1: Course Intro + GitHub Setup (TECH DAY)
 
-**Orientation note:** Aug 31 (Mon) has no class meeting — school-wide language + math assessment and general orientation; no individual course meets (not even AP). Sep 1 (Tue) is the first class meeting — a paper day, teacher-led orientation/syllabus only, students have no tech. U1 L1 (Sep 2) is the first content period: syllabus/course intro + first GitHub setup.
+**Orientation note:** Aug 31 has no class meeting — school-wide language + math assessment and general orientation; no individual course meets (not even AP). Sep 1 is the first class meeting — a paper day, teacher-led orientation/syllabus only, students have no tech. U1 L1 (Sep 2) is the first content period: syllabus/course intro + first GitHub setup.
 
 **⚡ HW Quiz:** Pre-assessment quiz — establishes baseline; not graded for content (participation only).
 
@@ -72,7 +72,7 @@
 
 ---
 
-## U1 L2: Study-Hall/Prep 1 (Sep 3, Thu — PAPER DAY)
+## U1 L2: Study-Hall/Prep 1 (PAPER DAY)
 
 **⚡ HW Quiz:** Quick quiz on U1 L1 homework: GitHub concepts + cybersecurity definition + vocab terms.
 
@@ -92,7 +92,7 @@
 
 ---
 
-## U1 L3: Social Engineering Tactics — Phishing Issue Lab (Sep 4, Fri — TECH DAY)
+## U1 L3: Social Engineering Tactics — Phishing Issue Lab (TECH DAY)
 
 **⚡ HW Quiz:** 3 MCQ on S.E.T. framework + phishing red flags (from U1 L2 work-time pre-read).
 
@@ -131,7 +131,7 @@
 
 ---
 
-## U1 L4: Victim Impacts & Full Tactic Coverage (Sep 7, Mon — TECH DAY)
+## U1 L4: Victim Impacts & Full Tactic Coverage (TECH DAY)
 
 **⚡ HW Quiz:** Quick-check on U1 L3 Issues status + CED reading.
 
@@ -158,7 +158,7 @@
 
 ---
 
-## U1 L5: Paper — Phishing Lab Review (Sep 8, Tue — PAPER DAY)
+## U1 L5: Paper — Phishing Lab Review (PAPER DAY)
 
 **⚡ HW Quiz:** Graded paper quiz on U1 L3/U1 L4 content: S.E.T. framework, phishing tactics, victim impacts. (Longer quiz — first substantive paper day.)
 
@@ -182,7 +182,7 @@
 
 ---
 
-## U1 L6: Password Attack Signs & Weak Authentication (Sep 9, Wed — TECH DAY)
+## U1 L6: Password Attack Signs & Weak Authentication (TECH DAY)
 
 **⚡ HW Quiz:** 2 MCQ on Scenario 1B suspicious entries.
 
@@ -214,7 +214,7 @@
 
 ---
 
-## U1 L7: Study-Hall/Prep 2 (Sep 10, Thu — PAPER DAY)
+## U1 L7: Study-Hall/Prep 2 (PAPER DAY)
 
 **⚡ HW Quiz:** Quiz on password attack types + signs of compromise (from U1 L6 + homework).
 
@@ -235,7 +235,7 @@
 
 ---
 
-## U1 L8: Password Strength Analyzer Lab (Sep 11, Fri — TECH DAY)
+## U1 L8: Password Strength Analyzer Lab (TECH DAY)
 
 **⚡ HW Quiz:** Quick MCQ on U1 L8 pre-read content (graded, covers lab prep).
 
@@ -267,7 +267,7 @@
 
 ---
 
-## U1 L9: Adversary Types (Sep 14, Mon — TECH DAY)
+## U1 L9: Adversary Types (TECH DAY)
 
 **⚡ HW Quiz:** 3 MCQ on adversary types (from homework reading).
 
@@ -301,7 +301,7 @@
 
 ---
 
-## U1 L10: Paper — Adversary Types Review + FRQ Walk-Through (Sep 15, Tue — PAPER DAY)
+## U1 L10: Paper — Adversary Types Review + FRQ Walk-Through (PAPER DAY)
 
 **⚡ HW Quiz:** 4 MCQ + 1 short scenario: "Given these clues, which adversary type?" Graded quiz testing U1 L9 + homework.
 
@@ -335,7 +335,7 @@
 
 ---
 
-## U1 L11: Wireless Attacks + Personal Protection (Sep 16, Wed — TECH DAY)
+## U1 L11: Wireless Attacks + Personal Protection (TECH DAY)
 
 **⚡ HW Quiz:** Quick MCQ on Scenario 1C + adversary type identification.
 
@@ -375,7 +375,7 @@
 
 ---
 
-## U1 L12: Paper — Preview AI Attacks & Defense (Sep 17, Thu — PAPER DAY)
+## U1 L12: Paper — Preview AI Attacks & Defense (PAPER DAY)
 
 **⚡ HW Quiz:** Graded quiz on wireless attacks, protections, and AI attacks pre-read.
 
@@ -402,7 +402,7 @@
 
 ---
 
-## U1 L13: Flex / Overflow Lab Day (Sep 18, Fri — TECH DAY)
+## U1 L13: Flex / Overflow Lab Day (TECH DAY)
 
 **⚡ HW Quiz:** Quick-check on AI pre-read + questions from U1 L12.
 
@@ -429,7 +429,7 @@
 
 ---
 
-## U1 L14: 1.4 AI-Based Cybersecurity Attacks (Sep 21, Mon — TECH DAY)
+## U1 L14: 1.4 AI-Based Cybersecurity Attacks (TECH DAY)
 
 **⚡ HW Quiz:** Quick MCQ on the Fireship video + U1 L13 AI pre-read content.
 
@@ -477,7 +477,7 @@
 
 ---
 
-## U1 L15: Study-Hall/Prep 3 (Sep 22, Tue — PAPER DAY)
+## U1 L15: Study-Hall/Prep 3 (PAPER DAY)
 
 **⚡ HW Quiz:** Quiz on AI attack methods + protection strategies (from U1 L14 + homework).
 
@@ -500,7 +500,7 @@
 
 ---
 
-## U1 L16: AI in Cyber Defense — Tools & Concepts (Sep 23, Wed — TECH DAY)
+## U1 L16: AI in Cyber Defense — Tools & Concepts (TECH DAY)
 
 **⚡ HW Quiz:** Quick MCQ on AI defense concepts + U1 L16 prep reading.
 
@@ -545,7 +545,7 @@
 
 ---
 
-## U1 L17: AI Defense Lab + Scenario 1E (Sep 24, Thu — TECH DAY)
+## U1 L17: AI Defense Lab + Scenario 1E (TECH DAY)
 
 *Rescheduled: holiday-class Thu Sep 24; Fri Sep 25 = attestation catch-up + test review.*
 
@@ -584,7 +584,7 @@
 
 ---
 
-## U1 L18: Unit 1 Review & Test (Sep 28, Mon — TECH DAY)
+## U1 L18: Unit 1 Review & Test (TECH DAY)
 
 **No ⚡ HW quiz** — replaced by the unit test (test covers homework quiz weight for this period).
 

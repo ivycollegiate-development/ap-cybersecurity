@@ -1,7 +1,7 @@
 # U6-L02: CTF Session 6 Debrief — Network Forensics
 
 **AP Cybersecurity — ICA 2026-27**  
-**Date**: May 7, 2027 (Fri) | **Period**: 123 | **Duration**: 50 min  
+**Date**: May 7, 2027 | **Period**: 123 | **Duration**: 50 min  
 **Type**: Post-AP CTF Debrief | **Format**: Walkthrough + Packet Analysis
 
 ---

@@ -1,6 +1,6 @@
 # U3 L3: How Adversaries Exploit Networks — Attack T-Chart Worksheet
 
-**Date:** Nov 18 (Wed) — TECH DAY
+**TECH DAY**
 **Unit 3 Topic:** 3.1 Network Vulnerabilities — Exploitation Methods (CED 3.1.B)
 
 ---
@@ -55,7 +55,7 @@ Two of these attacks put the attacker in the middle of your traffic. The rest on
 
 ## Section 5: Vocabulary — Set 2 Preview
 
-Define each in your own words. These carry into Thursday's wireless pre-lab.
+Define each in your own words. These carry into the wireless pre-lab.
 
 | Term | Definition |
 |------|------------|

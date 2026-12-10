@@ -1,7 +1,7 @@
 # U6-L12: Portfolio Peer Review and Revision
 
 **AP Cybersecurity — ICA 2026-27**  
-**Date**: May 27, 2027 (Thu) | **Period**: 133 | **Duration**: 50 min  
+**Date**: May 27, 2027 | **Period**: 133 | **Duration**: 50 min  
 **Type**: Peer Review | **Format**: Structured Review + Revision Sprint
 
 ---

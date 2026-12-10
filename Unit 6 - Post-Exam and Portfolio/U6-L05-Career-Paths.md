@@ -1,6 +1,5 @@
-# U6 L05: Career Paths — SOC, Pentest, IR, GRC, Engineering (May 12, Wed — P126)
+# U6 L05: Career Paths — SOC, Pentest, IR, GRC, Engineering (P126)
 
-**Date:** Wed May 12, 2027
 **Unit:** 6 — Post-Exam and Portfolio
 **Period:** P126
 **Gradebook category:** Participation

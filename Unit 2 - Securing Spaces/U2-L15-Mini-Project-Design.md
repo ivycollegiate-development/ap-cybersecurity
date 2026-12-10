@@ -1,4 +1,4 @@
-# U2 L15: Mini-Project Day 1 — Defense-in-Depth Design (Oct 20, Tue — TECH DAY)
+# U2 L15: Mini-Project Day 1 — Defense-in-Depth Design (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on defense in depth: layers, functions, and what a detective control contributes that a preventive one cannot.
 

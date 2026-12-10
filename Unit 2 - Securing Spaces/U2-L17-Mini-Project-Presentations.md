@@ -1,4 +1,4 @@
-# U2 L17: Mini-Project Day 3 — Presentations (Oct 22, Thu — TECH DAY)
+# U2 L17: Mini-Project Day 3 — Presentations (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on risk treatment options (avoid/transfer/mitigate/accept) and the two words students mix up: mitigation reduces likelihood or impact, acceptance takes no action and retains the risk.
 

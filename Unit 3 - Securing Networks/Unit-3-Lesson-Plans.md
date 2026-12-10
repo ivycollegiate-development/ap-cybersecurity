@@ -49,7 +49,7 @@
 
 ---
 
-## U3 L1: 3.1 Network Vulnerabilities — Identifying Common Attack Vectors (Nov 16, Mon — TECH DAY)
+## U3 L1: 3.1 Network Vulnerabilities — Identifying Common Attack Vectors (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on Unit 2 test corrections + the Unit 2 → Unit 3 pivot (what's a network vulnerability?).
 
@@ -72,7 +72,7 @@
 
 ---
 
-## U3 L2: Case Study: Equifax Breach — Network Attack Path (Nov 17, Tue — PAPER DAY)
+## U3 L2: Case Study: Equifax Breach — Network Attack Path (PAPER DAY)
 
 **⚡ HW Quiz (5 min):** Paper quiz — 3 quick questions on attack vectors + vocab.
 
@@ -92,7 +92,7 @@
 
 ---
 
-## U3 L3: 3.1 How Adversaries Exploit Networks (Nov 18, Wed — TECH DAY)
+## U3 L3: 3.1 How Adversaries Exploit Networks (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on Equifax case + attack vectors.
 
@@ -112,7 +112,7 @@
 
 ---
 
-## U3 L4: Pre-Lab: Wireless Security Audit Prep (Nov 19, Thu — PAPER DAY)
+## U3 L4: Pre-Lab: Wireless Security Audit Prep (PAPER DAY)
 
 **⚡ HW Quiz (5 min):** Paper quiz — 3 questions on attack types from U3 L3.
 
@@ -123,17 +123,17 @@
 **Materials:** Friday's lab handout (apcyber-u3-wireless-security-audit-lab README), pre-lab worksheet, Delta flight evil twin case study (printed, from Unit 1 U3 L9)
 
 **Activities:**
-1. **Read (10 min):** Read Friday's lab handout: Wireless Security Audit (repo: `ivycollegiate-development/apcyber-u3-wireless-security-audit-lab`).
+1. **Read (10 min):** Read the lab handout: Wireless Security Audit (repo: `ivycollegiate-development/apcyber-u3-wireless-security-audit-lab`).
 2. **Pre-lab worksheet (15 min):** List Wi-Fi attack types (evil twin, deauth, KRACK, WPS brute-force, rogue AP). Predict: which wireless security setting is most commonly misconfigured?
 3. **Vocabulary drill (10 min):** WPA3, WPA2, 802.1X, RADIUS, EAP, SSID, MAC filtering, evil twin. Notecard speed round.
 4. **Discussion (5 min):** "If our school's Wi-Fi is encrypted, can someone in the parking lot still see your traffic?"
-5. **Case study (5 min):** Revisit the Delta flight evil twin incident (Unit 1 U3 L9, Aug 2026). Map it onto today's terms: deauth → rogue AP ("Delta WiFi Fast") → fake captive portal → credential harvest. Which audit check in Friday's lab would catch each step?
+5. **Case study (5 min):** Revisit the Delta flight evil twin incident (Unit 1 U3 L9, Aug 2026). Map it onto today's terms: deauth → rogue AP ("Delta WiFi Fast") → fake captive portal → credential harvest. Which audit check in the lab would catch each step?
 
 **Homework (due Sun 11:59 PM — Monday quiz):** Complete pre-lab predictions. Vocab flashcard set 2 (wireless terms).
 
 ---
 
-## U3 L5: GITHUB LAB: Wireless Security Audit (Nov 20, Fri — TECH DAY)
+## U3 L5: GITHUB LAB: Wireless Security Audit (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on wireless terms.
 
@@ -148,7 +148,7 @@
 
 ---
 
-## U3 L6: 3.1 Network Vulnerabilities — Risk Assessment Framework (Nov 23, Mon — TECH DAY)
+## U3 L6: 3.1 Network Vulnerabilities — Risk Assessment Framework (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on wireless audit findings + risk concepts.
 
@@ -168,7 +168,7 @@
 
 ---
 
-## U3 L7: FRQ Walk-Through + Vocabulary Drill (merged) (Nov 24, Tue — PAPER DAY)
+## U3 L7: FRQ Walk-Through + Vocabulary Drill (merged) (PAPER DAY)
 
 **⚡ HW Quiz (5 min):** Paper quiz — 3 questions on risk assessment.
 
@@ -189,7 +189,7 @@
 
 ---
 
-## U3 L8: 3.2 Managerial Controls & Wireless — Policies, Acceptable Use (Nov 25, Wed — TECH DAY)
+## U3 L8: 3.2 Managerial Controls & Wireless — Policies, Acceptable Use (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on FRQ concepts.
 
@@ -210,7 +210,7 @@
 
 ---
 
-## U3 L9: Thanksgiving Formal Dinner — **NO CONTENT** (Nov 26, Thu — NO INSTRUCTION)
+## U3 L9: Thanksgiving Formal Dinner — **NO CONTENT** (NO INSTRUCTION)
 
 **⚡ HW Quiz (5 min):** **None** — no content day.
 
@@ -220,7 +220,7 @@
 
 ---
 
-## U3 L10: GITHUB LAB: Network Segmentation Sim (Nov 27, Fri — TECH DAY)
+## U3 L10: GITHUB LAB: Network Segmentation Sim (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on segmentation concepts (DMZ, VLAN basics from pre-reading).
 
@@ -235,7 +235,7 @@
 
 ---
 
-## U3 L11: 3.3 Network Segmentation — VLANs, Subnets, DMZs (Nov 30, Mon — TECH DAY)
+## U3 L11: 3.3 Network Segmentation — VLANs, Subnets, DMZs (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on the segmentation sim.
 
@@ -254,7 +254,7 @@
 
 ---
 
-## U3 L11 Day 2: 3.3 Network Segmentation — VLANs, Subnets, DMZs (Dec 2, Wed — TECH DAY)
+## U3 L11 Day 2: 3.3 Network Segmentation — VLANs, Subnets, DMZs (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on VLANs, subnets, and DMZs.
 
@@ -275,7 +275,7 @@
 
 ---
 
-## U3 L12: Peer Review: Segmentation Findings (Dec 1, Tue — PAPER DAY)
+## U3 L12: Peer Review: Segmentation Findings (PAPER DAY)
 
 **Learning Objectives:**
 - 3.3.B Evaluate a segmentation design against a rubric
@@ -292,7 +292,7 @@
 
 ---
 
-## U3 L13: 3.3 Network Segmentation — Zero Trust Architecture (Dec 3, Thu — PAPER DAY)
+## U3 L13: 3.3 Network Segmentation — Zero Trust Architecture (PAPER DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on peer review findings + zero trust pre-read.
 
@@ -310,7 +310,7 @@
 
 ---
 
-## U3 L14: Unit 3 Review Day 1 — 3.1 Network Vulnerabilities (Dec 8, Tue — PAPER DAY)
+## U3 L14: Unit 3 Review Day 1 — 3.1 Network Vulnerabilities (PAPER DAY)
 
 **⚡ HW Quiz (5 min):** Paper quiz — 3 questions on the firewall config lab.
 
@@ -330,7 +330,7 @@
 
 ---
 
-## U3 L16: 3.4 Firewalls — Types, Rule Sets, Configurations (Dec 4, Fri — TECH DAY)
+## U3 L16: 3.4 Firewalls — Types, Rule Sets, Configurations (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on firewall lab.
 
@@ -352,7 +352,7 @@
 
 ---
 
-## U3 L15: GITHUB LAB: Firewall Config Lab (Dec 7, Mon — TECH DAY)
+## U3 L15: GITHUB LAB: Firewall Config Lab (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on firewall pre-reading.
 
@@ -367,7 +367,7 @@
 
 ---
 
-## U3 L17: Unit 3 Review Day 2 — 3.2/3.3 + FRQ Practice (Dec 9, Wed — TECH DAY)
+## U3 L17: Unit 3 Review Day 2 — 3.2/3.3 + FRQ Practice (TECH DAY)
 
 **⚡ HW Quiz (5 min):** Paper quiz — 3 questions on the 3.1 review topics.
 
@@ -388,7 +388,7 @@
 
 ---
 
-## U3 L18: UNIT 3 TEST (Dec 14, Mon — PAPER DAY)
+## U3 L18: UNIT 3 TEST (PAPER DAY)
 
 **⚡ No HW quiz — test replaces it.**
 
@@ -405,7 +405,7 @@
 
 ---
 
-## U3 L19: Mock MCQ Sprint + Synthesis + Current Event (merged): Build Your Own Network Defense Plan (Dec 10, Thu — PAPER DAY)
+## U3 L19: Mock MCQ Sprint + Synthesis + Current Event (merged): Build Your Own Network Defense Plan (PAPER DAY)
 
 **⚡ Mock MCQ Sprint (10 min):** 5 timed AP-style MCQs across 3.1-3.4, peer-graded, with on-the-spot reteach of the two most-missed.
 
@@ -425,7 +425,7 @@
 
 ---
 
-## U3 L20: GITHUB LAB: Network Scanning Detection Lab (Dec 15, Tue — TECH DAY)
+## U3 L20: GITHUB LAB: Network Scanning Detection Lab (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on detection concepts (NIDS/NIPS, SIEM).
 

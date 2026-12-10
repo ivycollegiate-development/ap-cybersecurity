@@ -1,6 +1,5 @@
-# U5 L09: Full Topic Sweep, Part 1 — Units 1–3 (Apr 30, Fri — P119)
+# U5 L09: Full Topic Sweep, Part 1 — Units 1–3 (P119)
 
-**Date:** Fri Apr 30, 2027
 **Unit:** 5 — Securing Applications and Data (AP Exam Review stretch)
 **Period:** P119
 **Gradebook category:** Unit Tests

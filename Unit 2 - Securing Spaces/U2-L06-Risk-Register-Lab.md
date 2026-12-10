@@ -1,4 +1,4 @@
-# U2 L6: Risk Register Lab (Oct 7, Wed — TECH DAY)
+# U2 L6: Risk Register Lab (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 4 MCQ on risk treatment options, including two that test transfer vs. delegate.
 

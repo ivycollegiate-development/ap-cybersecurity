@@ -1,5 +1,5 @@
 # U3 L6 — Risk Assessment Framework Worksheet
-**Unit 3: Securing Networks** | **Period 6 (Mon Nov 23)** | **TECH DAY**
+**Unit 3: Securing Networks** | **Period 6** | **TECH DAY**
 **AP Cyber 3.1–3.4 | 45 min | Vocab Quiz Dec 1**
 
 ---

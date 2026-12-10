@@ -1,4 +1,4 @@
-# U2 L20: Mock MCQ Sprint — Unit 2 Review (Oct 27, Tue — PAPER DAY)
+# U2 L20: Mock MCQ Sprint — Unit 2 Review (PAPER DAY)
 
 **Name:** _________________________  **Date:** _________________________
 

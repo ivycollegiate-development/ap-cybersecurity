@@ -1,7 +1,7 @@
 # U6-L03: Portfolio Assembly — What a Cybersecurity Portfolio Actually Is
 
 **AP Cybersecurity — ICA 2026-27**  
-**Date**: May 10, 2027 (Mon) | **Period**: 124 | **Duration**: 50 min  
+**Date**: May 10, 2027 | **Period**: 124 | **Duration**: 50 min  
 **Type**: Portfolio Build | **Format**: Workshop + GitHub Setup
 
 ---

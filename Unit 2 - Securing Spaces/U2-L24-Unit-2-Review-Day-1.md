@@ -1,4 +1,4 @@
-# U2 L24: Unit 2 Review Day 1 (Nov 9, Mon — PAPER DAY)
+# U2 L24: Unit 2 Review Day 1 (PAPER DAY)
 
 **⚡ HW Quiz (12 min):** Graded HW quiz on the Fall Break physical security audit. Every hand-written audit handed in today counts. This is the one graded assessment of the break work — there is no second chance and no make-up.
 

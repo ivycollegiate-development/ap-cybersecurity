@@ -1,4 +1,4 @@
-# U3 L20: GITHUB LAB — Network Scanning Detection Lab (Dec 15, Tue — TECH DAY)
+# U3 L20: GITHUB LAB — Network Scanning Detection Lab (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on detection concepts (NIDS/NIPS, SIEM).
 

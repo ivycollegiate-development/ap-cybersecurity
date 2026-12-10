@@ -1,4 +1,4 @@
-# U2 L19: Flex / Consolidation Day (Oct 26, Mon — TECH DAY)
+# U2 L19: Flex / Consolidation Day (TECH DAY)
 
 > **Schedule change.** This slot originally held the Unit 2 Test. The test has been **moved to Friday, Nov 13 (L28)** so that the Nov 9–12 review block sits *before* the test rather than after it. There is no test today.
 

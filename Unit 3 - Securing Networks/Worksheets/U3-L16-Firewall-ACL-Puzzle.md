@@ -1,6 +1,6 @@
 # U3 L16: Firewalls — ACL Ordering Puzzle + Misconfiguration Hunt Worksheet
 
-**Date:** Dec 4 (Fri) — TECH DAY
+**TECH DAY**
 **Topic:** 3.4 Firewalls — Types, Rule Sets, Configurations
 
 ---

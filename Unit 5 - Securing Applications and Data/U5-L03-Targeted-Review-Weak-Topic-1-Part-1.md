@@ -1,6 +1,5 @@
-# U5 L03: Targeted Review — Weak Topic 1, Part 1 (Apr 22, Thu — P113)
+# U5 L03: Targeted Review — Weak Topic 1, Part 1 (P113)
 
-**Date:** Thu Apr 22, 2027
 **Unit:** 5 — Securing Applications and Data (AP Exam Review stretch)
 **Period:** P113
 **Gradebook category:** Unit Tests

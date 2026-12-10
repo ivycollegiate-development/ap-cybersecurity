@@ -1,7 +1,7 @@
 # U6-L01: Exam Debrief — What Surprised You, What You'd Answer Differently
 
 **AP Cybersecurity — ICA 2026-27**  
-**Date**: May 6, 2027 (Thu) | **Period**: 122 | **Duration**: 50 min  
+**Date**: May 6, 2027 | **Period**: 122 | **Duration**: 50 min  
 **Type**: Post-AP Portfolio Launch | **Format**: Discussion + Reflection Writing
 
 ---

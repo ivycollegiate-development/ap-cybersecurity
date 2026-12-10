@@ -1,6 +1,5 @@
-# U6 L08: Talking About Your Own Work — The 3-Minute Technical Talk (May 17, Mon — P129)
+# U6 L08: Talking About Your Own Work — The 3-Minute Technical Talk (P129)
 
-**Date:** Mon May 17, 2027
 **Unit:** 6 — Post-Exam and Portfolio
 **Period:** P129
 **Gradebook category:** Participation

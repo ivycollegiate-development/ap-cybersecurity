@@ -1,6 +1,5 @@
-# U6 L07: Portfolio Build Day 1 — The Capstone Writeup (May 14, Fri — P128)
+# U6 L07: Portfolio Build Day 1 — The Capstone Writeup (P128)
 
-**Date:** Fri May 14, 2027
 **Unit:** 6 — Post-Exam and Portfolio
 **Period:** P128
 **Gradebook category:** Participation

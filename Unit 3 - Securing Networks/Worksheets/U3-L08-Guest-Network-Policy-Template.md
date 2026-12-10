@@ -1,5 +1,5 @@
 # U3 L8 — ICA Guest Network Policy Template
-**Unit 3: Securing Networks** | **Period 8 (Wed Nov 25)** | **TECH DAY**
+**Unit 3: Securing Networks** | **Period 8** | **TECH DAY**
 **45-min pacing: A/B 10 min, C/D 10 min, E/F 8 min, G 10 min, H 7 min**
 
 ---

@@ -1,7 +1,7 @@
 # U6-L09: Ethics and Law — Taiwan's Personal Information Protection Act (PIPL)
 
 **AP Cybersecurity — ICA 2026-27**  
-**Date**: May 18, 2027 (Tue) | **Period**: 130 | **Duration**: 50 min  
+**Date**: May 18, 2027 | **Period**: 130 | **Duration**: 50 min  
 **Type**: Legal/Ethical Frameworks | **Format**: Case Study + Discussion
 
 ---

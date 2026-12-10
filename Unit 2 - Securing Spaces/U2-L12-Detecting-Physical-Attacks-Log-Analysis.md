@@ -1,4 +1,4 @@
-# U2 L12: Detecting Physical Attacks — Log Analysis and Alerting (Oct 15, Thu — PAPER DAY)
+# U2 L12: Detecting Physical Attacks — Log Analysis and Alerting (PAPER DAY)
 
 **⚡ HW Quiz (10 min):** Written quiz on camera placement principles and badge log fields, from Wednesday's slides.
 

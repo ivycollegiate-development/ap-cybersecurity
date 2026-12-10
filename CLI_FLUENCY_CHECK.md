@@ -487,7 +487,7 @@ if __name__ == "__main__":
 
 ---
 
-## Teacher Validation (Apr 7 Deadline)
+## Teacher Validation (Deadline)
 
 **Validation Checklist** (run in reference Codespace):
 - [ ] All 10 tasks complete without error

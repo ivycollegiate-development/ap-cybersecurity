@@ -1,4 +1,4 @@
-# U3 L21: Break Prep — Winter Break Device Audit Launch (Dec 18, Fri — PAPER DAY, HALF DAY)
+# U3 L21: Break Prep — Winter Break Device Audit Launch (PAPER DAY, HALF DAY)
 
 **Dismissal is 12:30.** We start and end on schedule. This is a working half day, not a free period.
 
@@ -16,7 +16,7 @@
 
 ## Activities
 
-1. **Attendance and check-in (3 min):** Confirm who is present on the half day and who will be here Monday. Note absences against the return-day tracker — students missing the launch are missing the due-date explanation, so give them the packet before they go.
+1. **Attendance and check-in (3 min):** Confirm who is present on the half day and who will be here on the return day. Note absences against the return-day tracker — students missing the launch are missing the due-date explanation, so give them the packet before they go.
 
 2. **Hook (5 min):** "Someone gets into your phone. Not by guessing the passcode — by getting you to install an app, or by abusing a setting you forgot was on." Take two or three answers, then push: **"What did you give away, and which one of your accounts would that reach first?"** A stolen phone is a Unit 4 problem, not a Unit 3 problem, and the whole unit is in that exchange.
 

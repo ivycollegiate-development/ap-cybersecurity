@@ -1,4 +1,4 @@
-# Current Event Analysis — NCIC/FBI National Crime Information Center Hack (Nov 2026)
+# Current Event Analysis — NCIC/FBI National Crime Information Center Hack (26)
 ## Database Integrity, Warrant Accuracy, and Public-Safety Impact
 
 **Unit:** 5 | **Periods:** 88–89 (L16–L17) | **Dates:** Jan 2027 (Tue/Wed block)

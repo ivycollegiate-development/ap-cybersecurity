@@ -1,4 +1,4 @@
-# U2 L16: Mini-Project Day 2 — Peer Review and Revision (Oct 21, Wed — TECH DAY)
+# U2 L16: Mini-Project Day 2 — Peer Review and Revision (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on physical security policy and environmental controls, from the CED 2.3 material.
 

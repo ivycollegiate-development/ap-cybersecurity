@@ -1,4 +1,4 @@
-# U2 L23: Flex / Catch-Up Day (Oct 30, Fri — TECH DAY, HALF DAY)
+# U2 L23: Flex / Catch-Up Day (TECH DAY, HALF DAY)
 
 **Dismissal is 12:30.** We start and end on schedule. This is a working half day, not a free period.
 

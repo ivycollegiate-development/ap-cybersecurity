@@ -1,6 +1,6 @@
 # U3 L17: Peer Review — Firewall Config Findings Rubric
 
-**Date:** Dec 9 (Wed) — TECH DAY
+**TECH DAY**
 **Reviews:** U3 L15 GitHub Lab: Firewall Config Lab (Dec 7) + U3 L16 ACL Ordering & Misconfig Hunt (Dec 4)
 
 ---

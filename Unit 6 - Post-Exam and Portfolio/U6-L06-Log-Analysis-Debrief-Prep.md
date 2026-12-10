@@ -1,6 +1,5 @@
-# U6 L06: CTF Session 7 Debrief Prep — Log Analysis Sprint (May 13, Thu — P127)
+# U6 L06: CTF Session 7 Debrief Prep — Log Analysis Sprint (P127)
 
-**Date:** Thu May 13, 2027
 **Unit:** 6 — Post-Exam and Portfolio
 **Period:** P127
 **Gradebook category:** Participation

@@ -1,6 +1,6 @@
 # U3 L19: Current Event Analysis — The Arkéa Transfer Fraud
 
-**Date:** Dec 10 (Thu) — PAPER DAY
+**PAPER DAY**
 **Synthesizes:** 3.1.A / 3.1.B / 3.1.C | **Detection:** 3.5.C
 **Time:** 10 minutes | **Solo + peer-share** — work on your own, then compare with a classmate
 

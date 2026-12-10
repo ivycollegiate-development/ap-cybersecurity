@@ -1,6 +1,6 @@
 # U3 L10: Pre-Lab — Network Segmentation Sim Prep Worksheet
 
-**Date:** Nov 30 (Mon) — TECH DAY (pre-lab on paper, lab on computer)
+**TECH DAY (pre-lab on paper, lab on computer)**
 **Prepares for:** U3 L10 GitHub Lab: Network Segmentation Sim (same period)
 
 ---
@@ -71,7 +71,7 @@ Complete this worksheet **before** starting the lab. Review VLAN concepts from p
 
 ---
 
-## Section 4: Homework Questions (Due Mon 2026-11-30 23:59 — submit via Google Classroom)
+## Section 4: Homework Questions (Due 2026-11-30 23:59 — submit via Google Classroom)
 
 **Answer in 2–3 sentences each.**
 

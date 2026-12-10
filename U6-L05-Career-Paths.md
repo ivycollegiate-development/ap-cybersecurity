@@ -1,7 +1,7 @@
 # U6-L05: Career Paths — Analyst, Engineer, Incident Response, Research
 
 **AP Cybersecurity — ICA 2026-27**  
-**Date**: May 12, 2027 (Wed) | **Period**: 126 | **Duration**: 50 min  
+**Date**: May 12, 2027 | **Period**: 126 | **Duration**: 50 min  
 **Type**: Career Exploration | **Format**: Panel Simulation + Role Comparison
 
 ---

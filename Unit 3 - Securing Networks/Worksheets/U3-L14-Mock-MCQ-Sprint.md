@@ -1,6 +1,6 @@
 # U3 L14: Mock MCQ Sprint — Unit 3 Review
 
-**Date:** Dec 10 (Thu) — PAPER DAY
+**PAPER DAY**
 **Purpose:** Reinforce Unit 3 knowledge before the Dec 14 test and build the synthesis deck.
 
 ---
@@ -149,8 +149,8 @@ D. All of the above
 
 ---
 
-## Homework (Due Sun 11:59 PM — Monday Quiz)
+## Homework (Due 11:59 PM — Quiz next class)
 
-**Study guide section for your weakest topic.** Test is **Mon Dec 14**.
+**Study guide section for your weakest topic.** Test is **Dec 14**.
 
 **Bring a one-page handwritten study sheet** (allowed on test) — start drafting this weekend.

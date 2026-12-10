@@ -1,6 +1,5 @@
-# U5 L01: Practice Exam Review — Reading Your Own Results (Apr 19, Mon — P111)
+# U5 L01: Practice Exam Review — Reading Your Own Results (P111)
 
-**Date:** Mon Apr 19, 2027
 **Unit:** 5 — Securing Applications and Data (AP Exam Review stretch)
 **Period:** P111
 **Gradebook category:** Unit Tests

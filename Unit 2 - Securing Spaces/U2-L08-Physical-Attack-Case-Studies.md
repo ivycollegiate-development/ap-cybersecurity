@@ -1,4 +1,4 @@
-# U2 L8: Physical Attack Case Studies (Oct 9, Fri — TECH DAY)
+# U2 L8: Physical Attack Case Studies (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on physical attack methods (tailgating, piggybacking, shoulder surfing, cloning), plus 1 on detection points.
 

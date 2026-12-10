@@ -1,6 +1,5 @@
-# U6 L01: Exam Debrief — What the Exam Asked vs. What We Drilled (May 6, Thu — P122)
+# U6 L01: Exam Debrief — What the Exam Asked vs. What We Drilled (P122)
 
-**Date:** Thu May 6, 2027
 **Unit:** 6 — Post-Exam and Portfolio
 **Period:** P122
 **Gradebook category:** Participation

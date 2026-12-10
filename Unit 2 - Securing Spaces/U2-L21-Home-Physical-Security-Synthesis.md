@@ -1,4 +1,4 @@
-# U2 L21: Home Physical Security Synthesis + Audit Launch (Oct 28 — PAPER DAY)
+# U2 L21: Home Physical Security Synthesis + Audit Launch (PAPER DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on the mock sprint rationales, weighted to the objectives that were most-missed on the previous sprint.
 

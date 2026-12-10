@@ -1,6 +1,5 @@
-# U6 L10: CTF Session 8 Debrief Prep — OWASP Juice Shop (May 19, Wed — P131)
+# U6 L10: CTF Session 8 Debrief Prep — OWASP Juice Shop (P131)
 
-**Date:** Wed May 19, 2027
 **Unit:** 6 — Post-Exam and Portfolio
 **Period:** P131
 **Gradebook category:** Participation

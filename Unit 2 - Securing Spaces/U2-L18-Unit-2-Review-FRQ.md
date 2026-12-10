@@ -1,4 +1,4 @@
-# U2 L18: Unit 2 Review — FRQ Walk-Through (Oct 23, Fri — TECH DAY)
+# U2 L18: Unit 2 Review — FRQ Walk-Through (TECH DAY)
 
 **⚡ HW Quiz (5 min):** 3 MCQ on the mini-project's weak spots from yesterday — detection specifically. Badge log anomaly, video/log correlation, and alerting threshold.
 

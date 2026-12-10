@@ -1,4 +1,4 @@
-# U2 L25: Unit 2 Review Day 2 (Nov 10, Tue — PAPER DAY)
+# U2 L25: Unit 2 Review Day 2 (PAPER DAY)
 
 **⚡ HW Quiz (8 min):** Graded HW quiz — 5 MCQ on 2.3 protecting physical spaces and 2.4 detecting physical attacks, plus 2 short FRQ items on treatment selection.
 

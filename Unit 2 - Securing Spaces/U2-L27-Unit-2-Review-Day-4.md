@@ -1,4 +1,4 @@
-# U2 L27: Unit 2 Review Day 4 (Nov 12, Thu — PAPER DAY)
+# U2 L27: Unit 2 Review Day 4 (PAPER DAY)
 
 **⚡ HW Quiz (8 min):** Graded HW quiz — the two questions you missed on the Nov 11 sprint, re-asked cold, plus 3 new MCQ on 2.1 risk assessment and treatment.
 

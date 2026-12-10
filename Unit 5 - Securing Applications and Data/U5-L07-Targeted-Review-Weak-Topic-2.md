@@ -1,6 +1,5 @@
-# U5 L07: Targeted Review — Weak Topic 2 (Apr 28, Wed — P117)
+# U5 L07: Targeted Review — Weak Topic 2 (P117)
 
-**Date:** Wed Apr 28, 2027
 **Unit:** 5 — Securing Applications and Data (AP Exam Review stretch)
 **Period:** P117
 **Gradebook category:** Unit Tests

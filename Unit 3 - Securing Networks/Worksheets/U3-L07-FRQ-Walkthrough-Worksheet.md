@@ -1,6 +1,6 @@
 # U3 L7: FRQ Walk-Through + Vocabulary Drill Worksheet
 
-**Date:** Nov 24 (Tue) — PAPER DAY
+**PAPER DAY**
 **Unit 3 Topics:** 3.1, 3.2, 3.3 (merged FRQ + vocab)
 
 ---

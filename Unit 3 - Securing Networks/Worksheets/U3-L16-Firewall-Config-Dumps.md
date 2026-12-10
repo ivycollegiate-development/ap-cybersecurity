@@ -1,6 +1,6 @@
 # Printed Firewall Config Dumps — Misconfiguration Hunt
 
-**Date:** Dec 4 (Fri) — TECH DAY  
+**TECH DAY**
 **Unit 3 Topic:** 3.4 Firewalls — Types, Rule Sets, Configurations
 
 **Instructions:** Three firewall configurations below. Each contains 4–6 misconfigurations. Identify all issues, cite the pattern from the Rule Examples handout, and propose the fix.
