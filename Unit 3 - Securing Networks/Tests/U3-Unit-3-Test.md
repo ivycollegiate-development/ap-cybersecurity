@@ -1,6 +1,6 @@
 # AP Cybersecurity — Unit 3 Test: Securing Networks
 
-**Ivy Collegiate Academy · Friday, December 11, 2026 · 45 minutes · 30 points**
+**Ivy Collegiate Academy · December 14, 2026 · 45 minutes · 30 points**
 
 **Name:** ____________________________  **Class:** __________  **Score:** ______ / 30
 

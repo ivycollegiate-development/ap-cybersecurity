@@ -4,6 +4,8 @@
 
 Teaching-day rows -> JuiceMind section deck for that day's CED topic. Unit review rows -> AP Cybersecurity consolidation debrief decks. Non-lesson rows -> nothing.
 
+> **Re-sequenced 2026-12-10 to match Pacing-Calendar (2026-12-07 resolution).** The Unit 3 test moved from 12/11 to 12/14, which pushed the scanning-detection lab to 12/15 and left one pre-break Unit 4 day (Stuxnet, 12/16). Rows 103–111 have been corrected accordingly: 12/09 is Review Day 2, 12/11 is the full-length practice test (paper), 12/14 is the test (paper), 12/15 is the scanning lab. The two 4.1 blocks that used to sit on 12/14 and 12/16 — *What Counts as a Computing Device?* and *Types of Malware* — are **parked, not scheduled**; 4.1 opens 01/04 on the return day and uses the same 4.1 deck already linked at row 129.
+
 | Sheet row | Date | Day | Lesson (col C) | Link word | Target deck(s) |
 |---|---|---|---|---|---|
 | 3 | 08/31/2026 | Monday |  |  | — |
@@ -106,15 +108,15 @@ Teaching-day rows -> JuiceMind section deck for that day's CED topic. Unit revie
 | 100 | 12/06/2026 | Sunday |  |  | — |
 | 101 | 12/07/2026 | Monday | 3.4 Firewalls — Types, Rule Sets, Configurations | Deck | https://docs.google.com/presentation/d/1QQzHXiXJCkRAKKRKHPbUuDDC6OZstAeLT3u6Of98CLo/edit |
 | 102 | 12/08/2026 | Tuesday | Peer Review: Firewall Config Findings | Deck | https://docs.google.com/presentation/d/1QQzHXiXJCkRAKKRKHPbUuDDC6OZstAeLT3u6Of98CLo/edit |
-| 103 | 12/09/2026 | Wednesday | UNIT 3 TEST |  | — |
+| 103 | 12/09/2026 | Wednesday | Unit 3 Review Day 2 — no deck change |  | — |
 | 104 | 12/10/2026 | Thursday | Synthesis + Current Event (merged): Build Your Own Network Defense Plan | Deck | https://docs.google.com/presentation/d/1Z-5wrzmPaG_DfPCs_ihgK7VOSWO2tKV6AqteOOqeOrk/edit |
-| 105 | 12/11/2026 | Friday | GITHUB LAB: Network Scanning Detection Lab | Deck | https://docs.google.com/presentation/d/1Z-5wrzmPaG_DfPCs_ihgK7VOSWO2tKV6AqteOOqeOrk/edit |
+| 105 | 12/11/2026 | Friday | Unit 3 Review Day 3 — Full-Length Practice Test (paper, no deck) |  | — |
 | 106 | 12/12/2026 | Saturday |  |  | — |
 | 107 | 12/13/2026 | Sunday |  |  | — |
-| 108 | 12/14/2026 | Monday | 4.1 Device Vulnerabilities — What Counts as a Computing Device? | Deck | https://docs.google.com/presentation/d/1pHHOcY_h2Vl3x-uBaYH1oUY4vo1EH8whCFQj6iY3a0Y/edit |
-| 109 | 12/15/2026 | Tuesday | Case Study: Stuxnet — Device-Level Attack | Deck | https://docs.google.com/presentation/d/1pHHOcY_h2Vl3x-uBaYH1oUY4vo1EH8whCFQj6iY3a0Y/edit |
-| 110 | 12/16/2026 | Wednesday | 4.1 Device Vulnerabilities — Types of Malware | Deck | https://docs.google.com/presentation/d/1pHHOcY_h2Vl3x-uBaYH1oUY4vo1EH8whCFQj6iY3a0Y/edit |
-| 111 | 12/17/2026 | Thursday | Threat Modeling: Personal Device Attack Surface | Deck | https://docs.google.com/presentation/d/1pHHOcY_h2Vl3x-uBaYH1oUY4vo1EH8whCFQj6iY3a0Y/edit |
+| 108 | 12/14/2026 | Monday | UNIT 3 TEST (paper, no deck) |  | — |
+| 109 | 12/15/2026 | Tuesday | GITHUB LAB: Network Scanning Detection Lab | Deck | https://docs.google.com/presentation/d/1Z-5wrzmPaG_DfPCs_ihgK7VOSWO2tKV6AqteOOqeOrk/edit |
+| 110 | 12/16/2026 | Wednesday | Case Study: Stuxnet — Device-Level Attack | Deck | https://docs.google.com/presentation/d/1pHHOcY_h2Vl3x-uBaYH1oUY4vo1EH8whCFQj6iY3a0Y/edit |
+| 111 | 12/17/2026 | Thursday | Threat Modeling folded into the Winter Break device-audit launch (no new deck) |  | — |
 | 112 | 12/18/2026 | Friday | Half Day |  | — |
 | 113 | 12/19/2026 | Saturday | Christmas Holidays |  | — |
 | 114 | 12/20/2026 | Sunday | Christmas Holidays |  | — |

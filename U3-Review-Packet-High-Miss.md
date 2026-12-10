@@ -1,7 +1,15 @@
 # Unit 3 Review Packet — High-Miss Bank Items
 
+> **STATUS: UNVERIFIED — DO NOT USE for Unit 3 (Securing Networks) review (flagged 2026-12-10).**
+> The items in this file are cryptography (hash functions, preimage/second-preimage
+> resistance) and their LO codes run 3.1.C–3.6.A. This course's Unit 3 is Securing
+> Networks with LOs 3.1–3.5 and no 3.6, and the study sheet for the Dec 14 test is
+> `Worksheets/U3-Study-Guide-Securing-Networks.md`. Either this packet belongs to a
+> different unit/framework and needs re-labelling and re-filing, or it needs retiring.
+> Not assigned to students in its current form.
+
 **AP Cybersecurity — ICA 2026-27**  
-**Unit**: 3 — Cryptography  
+**Unit**: unconfirmed (content: cryptography / hashing)  
 **Source**: High-Miss Bank (Stage 1: Mar 29, Stage 2: Apr 11–16)  
 **Target**: AP Exam Review — May 5, 2027
 
