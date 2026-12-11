@@ -23,7 +23,7 @@
 
 3. **Verification & report (7 min):** Run `python3 verify.py --test` (checks: 3 bypasses work, no hardcoded creds, report has root cause/exploit/fix/CVSS). Write `BYPASS_REPORT.md` with one section per endpoint.
 
-**Homework (due Sun 11:59 PM — Jan 11 quiz):** Finish lab. Pre-read 4.2 Certificate & Token Auth.
+**Homework (due 11:59 PM — quiz at the start of U4 L7):** Finish lab. Pre-read 4.2 Certificate & Token Auth.
 
 **Differentiation / ELL support:** Paper fallback (`paper-fallback.md`) provides worksheet version analyzing the same three vulnerabilities without running code. Vulnerabilities are structural (code patterns) not tool-specific.
 

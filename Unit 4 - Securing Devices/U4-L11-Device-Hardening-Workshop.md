@@ -33,7 +33,7 @@
 
 3. **Verification & report (7 min):** Run `python3 verify.py --test` (checks each mitigation + idempotency). Write `HARDENING_REPORT.md` with mitigation table + evidence.
 
-**Homework (due Sun 11:59 PM — Jan 19 quiz):** Finish lab. Pre-read 4.3 Protecting Devices (FRQ prep).
+**Homework (due 11:59 PM — lab collected at the start of U4 L12):** Finish lab. Pre-read 4.3 Protecting Devices (FRQ prep).
 
 **Differentiation / ELL support:** Paper fallback (`paper-fallback.md`) provides MITRE mapping table and SSH/sudo/config exercises without VM. All mitigations are config-file edits — structurally identical to worksheet.
 
