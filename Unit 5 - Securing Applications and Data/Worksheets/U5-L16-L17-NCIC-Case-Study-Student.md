@@ -25,11 +25,42 @@
 - **[Unverified]** Attribution to specific actor; initial access vector; whether data was exfiltrated vs. modified vs. deleted; scope of records affected
 - **[Claimed by government]** "Nothing to worry about," "all under control" — contradicted by cascade of incidents
 
-**⚠️ Attribution discipline note:** In the preceding ~10 days there were also **operational outages** (FAA ground stop, NSA 3-day outage, Microsoft/Anthropic/Apple/Marriott/Gmail/Cloudflare). These are **not cyber intrusions** — they are technical failures. The course teaches you to distinguish **confirmed intrusions** (FBI×2, USDA, Chase, KPMG, Uber, WV Legislature, Optimizely supply-chain) from **operational outages**. Do not conflate them.
+**⚠️ Attribution discipline note:** In the preceding ~10 days there were also **operational outages** (FAA ground stop, NSA 3-day outage, Microsoft/Anthropic/Apple/Marriott/Gmail/Cloudflare). These are **not cyber intrusions** — they are technical failures. The course teaches you to distinguish **confirmed intrusions** (FBIJobs.gov Sept, NCIC Nov, USDA, Chase, KPMG, Uber, WV Legislature, Optimizely supply-chain) from **operational outages**. Do not conflate them.
 
 ---
 
-### Part 1: CED Framework Analysis (Period 88 — 20 min)
+### Part 0: The Control Case — FBIJobs.gov, September 2026 (Period 88 — 7 min)
+
+**Why start here:** a framework earns its keep only if it gives *different* answers for different evidence. Two breaches hit the same agency four weeks apart. Only one of them has a publicly documented attack mechanism. Read both, then notice which questions the framework can answer and which it cannot.
+
+**FBIJobs.gov — what is confirmed:**
+- **Sep 21–22, 2026:** ShinyHunters defaced `apply.fbijobs.gov` with a seizure banner. The special-agent application portal went offline.
+- **FBI statement:** "aware of claims regarding unauthorized activity affecting FBIjobs.gov and is currently investigating."
+
+**FBIJobs.gov — reported, not confirmed by the FBI:**
+- **Initial access:** CVE-2026-35273 — an unauthenticated remote-code-execution flaw in Oracle PeopleSoft PeopleTools 8.61/8.62 (CVSS 9.8), reachable through the PSEMHUB endpoint. Oracle published an out-of-band Security Alert on **10 Jun 2026**; CISA added the CVE to its Known Exploited Vulnerabilities catalog on **12 Jun 2026**. ShinyHunters had already used it as a zero-day against 100+ higher-education institutions between 27 May and 9 Jun.
+- **The bypass:** organisations that did not patch blocked the endpoint path at the firewall instead. The attacker requested `/%50SEMHUB/` — `%50` is the URL encoding of `P` — and a rule matching the literal string `/PSEMHUB/` never fired. Google Cloud's Mandiant: firewall rules and path-based blocking are **not** a substitute for patching.
+
+**FBIJobs.gov — scope, at your current level of evidence:**
+- **[claimed by the attacker]** 2–3 TB stolen.
+- **[reported to Congress by the FBI, cited by Rep. Jamie Raskin, letter dated 9 Dec 2026]** at least 100,000 people affected, "likely significantly higher"; the stolen material is said to include security-clearance files touching White House personnel, federal judges and congressional staff.
+
+**Then the second incident:** the NCIC breach you analyse in Parts 1–4, discovered 19 Nov 2026. No public primary source confirms its initial access vector, what was taken, or how many records. That gap is not a flaw in the worksheet — it is the exercise.
+
+**Write (3 min):**
+
+| Question | FBIJobs.gov (Sept) | NCIC (Nov) | What the difference tells you |
+|---|---|---|---|
+| Is the initial access vector confirmed by a primary source? | | | |
+| Which root-cause category can you actually check in Part 1? | | | |
+| What can you NOT say about this incident, and why? | | | |
+| Which response would you order first, using only what is confirmed? | | | |
+
+> **Label every row.** `[confirmed]` = FBI, Oracle or CISA statement. `[reported]` = named newsroom citing sources. `[claimed]` = the attacker's own statement. Mixing these three is the most common way a security report becomes wrong.
+
+---
+
+### Part 1: CED Framework Analysis (Period 88 — 18 min)
 
 Complete the table using the CED framework. Cite specific LO codes (e.g., 5.1.A, 5.3.B).
 
@@ -137,6 +168,7 @@ timestamp,session_id,user_badge,agency,action,table,query_text,rows_returned,sta
 - [ ] Simulated NCIC audit log CSV (Google Sheet) — 500+ lines with embedded attack chain
 - [ ] Agency CIDR allowlist (CSV: `agency,cidr_range`) — 20 sample ranges for geo-mismatch exercise
 - [ ] Video clip (France 24, 0:00–1:52) — https://youtu.be/u3egqHWabTQ
+- [ ] **Primary-source packet (printed, 1 page):** Oracle Security Alert for CVE-2026-35273 (10 Jun 2026) · CISA KEV entry (12 Jun 2026) · FBI statement on FBIjobs.gov (22 Sep 2026) · Raskin letter to FBI Director Patel (9 Dec 2026, 100,000+ figure and NCIC allegations)
 
 ---
 

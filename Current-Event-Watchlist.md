@@ -148,3 +148,68 @@ the assessable skill, not a caveat to apologise for.
   4.1, 4.3, 4.4; also 5.2 access control and the third-party risk half of P22.
 - If the two turn out to be related, that connection is itself a P22-level lesson. Until
   then, keep them separate in every draft.
+
+---
+
+## Entry 2 — December 2026 federal / AI-attack wave
+
+**Logged:** 2026-12-11
+**Slots:** U5 L16–L17 (Jan 2027) — **already drafted** · U4 P18 (Jan 26) — open · U5 P22 (Mar 16) — occupied, do not add
+**Source that started it:** TYT segment, early Dec 2026 (youtu.be/-lndh_2aEAk, 14:50) — FBI
+recruitment-portal breach reframed around Rep. Raskin's 9 Dec letter to FBI Director Patel.
+
+### The three strands, kept separate
+
+| Strand | Mechanism | Status |
+|---|---|---|
+| **FBIJobs.gov** (21–22 Sep 2026) | Oracle PeopleSoft CVE-2026-35273 (CVSS 9.8, unauthenticated RCE, PSEMHUB endpoint). Organisations that path-blocked instead of patching were bypassed with `/%50SEMHUB/`; pivot into FBI-managed AWS GovCloud; defacement of `apply.fbijobs.gov` | Attack claimed by ShinyHunters; FBI confirms only "unauthorized activity affecting FBIjobs.gov". CVE link is reported, not FBI-confirmed |
+| **NCIC** (discovered 19 Nov 2026) | Unknown. No primary source names the vector, the data state or the scope | Confirmed that a breach exists; everything else open |
+| **State unemployment systems** (2–9 Dec 2026) | At least 17 states targeted, 7 took portals offline (KS, MD, MO, NJ, PA, TX, WI). NJ: unusual activity on SSO servers, 2 Dec | Confirmed incidents and outages; "AI-driven" is reporting language, not a technical finding |
+
+### Do not build from the outage strand (again)
+
+The TYT segment bundles the FAA ground stop, the NSA outage and the bank disruptions in
+with the intrusions and calls the whole set "AI attacks." Entry 1 already rules this out
+and the rule has not changed: those are operational failures with no CED object attached.
+The video is a usable *negative* example — play 60 seconds of it and ask students which
+claims are `[confirmed]`, `[reported]`, `[claimed]` or unattributed.
+
+### What is already built (do not rebuild)
+
+- **U5 L16–L17 NCIC case study** — now carries FBIJobs.gov as Part 0, the documented-
+  mechanism control case against NCIC's unknown-mechanism breach. Two incidents, same
+  framework, different answers. See `Worksheets/U5-L16-L17-NCIC-Case-Study-Student.md`.
+- **Lesson 5.14 WAF bypass** — the generic encoding examples are replaced with the real
+  `/%50SEMHUB/` bypass and the Mandiant line that path blocking is not patching.
+- **U5 L22 Option B** — Binance, ~$6.3B, 29 Oct 2026, TraderTraitor/DPRK attribution, is
+  the largest crypto theft on record and is already the DeFi-laundering case. The video's
+  "$6 billion, largest robbery ever" line refers to this. Nothing to add.
+
+### Re-check before drafting anything new (from ~Jan 12, 2027)
+
+- Did the Judiciary Committee get its hearing? A sworn record or an FBI technical brief
+  would convert the CVE link from [reported] to citable — and would change the FBIJobs.gov
+  column of the Part 0 table from inference to fact.
+- Did Raskin's office publish the FBI's report to Congress? That is the primary source for
+  the 100,000+ figure; currently it is cited second-hand through the letter.
+- Did CISA or the FBI name the NCIC vector? If yes, NCIC stops being the "☐ Unknown" column
+  and the worksheet's central contrast collapses. Rewrite Part 0 if so.
+- Did any state confirm data exfiltration, or only outage? NJ said its controls "prevented
+  several attempts to export claimant data" — that is a control-success story, and 5.2 /
+  5.6 need the confirmed version, not the assumption.
+- Is there a second PeopleSoft victim with a published post-mortem? If a university
+  publishes one, it becomes the better-documented teaching case and FBIJobs.gov reverts to
+  the headline.
+
+**What would be displaced:** nothing at U5 L16–L17 (drafted). U4 P18 is still holding
+Entry 1 (n0n) and the calendar/lesson-plan conflict there is still unresolved.
+
+### Cross-links
+
+- `/%50SEMHUB/` bypass → 5.5 WAF rules are signatures, not fixes; 5.5 secure SDLC and
+  patch management; 3.4 firewall rules are not a patch substitute; 3.1 exploitation of a
+  known CVE.
+- CVE-2026-35273 timeline (0-day May 27 – Jun 9 → Oracle out-of-band Jun 10 → CISA KEV
+  Jun 12 → exploited against FBI Sep 21) → vulnerability management lag, 5.5.
+- Evidence labelling `[confirmed] / [reported] / [claimed]` → Collaborate skill, and it is
+  the assessable half of Part 0.
