@@ -212,7 +212,7 @@ Based on ICA 2026-27 Calendar (v1). 45-min class periods, 5 days/week.
 | P29 | Mar 25 | Thu | 📄 Secure SDLC Workshop: Design Review Simulation | Feature spec walk-through, security requirements, peer review |
 | P30 | Mar 26 | Fri | 🔄 Flex / Catch-Up Day | Buffer |
 
-**Unit 5 GitHub labs (5):** P5 juice-shop · P10 access-control-sim · P15 symmetric-encryption · P20 pki-simulation · P25 secure-code-review.
+**Unit 5 GitHub labs (5):** P5 juice-shop · P10 access-control-sim · P15 symmetric-encryption · P20 pki-simulation · P25 code-review (apcyber-u5-code-review-lab).
 
 **Unit 5 Paper Day Worksheets (new):**
 - P14 (Mar 4): `U5-L14-Crypto-Concept-Map-Binance-Supplement.md` — Crypto in the Wild supplement (10 min)
