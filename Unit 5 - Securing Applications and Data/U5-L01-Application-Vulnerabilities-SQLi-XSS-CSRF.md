@@ -13,7 +13,7 @@
 
 ## Activities
 
-1. **Quiz (5 min):** Collect and score immediately.
+1. **Quiz (5 min):** Collect the CNY break packet — device hardening checklist plus the unit pre-read — and the quiz together. Mark the packet on completeness; the checklist is the first piece of evidence that students can apply Unit 4 hardening to their own devices.
 
 2. **Hook (4 min):** Write a login form on the board. Ask what happens if the username box receives `' OR 1=1; --`. Take three guesses before showing anything. The point is that the failure is in string concatenation, not in the password.
 
