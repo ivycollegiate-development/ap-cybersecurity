@@ -1,5 +1,7 @@
 # Unit 5 — Securing Applications and Data: Lesson Plans
 
+> **⚠️ SUPERSEDED — this document is a content bank, not a schedule.** Numbering and period mapping are out of date: this plan uses lesson numbers 5.1–5.29 and periods 75–104, while the **authoritative sequence is `Pacing-Calendar.md` P1–P30** (Feb 15 – Mar 26, test at P26), and the period lesson files are `U5-L01`–`U5-L30`. The capstone block and the 5.25–5.29 exam-prep block moved out of the unit: capstone is `Pacing-Calendar.md` C1–C4 (Mar 29 – Apr 1) and exam review is the `AP Exam Review/` folder. **Use this file for its activity tables and case detail; take the order, the dates, and the lesson numbers from the calendar and the L-files.**
+
 **~30 periods (Periods 77–106) | CED Topics 5.1–5.6 | Skills: Analyze Risk (1.A–1.C) · Mitigate Risk (2.A–2.D) · Detect Attacks (3.A–3.D) · Collaborate (4.A–4.D)**
 
 *Includes Capstone (6 periods) + AP Exam Prep (5 periods)*
