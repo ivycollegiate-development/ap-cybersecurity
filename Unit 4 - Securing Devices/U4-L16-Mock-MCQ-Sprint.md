@@ -2,6 +2,8 @@
 
 **⚡ No HW quiz.** The sprint is the assessment this period, and it is timed.
 
+**Instrument:** `Tests/U4-Practice-Test-Mock-Sprint.md` (20 items, 30 minutes) with `Tests/U4-Practice-Test-Mock-Sprint-ANSWER-KEY.md` for the topic tally. The tally is the deliverable; the score is not.
+
 **Learning Objectives:**
 - Unit 4 review: 4.1 device vulnerabilities and attack surface, 4.2 authentication, 4.3 hardening and encryption, 4.4 detection
 - Test-taking discipline: 25 minutes, 20 questions, no notes, answer sheet transfer checked

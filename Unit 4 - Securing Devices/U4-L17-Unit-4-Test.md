@@ -7,7 +7,7 @@
 
 **Materials:** Unit 4 test papers, answer sheets, `Tests/U4-Unit-4-Test-ANSWER-KEY.md` for marking, seating plan, calculators not required, no devices.
 
-*The instrument itself is not yet authored. By Unit 3's precedent the shape is 20 MCQ plus one multi-part FRQ covering 4.1–4.4, with a separate answer key file under `Tests/`. Until it exists this period runs on the U4 L16 sprint plus the U4 L14 scenario as the written component — which is a weaker test and should not be presented to students as the real one.*
+**Instrument:** `Tests/U4-Unit-4-Test.md` — 20 MCQ (20 points) plus one five-part FRQ on a dental-clinic incident (10 points), 45 minutes, with a one-page handwritten study sheet allowed. Marking: `Tests/U4-Unit-4-Test-ANSWER-KEY.md` contains the key, per-item analysis with distractor notes, and a part-by-part FRQ marking guide. Print the test double-sided; the answer grid is on the last page and is collected at the 30-minute mark, when Section II is handed out.
 
 ---
 
@@ -25,7 +25,7 @@
 
 ## Assessment Notes
 
-- **Graded:** Unit 4 test. MCQ scored from the key; FRQ scored against `References/U4-FRQ-Rubric.md`, not against a prose answer.
+- **Graded:** Unit 4 test. MCQ scored from `Tests/U4-Unit-4-Test-ANSWER-KEY.md`; the FRQ is marked against the rubric printed inside the test *and* `References/U4-FRQ-Rubric.md` — the two are aligned, so use whichever the student has seen.
 - **Record the item-level results, not just the total.** The next unit's warm-ups should be built from the three items the class missed most, and that record is the only way to know which they were.
 - **If a student misses the test:** schedule the make-up before the marks are entered, not after. A test sat two weeks late measures nothing useful.
 - **Before this period:** check that every student has a completed study guide and the U4 L16 sprint sheet. Both are the documented evidence of preparation if a score needs explaining later.
