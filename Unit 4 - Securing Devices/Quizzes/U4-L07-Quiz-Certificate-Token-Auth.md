@@ -31,10 +31,10 @@ D. It is a biometric factor
 
 ## Answer Key (teacher copy)
 
-| # | Answer | Rationale |
+| # | Ans | Rationale |
 |---|---|---|
-| 1 | D | Salt defeats precomputation, not per-user guessing; the work factor is the second half of the defence |
-| 2 | B | Algorithm confusion: the verifier must pin `alg` |
-| 3 | C | Replay within window plus widened drift is the two-part risk |
+| 1 | D | Salt stops precomputation, not guessing |
+| 2 | B | Verifier trusted client-supplied alg |
+| 3 | C | Replay inside the window; drift widens it |
 
 **Item notes.** These three items are the spine of the certificate-and-token period. Item 2 is the one that appears on the unit test in a different guise.

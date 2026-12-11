@@ -38,11 +38,11 @@ D. Routing all alerts to a shared inbox
 
 ## Answer Key (teacher copy)
 
-| # | Answer | Rationale |
+| # | Ans | Rationale |
 |---|---|---|
-| 1 | D | Known-good-model versus known-bad-pattern, with the false-positive trade stated |
+| 1 | D | Known-bad pattern vs known-normal model |
 | 2 | B | Telemetry, response, reconstruction |
-| 3 | C | Verify provenance before acting; the patch log is the cheapest explanation to rule out |
-| 4 | A | Tune by baseline; blanket thresholds and blanket disabling both lose signal |
+| 3 | C | Verify provenance before acting |
+| 4 | A | Tune by baseline; keep the signal |
 
 **Item notes.** Item 3 is the re-teach station most often needed — students jump to reimaging. Item 4 is the item that separates operational thinking from vocabulary recall.

@@ -31,10 +31,10 @@ D. Alert only on Mondays
 
 ## Answer Key (teacher copy)
 
-| # | Answer | Rationale |
+| # | Ans | Rationale |
 |---|---|---|
-| 1 | C | Host visibility versus network visibility; the encrypted-traffic boundary is the cleanest test |
+| 1 | C | Host visibility vs network visibility |
 | 2 | D | Host telemetry, not network metadata |
-| 3 | B | Tune by known-benign pattern, and protect the baseline — disabling loses the signal entirely |
+| 3 | B | Tune by baseline; protect the baseline |
 
 **Item notes.** Item 1 is the item students must get right before the lab; a student who confuses HIDS with NIDS will misread every task in the repo.

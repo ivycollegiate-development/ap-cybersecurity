@@ -38,11 +38,11 @@ D. Only root certificates can be revoked
 
 ## Answer Key (teacher copy)
 
-| # | Answer | Rationale |
+| # | Ans | Rationale |
 |---|---|---|
-| 1 | B | Low-entropy secrets demand a slow KDF; integrity hashes face no guesser |
-| 2 | D | Proof of possession of the private key, not transmission of it |
-| 3 | A | Stateless tokens make revocation the hard problem; lifetime is the lever |
-| 4 | C | Revocation is a client-side check, and the check is optional in practice |
+| 1 | B | Low-entropy secrets need a slow KDF |
+| 2 | D | Proof of possession, not transmission |
+| 3 | A | Stateless tokens: lifetime is the lever |
+| 4 | C | Revocation is a client-side check |
 
 **Item notes.** Item 3 is the item to discuss aloud — students assume a signature implies revocability. Item 4 sets up the pinning discussion later in the period.

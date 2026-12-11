@@ -8,28 +8,28 @@
 
 ## Section I — Item Analysis
 
-| # | Answer | CED | What the item tests | Why the distractors fail |
-|---|---|---|---|---|
-| 1 | C | 4.1 | Attack surface = every point of interaction | A confuses the vulnerability count with the surface; B is one control, not the surface; D is a consequence |
-| 2 | A | 4.1 | CVE names the vulnerability; CVSS scores severity; neither proves exploitation | B swaps the two identifiers; C reads severity as activity; D reads disclosure as compromise |
-| 3 | D | 4.1/4.3 | End-of-life = no fix path, so compensating controls or replacement | A and B assume an unpublished flaw is not exploitable; C overstates antivirus |
-| 4 | B | 4.1 | Misconfiguration: the software has no defect, the deployment exposes it | A is the "it must be a bug" reflex; C and D are unrelated classes |
-| 5 | D | 4.3 | TPM-only sealing releases the key without a user secret at boot | A treats encryption as absolute; B inverts the at-rest property; C invents a TPM-sharing model |
-| 6 | C | 4.2 | Salt defeats precomputation and identical-hash grouping; a slow hash defeats rate | A is the most-selected wrong answer — both are hashes, only one is salted and slow; B invents a salt-as-key use; D is false |
-| 7 | A | 4.2 | Password spraying: few passwords, many accounts, under lockout | B is credential stuffing (known username-password pairs); C is exhaustive search; D attacks stolen hashes |
-| 8 | D | 4.2 | SMS proves a phone number, not a device; porting breaks the assumption | A discards the second factor; B overgeneralises from one weak factor; C is factually wrong about TOTP |
-| 9 | B | 4.2 | Origin-bound credentials are phishing-resistant by construction | A and C expiring or approved codes can still be relayed to a real site; D is guess-resistant, not phishing-resistant |
-| 10 | C | 4.2 | JWT is signed, not encrypted; the payload is readable Base64URL | A is the unit's most persistent misconception; B confuses a signature with confidentiality; D confuses transit protection |
-| 11 | D | 4.2 | A wide drift window creates a replay path and a larger guessing surface | A ignores replay; B misnames the failure class; C confuses time-based with knowledge-based |
-| 12 | A | 4.2 | Low threshold: higher FAR, lower FRR | B inverts the trade-off; C and D are different properties entirely |
-| 13 | C | 4.3 | Patch latency expressed as sustained exposure (patch debt) | A treats release as remediation; B is an unsupported absolute; D is factually wrong |
-| 14 | B | 4.3 | Attack surface reduction by removing privilege and unneeded software | A adds tools without shrinking the target; C and D are useful controls that do not reduce what can be attacked |
-| 15 | D | 4.3 | Allowlisting permits only named binaries to execute | A is detection after the fact; B is network scope; C protects data at rest |
-| 16 | C | 4.3 | EDR = endpoint telemetry + behavioural detection + reconstruction | A reduces EDR to a console; B is false; D inverts the two |
-| 17 | B | 4.3 | Behavioural pattern catches signed, unknown-hash activity | A and D depend on knowing the file; C is reactive by definition |
-| 18 | A | 4.3 | HIDS sees file integrity and host activity a network sensor cannot | B is a NIDS function; C requires a TLS-terminating proxy; D is not a detection function |
-| 19 | D | 4.3 | The pattern of failures then a success constitutes the finding | A is one record seen in isolation; B is normal activity; C is unrelated |
-| 20 | C | 4.3 | Untuned rules cause alert fatigue; measure actioned alerts | A reads inaction as coverage; B disables signal along with noise; D equates volume with quality |
+| # | Ans | CED | Distractor control |
+|---|---|---|---|
+| 1 | C | 4.1 | Surface = every point of interaction; not a metric |
+| 2 | A | 4.1 | CVE names it, CVSS scores it, neither proves use |
+| 3 | D | 4.1/4.3 | No fix path: control, segment, or replace |
+| 4 | B | 4.1 | Misconfiguration — no defect, the deployment exposes |
+| 5 | D | 4.3 | TPM-only releases the key to any boot |
+| 6 | C | 4.2 | Salt breaks grouping; slow hash breaks rate |
+| 7 | A | 4.2 | Few passwords, many accounts, under the lockout |
+| 8 | D | 4.2 | SMS proves a number, not a device |
+| 9 | B | 4.2 | Origin binding kills the lookalike domain |
+| 10 | C | 4.2 | Signed, not encrypted — payload is readable |
+| 11 | D | 4.2 | Wide drift = replay path plus guessing surface |
+| 12 | A | 4.2 | Low threshold: high FAR, low FRR |
+| 13 | C | 4.3 | Patch debt = known, fixable, unfixed |
+| 14 | B | 4.3 | Drop admin rights, drop unneeded software |
+| 15 | D | 4.3 | Allowlist denies unknown by default |
+| 16 | C | 4.3 | Telemetry, behaviour, reconstruction |
+| 17 | B | 4.3 | Valid signature kills hash and blocklist |
+| 18 | A | 4.3 | File integrity and host events only |
+| 19 | D | 4.3 | Failures then a success — the pattern is the finding |
+| 20 | C | 4.3 | Untuned rules train analysts to ignore the console |
 
 **Grading note.** Anything at or below 13/20 signals the unit's core is not secure. The three items that most often separate a strong paper from a weak one are 6, 10, and 17 — salt-and-slow-hash, signed-not-encrypted, and behavioural detection. If the class median on those three is under 2/3, re-teach before the cumulative midterm rather than after.
 

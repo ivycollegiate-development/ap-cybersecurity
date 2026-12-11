@@ -38,11 +38,11 @@ D. Detection is untuned: rules without thresholds or baselines produce volume th
 
 ## Answer Key (teacher copy)
 
-| # | Answer | Rationale |
+| # | Ans | Rationale |
 |---|---|---|
-| 1 | A | A valid signature defeats signature and reputation checks; behaviour is the only remaining signal |
-| 2 | C | Telemetry plus response plus reconstruction, not just alerting |
-| 3 | B | File integrity cannot see reads and network sends; that is EDR or network telemetry |
-| 4 | D | Volume is a symptom; actioned alerts are the measure |
+| 1 | A | Valid signature kills signature and reputation |
+| 2 | C | Telemetry, response, reconstruction |
+| 3 | B | File integrity cannot see reads and sends |
+| 4 | D | Actioned alerts are the measure |
 
 **Item notes.** Item 3 is the coverage-gap exercise in question form. Item 4 should be answered by every student — it is the reason the unit teaches tuning.

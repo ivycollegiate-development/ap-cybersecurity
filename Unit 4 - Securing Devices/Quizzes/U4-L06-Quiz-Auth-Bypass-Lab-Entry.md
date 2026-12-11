@@ -31,10 +31,10 @@ D. Reusing a code that expired two minutes ago
 
 ## Answer Key (teacher copy)
 
-| # | Answer | Rationale |
+| # | Ans | Rationale |
 |---|---|---|
-| 1 | A | The canonical triad; B is three instances of one category |
-| 2 | C | Salt absence plus hash speed — the lab's first two findings |
-| 3 | B | 10^6 space, so rate limiting is the control; expiry stops D, not A |
+| 1 | A | The canonical triad |
+| 2 | C | No salt plus a fast hash |
+| 3 | B | 10^6 space — rate limiting is the control |
 
 **Item notes.** Item 2 foreshadows the lab's `INCIDENT_BRIEF` without revealing it. Item 3 establishes that rate limiting is a code-level control, which the lab tests directly.

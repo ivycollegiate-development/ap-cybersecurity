@@ -31,10 +31,10 @@ D. The payment address
 
 ## Answer Key (teacher copy)
 
-| # | Answer | Rationale |
+| # | Ans | Rationale |
 |---|---|---|
-| 1 | D | Legitimate tool: behaviour and context are the only signals |
-| 2 | C | Endpoint coverage stops at the host boundary |
-| 3 | A | Initial access precedes encryption; the correlation is what finds it |
+| 1 | D | Legitimate tool: behaviour is the signal |
+| 2 | C | Endpoint coverage stops at the host |
+| 3 | A | Initial access precedes encryption |
 
 **Item notes.** Item 3 is deliberately backward-looking — students want to start at the encryption event, which is the last thing that happened, not the first.

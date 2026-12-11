@@ -183,13 +183,13 @@ D. Alert volume is a reliable measure of detection coverage
 
 ### Scoring Rubric — Section II (10 points, 2 per part)
 
-| Part | Points | Full-credit criteria |
+| Part | Pts | Full-credit criteria |
 |---|---|---|
-| (a) | 2 | Three weaknesses, each classified configuration or design and tagged to a CED objective — e.g. shared `clinic` account with a never-changed default-style password (4.2, configuration); unpatched reception client with a known remote-read flaw (4.1 or 4.3, configuration); backup appliance reachable from every workstation with the same credential (4.3, design). ⅔ point per weakness with all three labels present; 2 requires the classification to be defensible for each |
-| (b) | 2 | Explains that one account for five people means no action can be attributed to a person, so the intrusion cannot be scoped to a workstation or a time, and one leaked credential grants everything (1 point). Names the replacement — individual named accounts with role-based permissions — plus a second factor, and for mobile staff a credential that travels with the person rather than the room (1 point) |
-| (c) | 2 | Two controls with mechanism: disabling or blocking removable-media autorun and applying allowlisting so an unknown binary cannot execute (1 point); removing local administrator rights so the payload cannot install or disable protection (1 point). Answers naming a control with no mechanism earn at most half of the part |
-| (d) | 2 | States correctly that workstation encryption does **not** prevent ransomware — it protects data at rest from physical theft, and the running system decrypts everything for the malware (1 point). Explains that a verified, offline or immutable backup copy would convert recovery from "38 hours of lost records with unknown integrity" to a restore to a known-good point without paying, and that a reachable backup appliance is itself a target (1 point) |
-| (e) | 2 | Two log sources with a specific indicator each: endpoint telemetry showing one process renaming thousands of files and deleting shadow copies; USB device-insertion records; the backup appliance's access log showing the workstation account authenticating; or authentication logs showing the shared account active on two workstations at once. 1 point per source with a matching indicator. A source with no indicator, or "install a SIEM", scores 0 for that half |
+| (a) | 2 | Three weaknesses, each labelled configuration or design and tagged 4.1/4.2/4.3. Expected: shared never-changed account (4.2, config), unpatched client with a known flaw (4.1, config), backup appliance open to every workstation on one credential (4.3, design) |
+| (b) | 2 | Names the accountability failure — one account, five people, no action attributable, one leak opens all rooms — and the fix: individual accounts, role-based rights, a second factor that travels with the person |
+| (c) | 2 | Two controls **with mechanism**: block autorun plus allowlisting so nothing runs from the drive; remove local admin so a payload cannot install or disable protection. Names only, no mechanism = half |
+| (d) | 2 | States that encryption would **not** have prevented it — the running system decrypts for the malware — and that a verified offline copy converts a 38-hour gap into a clean restore, since a reachable backup is itself a target |
+| (e) | 2 | Two log sources each paired with the specific indicator: mass renames and shadow-copy deletion; USB insertion records; the shared account on two workstations at once; appliance access outside the backup window |
 
 **Partial credit.** Parts (b) and (e) discriminate most sharply. "Use better passwords" without naming the identity model, or a log source without a specific indicator, earns at most half of that part.
 

@@ -31,10 +31,10 @@ D. A host firewall
 
 ## Answer Key (teacher copy)
 
-| # | Answer | Rationale |
+| # | Ans | Rationale |
 |---|---|---|
-| 1 | B | Privilege removal caps the consequence of any successful exploit |
-| 2 | A | Reduction changes what can be attacked; the others observe or contain |
-| 3 | C | Visibility, not intention, is what closes a patch gap |
+| 1 | B | Privilege removal caps the consequence |
+| 2 | A | Reduction changes what can be attacked |
+| 3 | C | Visibility closes a patch gap |
 
 **Item notes.** Item 3 is the workshop's first task in question form — students will meet the same scenario in the device audit.

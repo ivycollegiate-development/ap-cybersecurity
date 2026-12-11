@@ -31,10 +31,10 @@ D. Rainbow tables; salting the stored hashes
 
 ## Answer Key (teacher copy)
 
-| # | Answer | Rationale |
+| # | Ans | Rationale |
 |---|---|---|
-| 1 | B | Unsalted hashes group identical passwords; the salt is what breaks the grouping |
-| 2 | D | Uniqueness versus secrecy, and where each is stored |
-| 3 | A | One password across many accounts is spraying; the second factor is what defeats a correct password |
+| 1 | B | Unsalted hashes group identical passwords |
+| 2 | D | Salt is per user; pepper is secret and stored apart |
+| 3 | A | One password, many accounts = spraying |
 
 **Item notes.** Item 1 is the item students argue about; the argument itself is the lesson. Item 3's 'brute force, longer password' option is chosen by anyone who thinks length is the defence against spraying.

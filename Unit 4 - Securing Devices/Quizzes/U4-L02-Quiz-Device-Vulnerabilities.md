@@ -45,12 +45,12 @@ D. Confidentiality; grades may be visible
 
 ## Answer Key (teacher copy)
 
-| # | Answer | Rationale |
+| # | Ans | Rationale |
 |---|---|---|
-| 1 | B | The surface is every point of interaction, not a metric about the vendor or the warranty |
-| 2 | D | A weakness, not an event; exploitation is a separate question |
-| 3 | A | Two independent control families; currency in one says nothing about the other |
-| 4 | B | At-rest protection against physical removal; a running system decrypts transparently |
-| 5 | C | Least privilege; inherited privilege is how a document becomes a foothold |
+| 1 | B | Surface = points of interaction, not a score |
+| 2 | D | Weakness, not an event |
+| 3 | A | Two independent control families |
+| 4 | B | At-rest only; the running system decrypts |
+| 5 | C | Least privilege; privilege is inherited |
 
 **Item notes.** Item 1 catches students who define the surface as a score. Item 3 is the most common real-world confusion — patched does not mean defended.

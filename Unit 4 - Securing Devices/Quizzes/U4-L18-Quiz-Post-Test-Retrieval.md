@@ -31,10 +31,10 @@ D. Antivirus blocks known-bad files; EDR records behaviour and provides response
 
 ## Answer Key (teacher copy)
 
-| # | Answer | Rationale |
+| # | Ans | Rationale |
 |---|---|---|
-| 1 | A | One-way versus reversible is the distinction students blur |
-| 2 | B | Signed proves origin and integrity, not confidentiality |
-| 3 | D | Complementary, and the division of labour is the answer |
+| 1 | A | One-way vs reversible |
+| 2 | B | Signed proves origin, not confidentiality |
+| 3 | D | Complementary; the split is the answer |
 
 **Item notes.** These three are the unit's most persistent misconceptions, which is why they also appear on the test as items 6, 10, and 16. A class that still misses them here needs the CNY packet to carry them, not to move on.

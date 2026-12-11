@@ -31,10 +31,10 @@ D. It prevents ransomware from encrypting files
 
 ## Answer Key (teacher copy)
 
-| # | Answer | Rationale |
+| # | Ans | Rationale |
 |---|---|---|
-| 1 | D | Multiple independent controls; each closes a different path |
-| 2 | A | Known and fixable, unfixed — the definition of patch debt |
-| 3 | B | At-rest protection only; the other three options are the common overclaims |
+| 1 | D | Independent controls, each closing a path |
+| 2 | A | Known, fixable, unfixed = patch debt |
+| 3 | B | At-rest only; the rest are overclaims |
 
 **Item notes.** Item 3's 'prevents ransomware' option is the one to kill before the FRQ — students who believe encryption stops ransomware write a weak part (d).
