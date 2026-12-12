@@ -192,3 +192,17 @@ D. Telnet and SSH use the same port
 | (e) | 2 | Names a signature (e.g. DNS query length/volume to an external resolver, or RDP from a workstation subnet to a DMZ host), places the sensor where it sees that traffic (span port on the LAN uplink / inline before the DMZ), and gives one log source with a threshold and action (e.g. file-server authentication failures > 5 for one account in 5 minutes → alert on-call) — 1 point for signature + placement, 1 for log source + threshold |
 
 **Partial credit.** (c) and (e) are the discriminating parts: a general "block bad traffic" rule or an alert with no threshold earns at most half of that part.
+
+---
+
+## Answer Grid — Section I
+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|
+|   |   |   |   |   |   |   |   |   |    |
+
+| 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
+|---|---|---|---|---|---|---|---|---|---|
+|   |   |   |   |   |   |   |   |   |    |
+
+**Score:** Section I ______ / 20 + Section II ______ / 10 = **______ / 30**
