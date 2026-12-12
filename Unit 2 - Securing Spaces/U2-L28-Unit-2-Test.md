@@ -26,7 +26,7 @@
    - Scratch sheet is scratch. It is collected with the test and not graded.
    - Raise your hand for a procedural question. You may not ask about content.
 
-2. **MCQ section (30 min):** 20 questions, silent, closed book. Answer grid collected when time is called, then Section II is handed out.
+2. **MCQ section (30 min):** 20 questions, silent, closed book. At the 30-minute mark, stop the MCQ and start Section II; the whole packet is collected at the end.
 
 3. **FRQ section (15 min):** One question, plus time to read the rubric. Read the rubric *before* you write. The FRQ prompt and the rubric are on the last page.
 

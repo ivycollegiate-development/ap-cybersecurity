@@ -9,7 +9,7 @@
 ## Instructions
 
 - **Closed notes.** No study guide, no phone, no watch alarms. One blank scratch sheet and a pencil are provided.
-- **Section I — 20 multiple-choice questions, 1 point each (20 points).** You have 30 minutes for this section; the answer grid is collected when time is called at 30 minutes, then Section II is handed out.
+- **Section I — 20 multiple-choice questions, 1 point each (20 points).** You have 30 minutes for this section; when time is called, stop and turn to Section II. Record your answers on the grid on the last page; the whole packet is collected at the end.
 - **Section II — 1 free-response question (10 points).** 15 minutes. The rubric is printed at the start of the section.
 - If a question seems to have two defensible answers, choose the one most **directly** supported by the CED objective named in the question.
 

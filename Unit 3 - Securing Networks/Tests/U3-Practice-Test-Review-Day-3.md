@@ -11,7 +11,7 @@
 ## Instructions
 
 - **One page of handwritten notes allowed**, one side only. Everything else off the desk: no phone, no printed notes, no watch alarms.
-- **Section I — 20 multiple-choice questions, 1 point each (20 points).** 30 minutes. The answer grid is collected at 30 minutes, then Section II is handed out.
+- **Section I — 20 multiple-choice questions, 1 point each (20 points).** 30 minutes. When time is called, stop and turn to Section II; the whole packet is collected at the end.
 - **Section II — 1 free-response question (10 points).** 15 minutes. The rubric is printed at the start of the section.
 - If a question seems to have two defensible answers, choose the one most **directly** supported by the CED objective named in the question.
 - Every question names the objective it tests. Record your missed item numbers on the error-analysis sheet at the end — the codes, not the score, are the useful output.

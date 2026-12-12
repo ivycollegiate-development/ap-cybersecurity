@@ -9,7 +9,7 @@
 ## Instructions
 
 - **One-page handwritten study sheet allowed.** No phone, no printed notes, no watch alarms. The study sheet must be your own handwriting, one side of one sheet, and it is collected with the test.
-- **Section I — 20 multiple-choice questions, 1 point each (20 points).** You have 30 minutes for this section; the answer grid is collected when time is called at 30 minutes, then Section II is handed out.
+- **Section I — 20 multiple-choice questions, 1 point each (20 points).** You have 30 minutes for this section; when time is called, stop and turn to Section II. Record your answers on the grid on the last page; the whole packet is collected at the end.
 - **Section II — 1 free-response question (10 points).** 15 minutes. The rubric is printed at the start of the section.
 - If a question seems to have two defensible answers, choose the one most **directly** supported by the CED objective named in the question.
 
